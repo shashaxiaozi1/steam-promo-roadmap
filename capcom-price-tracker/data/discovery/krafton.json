@@ -1,13 +1,25 @@
 {
-  "run_id": "20261130T093051Z",
+  "run_id": "20261201T171408Z",
   "sources": {
-    "KRAFTON, Inc.": 31,
+    "KRAFTON, Inc.": 32,
     "KRAFTON": 0,
     "KRAFTON Inc.": 0
   },
-  "appids_seen": 31,
+  "appids_seen": 32,
   "errors": [],
   "candidates": [
+    {
+      "appid": 1962700,
+      "status": "review",
+      "game_name": "Subnautica 2",
+      "steam_publishers": [
+        "Unknown Worlds Entertainment",
+        "KRAFTON, Inc."
+      ],
+      "coming_soon": false,
+      "steam_store_release_date": "May 14, 2026",
+      "reason": "older_or_undated_title_requires_review"
+    },
     {
       "appid": 2161710,
       "status": "pending",
