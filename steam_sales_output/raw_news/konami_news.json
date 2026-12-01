@@ -4,6 +4,91 @@
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
+    "event_id": "692024563197807278",
+    "app_id": "",
+    "source_title": "KONAMI Publisher Sale 2026",
+    "subtitle": "see announcement body",
+    "event_type": 20,
+    "event_type_name": "",
+    "start_time_raw": "1795629600",
+    "end_time_raw": "1796839200",
+    "start_time": "2026-11-25 18:00:00",
+    "end_time": "2026-12-09 18:00:00",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-09",
+    "posttime_raw": "1795629629",
+    "updatetime_raw": "1795651873",
+    "url": "https://store.steampowered.com/news/group/39026134/view/692024563197807278?l=english",
+    "body_text": "KONAMI Publisher Sale 2026",
+    "body_raw": "[p]KONAMI Publisher Sale 2026[/p]",
+    "raw": {
+      "gid": "692024563197807278",
+      "clan_steamid": "103582791468547542",
+      "event_name": "KONAMI Publisher Sale 2026",
+      "event_type": 20,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1795629600,
+      "rtime32_end_time": 1796839200,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"f52ef06a2dc2ab20968b53f938814bd8d80bd7db.jpg\",\"00f8f673b4ae21212ed060c3596103b8acb6f7a6.jpg\",\"e8dbd6841aedcd8566fb03465489791de1b1955b.jpg\",\"a8ba1712e1942f5a1d5d184c7688665e3ebd6429.jpg\",\"ec23e7bfd0d0672650d73031f2911b046fd93262.jpg\",\"74f6853c69af385859f20887bd8738a7f8aee0e4.jpg\",\"a35610cbb1e28fb2858c74632e6658f7f1b3fe35.jpg\",\"ff3e42207bb4978eb01876ae3e3cc09c4aad4795.jpg\",\"a7c220d99891367e4267d79d3f257351734d69f3.jpg\",\"30a4d8c68aa5367fcbe7824d1b1322c0c46191f0.jpg\",\"d2c23ec12629936028cef9339db4d8e888d7387d.jpg\",\"dc7c00e2a9570a42a154fd512c19509554e7c645.jpg\",\"405b03027c4569e554025078249790910353a23a.jpg\",\"9c16cc43b72501b12289f0696b228033dd3b0fb2.jpg\",\"7684bc0ab61882a1856740b4be2459c0ee776800.jpg\",\"ee92bb7bba75ee000b0f93cabf3279ba1fa70475.jpg\",\"be8c4f98188cca21fa20dab8c2ffa8fae42d60fe.jpg\",\"61996355456b1bb6f1cc17c8fdbee015eefd7fe2.jpg\",\"217da46eb920996459baffafb5b121a6e2278b2f.jpg\",\"bc7bae4607ba32412ea459961d582977aeea7976.jpg\",\"8e684b240167375731d658b46dd85c3aa864bee9.jpg\",\"856965628fa06c3793db756c4be6baa0ce67cb01.jpg\",\"26e99aff9e300ed968b4eeb889ddf408825ebf92.jpg\",\"4a85daa34453008e80be38cb9bace093d43237ef.jpg\",\"f28778c48d5cd5b156f50a00a2f6b2b0eaa7416d.jpg\",null,\"d27199bfa087f7dbfd0c7a1a4efd36f99743ff37.jpg\",\"c6b7670623db1577784a61de4c55c537525adc45.jpg\",\"7aa714ca91c5b335c500941d17ced476e45d5665.jpg\",null,\"93a04f808e466425d48e699b4a14b0a8be75bb5f.jpg\",null],\"localized_capsule_image\":[\"3b75739ec33fb587cf4aff32ccfdf2d3c2f7cc59.jpg\",\"81e204680228802375f8d088919907ee9f7daa4f.jpg\",\"0b0ab38a9cf653f53186da5c80352c5fe33b51d6.jpg\",\"8b11eb9b714d40ba1b689d4940c9fbc99efcdd5d.jpg\",\"2363f0f512fb220c34857ebde32f7725ee70e3d9.jpg\",\"1c93f3caab917fb6f4fee871d2cfed9ed447069d.jpg\",\"680d6751cd45d6f07016c9f5352155cc07fe7c6c.jpg\",\"e500791a138e0cc3cb8bf65e77d1b47777ab77b5.jpg\",\"7a88c005f6251ed9754b59aeeaf0508fb7513514.jpg\",\"d8329758ed31bc2540d43d0b9993628388b1a9ca.jpg\",\"6a32db486505baac214a3749ee871ca511af2e8f.jpg\",\"7f660d26f93a1ee4fb2429044f5149f2b6faf2b3.jpg\",\"27f2a81bf1ca4e60e6e9b6a296fda8be4f35d314.jpg\",\"7c881976d2345fd9a9d14a26a3f76db9a917ead6.jpg\",\"96f6d1dd450fd1bbb09bb5dd9d205fd359341512.jpg\",\"47ab4fdfd4df8136405f4ead96f6f75cb989efcc.jpg\",\"2c20eb05abae3944f90b0d169e358c431841a7d6.jpg\",\"5bd38db3197136728da22a993fe0dac1c2a82203.jpg\",\"719cf30a248e1c5ea6c0bb0be6f96b4004576fe1.jpg\",\"53499e03e77ceebda84d5f6b7b7f6ff39c45e23b.jpg\",\"67cec9fff60e7de761e1055d99269fe345d09ba6.jpg\",\"a67e9c0f0fd144ca0cca5b46c92ddd4cf9512eca.jpg\",\"940f0aa76721897bd2a9af7df8cf94029b007279.jpg\",\"ef3df9a82f7e158c5843f0405149dc0c04d7ad06.jpg\",\"7d3a92f06213e28db873605a283479fa74ec8f4e.jpg\",null,\"0ddb14c6a67f3a6f305e95af68676d8e89d8b723.jpg\",\"e33e0fc6c816fac9ccbad957906ab5080e35c168.jpg\",\"bd6226c7f969cd92ba257d56bcc9ad7475128939.jpg\",null,\"f738f896c480e81aab8883ec0b6280bd082b0fd8.jpg\",null],\"bSaleEnabled\":true,\"sale_show_creator\":false,\"sale_sections\":[{\"capsules\":[{\"id\":1636440,\"type\":\"game\"},{\"id\":3859630,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"First Time on Sale!\",null,null,null,null,null,null,null,null,null,\"初セール！\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":80986,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"carousel_auto_advance\":true,\"background_gradient_top\":\"rgba(255, 242, 80, 1)\",\"background_gradient_bottom\":\"rgba(28, 201, 205, 1)\",\"label_color\":\"rgba(79, 63, 254, 1)\"},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"tabs\",\"unique_id\":50055,\"internal_section_data\":null,\"tabs\":[{\"unique_id\":1,\"default_label\":\"\",\"localized_label\":[\"HOME\"],\"capsules\":[]},{\"unique_id\":2,\"default_label\":\"\",\"localized_label\":[\"METAL GEAR\"],\"capsules\":[]},{\"unique_id\":3,\"default_label\":\"\",\"localized_label\":[\"SILENT HILL\"],\"capsules\":[]},{\"unique_id\":4,\"default_label\":\"\",\"localized_label\":[\"CASTLEVANIA\"],\"capsules\":[]},{\"unique_id\":5,\"default_label\":\"\",\"localized_label\":[\"CONTRA\"],\"capsules\":[]},{\"unique_id\":7,\"default_label\":\"\",\"localized_label\":[\"Yu-Gi-Oh！\"],\"capsules\":[]},{\"unique_id\":8,\"default_label\":\"\",\"localized_label\":[\"MORE GAMES\"],\"capsules\":[]},{\"unique_id\":6,\"default_label\":\"#Sale_default_label_3\",\"localized_label\":null,\"capsules\":[]}],\"disable_background\":false,\"background_gradient_top\":\"rgba(129, 0, 205, 1)\",\"background_gradient_bottom\":\"rgba(161, 93, 201, 1)\",\"label_color\":\"rgba(255, 255, 255, 1)\",\"tab_highlight_label_color\":\"rgba(255, 242, 95, 1)\"},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"items\",\"unique_id\":85036,\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":true,\"smart_section\":true,\"smart_section_type\":\"wishlist\",\"sale_tag_filter\":null,\"store_filter\":null,\"store_item_filter_require_discount\":true,\"show_on_tabs\":[1],\"capsule_style_per_row_array\":[\"tall\"],\"use_random_order\":true,\"random_order_top_x\":0,\"label_color\":\"rgba(255, 255, 255, 1)\"},{\"capsules\":[{\"id\":1049570,\"type\":\"sub\"},{\"id\":921851,\"type\":\"sub\"},{\"id\":4150530,\"type\":\"dlc\"},{\"id\":1932640,\"type\":\"game\"},{\"id\":3756010,\"type\":\"game\"},{\"id\":3907350,\"type\":\"game\"},{\"id\":2897590,\"type\":\"game\"},{\"id\":3652140,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_30\",\"section_type\":\"items\",\"unique_id\":95069,\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1],\"background_gradient_top\":\"rgba(79, 63, 254, 1)\",\"background_gradient_bottom\":\"rgba(77, 63, 255, 0.35)\",\"use_random_order\":false,\"random_order_top_x\":2,\"cap_item_count\":0},{\"capsules\":[{\"id\":3859630,\"type\":\"game\"},{\"id\":886312,\"type\":\"sub\"},{\"id\":886313,\"type\":\"sub\"},{\"id\":886315,\"type\":\"sub\"},{\"id\":2417610,\"type\":\"game\"},{\"id\":132479,\"type\":\"sub\"},{\"id\":132506,\"type\":\"sub\"},{\"id\":543900,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"METAL GEAR\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":20,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[1],\"capsule_style_per_row_array\":null,\"background_gradient_top\":\"rgba(79, 63, 254, 1)\",\"background_gradient_bottom\":\"rgba(77, 63, 255, 0.35)\"},{\"capsules\":[{\"id\":1636440,\"type\":\"game\"},{\"id\":1049570,\"type\":\"sub\"},{\"id\":921851,\"type\":\"sub\"},{\"id\":1412913,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Silent Hill\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":22,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[1],\"capsule_style_per_row_array\":null,\"background_gradient_top\":\"rgba(79, 63, 254, 1)\",\"background_gradient_bottom\":\"rgba(77, 63, 255, 0.35)\"},{\"capsules\":[{\"id\":1552550,\"type\":\"game\"},{\"id\":1018010,\"type\":\"game\"},{\"id\":2369900,\"type\":\"game\"},{\"id\":282530,\"type\":\"game\"},{\"id\":234080,\"type\":\"game\"},{\"id\":239250,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Castlevania\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":21,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[1],\"capsule_style_per_row_array\":null,\"background_gradient_top\":\"rgba(79, 63, 254, 1)\",\"background_gradient_bottom\":\"rgba(77, 63, 255, 0.35)\"},{\"capsules\":[{\"id\":1018020,\"type\":\"game\"},{\"id\":2235020,\"type\":\"game\"},{\"id\":1020540,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Contra\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":23,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[1],\"capsule_style_per_row_array\":null,\"background_gradient_top\":\"rgba(79, 63, 254, 1)\",\"background_gradient_bottom\":\"rgba(77, 63, 255, 0.35)\"},{\"capsules\":[{\"id\":3013550,\"type\":\"game\"},{\"id\":1150640,\"type\":\"game\"},{\"id\":480650,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Yu-GI-Oh!\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":24,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[1],\"capsule_style_per_row_array\":null,\"background_gradient_top\":\"rgba(79, 63, 254, 1)\",\"background_gradient_bottom\":\"rgba(77, 63, 255, 0.35)\"},{\"capsules\":[{\"id\":2989180,\"type\":\"game\"},{\"id\":3125750,\"type\":\"game\"},{\"id\":2897590,\"type\":\"game\"},{\"id\":1880610,\"type\":\"game\"},{\"id\":3270570,\"type\":\"music\"},{\"id\":2728190,\"type\":\"game\"},{\"id\":2728200,\"type\":\"game\"},{\"id\":1248080,\"type\":\"game\"},{\"id\":2217570,\"type\":\"music\"},{\"id\":1323470,\"type\":\"game\"},{\"id\":1659600,\"type\":\"game\"},{\"id\":1018000,\"type\":\"game\"},{\"id\":605800,\"type\":\"game\"},{\"id\":650510,\"type\":\"game\"},{\"id\":1647200,\"type\":\"game\"},{\"id\":1715980,\"type\":\"game\"},{\"id\":19030,\"type\":\"game\"},{\"id\":19020,\"type\":\"game\"},{\"id\":19080,\"type\":\"game\"},{\"id\":1932640,\"type\":\"game\"},{\"id\":3652140,\"type\":\"game\"},{\"id\":3756010,\"type\":\"game\"},{\"id\":3907350,\"type\":\"game\"},{\"id\":1812560,\"type\":\"game\"},{\"id\":4150530,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"MORE GAMES\",\"Others\",\"Others\",null,null,\"Others\",\"Others\",\"Others\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,\"Others\",null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":25,\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[1],\"capsule_style_per_row_array\":null,\"use_random_order\":true,\"cap_item_count\":25,\"random_order_top_x\":25,\"background_gradient_top\":\"rgba(79, 63, 254, 1)\",\"background_gradient_bottom\":\"rgba(77, 63, 255, 0.35)\"},{\"capsules\":[{\"id\":4416300,\"type\":\"game\"},{\"id\":3353450,\"type\":\"game\"},{\"id\":3668850,\"type\":\"game\"},{\"id\":4965860,\"type\":\"game\"},{\"id\":3353430,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_18\",\"section_type\":\"items\",\"unique_id\":26649,\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1],\"background_gradient_top\":\"rgba(79, 63, 254, 1)\",\"background_gradient_bottom\":\"rgba(77, 63, 255, 0.35)\"},{\"capsules\":[{\"id\":3859630,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_24\",\"section_type\":\"items\",\"unique_id\":81399,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[2],\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\"},{\"capsules\":[{\"id\":100855,\"type\":\"bundle\"},{\"id\":66688,\"type\":\"bundle\"},{\"id\":66687,\"type\":\"bundle\"},{\"id\":66685,\"type\":\"bundle\"},{\"id\":66684,\"type\":\"bundle\"},{\"id\":66682,\"type\":\"bundle\"},{\"id\":66681,\"type\":\"bundle\"},{\"id\":66680,\"type\":\"bundle\"},{\"id\":66679,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"BUNDLES\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":65586,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[2]},{\"capsules\":[{\"id\":886312,\"type\":\"sub\"},{\"id\":886313,\"type\":\"sub\"},{\"id\":886315,\"type\":\"sub\"},{\"id\":2417610,\"type\":\"game\"},{\"id\":132479,\"type\":\"sub\"},{\"id\":132506,\"type\":\"sub\"},{\"id\":543900,\"type\":\"game\"},{\"id\":2131630,\"type\":\"game\"},{\"id\":2131640,\"type\":\"game\"},{\"id\":2131650,\"type\":\"game\"},{\"id\":2492670,\"type\":\"game\"},{\"id\":2492660,\"type\":\"game\"},{\"id\":311340,\"type\":\"game\"},{\"id\":287700,\"type\":\"game\"},{\"id\":235460,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":32444,\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[2],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":4231820,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_24\",\"section_type\":\"items\",\"unique_id\":17728,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":true,\"show_on_tabs\":[4],\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\"},{\"capsules\":[{\"id\":1552550,\"type\":\"game\"},{\"id\":1018010,\"type\":\"game\"},{\"id\":2369900,\"type\":\"game\"},{\"id\":282530,\"type\":\"game\"},{\"id\":234080,\"type\":\"game\"},{\"id\":239250,\"type\":\"game\"},{\"id\":273153,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":13797,\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[4],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":40229,\"type\":\"bundle\"},{\"id\":44304,\"type\":\"bundle\"},{\"id\":24867,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Bundles\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":84320,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[4],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":1636440,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_24\",\"section_type\":\"items\",\"unique_id\":77806,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"show_on_tabs\":[3]},{\"capsules\":[{\"id\":2124490,\"type\":\"game\"},{\"id\":2947440,\"type\":\"game\"},{\"id\":1412913,\"type\":\"sub\"},{\"id\":1412918,\"type\":\"sub\"},{\"id\":19000,\"type\":\"game\"},{\"id\":3516200,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":23004,\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[3],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":1018020,\"type\":\"game\"},{\"id\":2235020,\"type\":\"game\"},{\"id\":3099720,\"type\":\"music\"},{\"id\":1020540,\"type\":\"game\"},{\"id\":1065660,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":27159,\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[5],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":39616,\"type\":\"bundle\"},{\"id\":39625,\"type\":\"bundle\"},{\"id\":44304,\"type\":\"bundle\"},{\"id\":49692,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Bundles\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":55703,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[5],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":4416300,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_23\",\"section_type\":\"items\",\"unique_id\":25808,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[7],\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\"},{\"capsules\":[{\"id\":3013550,\"type\":\"game\"},{\"id\":1150640,\"type\":\"game\"},{\"id\":480650,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":53620,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[7],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":523500,\"type\":\"game\"},{\"id\":523501,\"type\":\"game\"},{\"id\":523502,\"type\":\"game\"},{\"id\":523503,\"type\":\"game\"},{\"id\":523504,\"type\":\"game\"},{\"id\":523505,\"type\":\"game\"},{\"id\":523506,\"type\":\"game\"},{\"id\":523507,\"type\":\"game\"},{\"id\":523508,\"type\":\"game\"},{\"id\":523510,\"type\":\"game\"},{\"id\":523511,\"type\":\"game\"},{\"id\":523521,\"type\":\"game\"},{\"id\":523530,\"type\":\"game\"},{\"id\":523531,\"type\":\"game\"},{\"id\":523532,\"type\":\"game\"},{\"id\":523533,\"type\":\"game\"},{\"id\":523534,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":16,\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"use_random_order\":false,\"cap_item_count\":0,\"show_on_tabs\":[7]},{\"capsules\":[{\"id\":4150530,\"type\":\"dlc\"},{\"id\":1932640,\"type\":\"game\"},{\"id\":3756010,\"type\":\"game\"},{\"id\":3907350,\"type\":\"game\"},{\"id\":2989180,\"type\":\"game\"},{\"id\":3652140,\"type\":\"game\"},{\"id\":3125750,\"type\":\"game\"},{\"id\":2897590,\"type\":\"game\"},{\"id\":1659600,\"type\":\"game\"},{\"id\":1880610,\"type\":\"game\"},{\"id\":2728190,\"type\":\"game\"},{\"id\":2728200,\"type\":\"game\"},{\"id\":1248080,\"type\":\"game\"},{\"id\":1323470,\"type\":\"game\"},{\"id\":1812560,\"type\":\"game\"},{\"id\":1018000,\"type\":\"game\"},{\"id\":605800,\"type\":\"game\"},{\"id\":650510,\"type\":\"game\"},{\"id\":1647200,\"type\":\"game\"},{\"id\":1715980,\"type\":\"game\"},{\"id\":19030,\"type\":\"game\"},{\"id\":19020,\"type\":\"game\"},{\"id\":19080,\"type\":\"game\"},{\"id\":3907380,\"type\":\"game\"},{\"id\":702700,\"type\":\"game\"},{\"id\":1913740,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,\"Others\",\"Others\",null,null,\"Others\",\"Others\",\"Others\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,\"Others\",null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":26,\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[8],\"capsule_style_per_row_array\":null,\"use_random_order\":false,\"cap_item_count\":0,\"random_order_top_x\":26},{\"capsules\":[{\"id\":4190550,\"type\":\"dlc\"},{\"id\":4190410,\"type\":\"dlc\"},{\"id\":3270570,\"type\":\"music\"},{\"id\":2217570,\"type\":\"music\"}],\"events\":[],\"links\":[],\"localized_label\":[null,\"Others\",\"Others\",null,null,\"Others\",\"Others\",\"Others\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,\"Others\",null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":27,\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[8],\"capsule_style_per_row_array\":null,\"use_random_order\":false,\"cap_item_count\":0,\"random_order_top_x\":24},{\"capsules\":[{\"id\":100395,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Special Bundle\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":43486,\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":true,\"show_on_tabs\":[8]},{\"capsules\":[{\"id\":4128400,\"type\":\"game\"},{\"id\":1665460,\"type\":\"game\"},{\"id\":1449850,\"type\":\"game\"},{\"id\":601510,\"type\":\"game\"},{\"id\":3668850,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"items\",\"unique_id\":19,\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[6]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":39050,\"internal_section_data\":null,\"curator_clan_id\":39026134,\"show_on_tabs\":[1]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":75867,\"internal_section_data\":null,\"curator_clan_id\":44656967,\"show_on_tabs\":[2]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":63433,\"internal_section_data\":null,\"curator_clan_id\":43125015,\"show_on_tabs\":[3]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":59797,\"internal_section_data\":null,\"curator_clan_id\":41173416,\"show_on_tabs\":[4]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":27960,\"internal_section_data\":null,\"curator_clan_id\":44638619,\"show_on_tabs\":[5]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":89229,\"internal_section_data\":null,\"curator_clan_id\":41401724,\"show_on_tabs\":[7]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":46630,\"internal_section_data\":null,\"curator_clan_id\":45635528,\"show_on_tabs\":[8]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":71771,\"internal_section_data\":null,\"curator_clan_id\":46075300,\"show_on_tabs\":[8]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"curator\",\"unique_id\":46210,\"internal_section_data\":null,\"curator_clan_id\":41173470,\"show_on_tabs\":[8]}],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[\"30675ac3715c761ce5817092745267d0378bef7d.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[\"a07e16486314cd9bc01cb33fdaacf605c0d0e8b5.jpg\",null,null,null,null,null,null,null,null,null,\"ecad47d691481562f334889e48c308073c82f493.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[\"e0f58f2091620836725283fddcc2b3f2e10974c2.jpg\",null,null,null,null,null,null,null,null,null,\"edfcdde72810e8ebb49bb1ca12bb04b69bfde39f.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[\"d2187258d9e239b416d18040c3abbf9eb7c77ee3.png\",\"0558b5b5ed9d4657331e7d203fef2d270d9d823c.png\",\"214bc0879eec11fda0b6b2aacde93c3757a3f542.png\",\"4436b90e2eae54dab42eb3919e085ff83fa5ff4b.png\",\"6fee5d32ba2ebe2e5fe62f82b42a9c536f7ab876.png\",\"37f6aa9c81ed77911a3bd1900c81c1bcda222148.png\",\"6c68918ce7805dbb09dff8816181d420cb2f0b71.png\",\"1949de2c4debe123511aa3ba41e9f6240e6ebf6d.png\",\"b0d7c5952c2854fb3109248b2c2be540ee96ffa1.png\",\"7a87085762cac909db7cb432ef8545f538fc5fe9.png\",\"0935e7390bcede97f24e496d7f84955adadcdbd8.png\",\"803831100574c4f5edfd126d927c330865c44301.png\",\"59d483ef373ed5c78625c26cad533c2147b21e41.png\",\"681b182987230505930aaacc12d2ba00a6522d41.png\",\"0d79fbcb7a6ec4b0cee045cc754d400cc01dac4a.png\",\"6adbbbb28d9e73586b628661c7c4c6af63cf3395.png\",\"b56f12df12ff9a9d103c7f54e32214bb528d666d.png\",\"a76d39442845c0e87f38792b2f0a98bab680fee1.png\",\"06e5f9788ed86addd680d502ba6c28e42f94e9fe.png\",\"9375df8360b025b56c8600ec6fd88c5b0c854018.png\",\"dc421ab8e36fd7e8a89c188161111dc2e3891712.png\",\"968d48cd3a0564d2ab735601ca603f3aa6d682cf.png\",\"2d01ac0c5ea0c6aad484544bb3a5dc280dd091c2.png\",\"237ab64e289f4743fdd4ce4e62fa623111bd12c2.png\",\"a5d9d710bc18040bfdffb643fdfaa37e07e9ab42.png\",null,\"0f9391f4ffd77de69de9df7f496639463c83e8ce.png\",\"9190b0994caa5be4464cf7f818e680b7f3b5e2f1.png\",\"b941f7d125516e67ce822f313ddab525dc57bfb9.png\",null,\"36e85fd9f7df2e72345f21971797281044ca6713.png\",null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"sale_vanity_id\":\"konamipublishersale2026\",\"sale_vanity_id_valve_approved_for_sale_subpath\":true,\"sale_associated_advertising_appid\":1767870,\"sale_presenters\":[{\"unique_id\":51144,\"localized_presenter_name\":[\"KONAMI\",null,null,null,null,null,null,null,null,null,\"KONAMI\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"url\":\"https://store.steampowered.com/developer/Konami/\"}],\"sale_background_repeat\":\"repeat-y\",\"sale_carousel_arrow_color\":\"rgba(23, 37, 84, 1)\"}",
+      "announcement_body": {
+        "gid": "692024563197807279",
+        "clanid": "39026134",
+        "posterid": "0",
+        "headline": "KONAMI Publisher Sale 2026",
+        "posttime": 1795629629,
+        "updatetime": 1795651873,
+        "body": "[p]KONAMI Publisher Sale 2026[/p]",
+        "commentcount": 2,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "568178113995925808",
+        "event_gid": "692024563197807278",
+        "voteupcount": 45,
+        "votedowncount": 2,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 1795629600,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "568178113995925808",
+      "rtime32_last_modified": 1796087682,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 1462636,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1793647659,
+      "votes_up": 45,
+      "votes_down": 2,
+      "comment_type": "ForumTopic",
+      "gidfeature": "3056237435832679367",
+      "gidfeature2": "568178113995925808",
+      "clan_steamid_original": "103582791468547542"
+    }
+  },
+  {
+    "index": 2,
+    "publisher": "Konami",
+    "publisher_slug": "konami",
+    "group_id": 39026134,
     "event_id": "683012290458421584",
     "app_id": "",
     "source_title": "Castlevania Franchise Sale",
@@ -55,7 +140,7 @@
         "hidden": 0,
         "forum_topic_id": "590690402783398179",
         "event_gid": "683012290458421584",
-        "voteupcount": 63,
+        "voteupcount": 71,
         "votedowncount": 1,
         "ban_check_result": 0,
         "banned": 0
@@ -68,7 +153,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "590690402783398179",
-      "rtime32_last_modified": 1792536133,
+      "rtime32_last_modified": 1795970254,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1454468,
@@ -77,7 +162,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1788902976,
-      "votes_up": 63,
+      "votes_up": 71,
       "votes_down": 1,
       "comment_type": "ForumTopic",
       "gidfeature": "3056237435832679367",
@@ -86,7 +171,7 @@
     }
   },
   {
-    "index": 2,
+    "index": 3,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -140,7 +225,7 @@
         "hidden": 0,
         "forum_topic_id": "591814398006397175",
         "event_gid": "713407148452742627",
-        "voteupcount": 26,
+        "voteupcount": 27,
         "votedowncount": 2,
         "ban_check_result": 0,
         "banned": 0
@@ -153,7 +238,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "591814398006397175",
-      "rtime32_last_modified": 1792711545,
+      "rtime32_last_modified": 1795642307,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1451182,
@@ -162,7 +247,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1784583464,
-      "votes_up": 26,
+      "votes_up": 27,
       "votes_down": 2,
       "comment_type": "ForumTopic",
       "gidfeature": "3056237435832679367",
@@ -173,7 +258,7 @@
     }
   },
   {
-    "index": 3,
+    "index": 4,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -227,7 +312,7 @@
         "hidden": 0,
         "forum_topic_id": "591813764140154321",
         "event_gid": "669500224005210872",
-        "voteupcount": 43,
+        "voteupcount": 44,
         "votedowncount": 3,
         "ban_check_result": 0,
         "banned": 0
@@ -240,7 +325,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "591813764140154321",
-      "rtime32_last_modified": 1792711523,
+      "rtime32_last_modified": 1795642310,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1451698,
@@ -249,7 +334,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1787270885,
-      "votes_up": 43,
+      "votes_up": 44,
       "votes_down": 3,
       "comment_type": "ForumTopic",
       "gidfeature": "3056237435832679367",
@@ -258,7 +343,7 @@
     }
   },
   {
-    "index": 4,
+    "index": 5,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -312,7 +397,7 @@
         "hidden": 0,
         "forum_topic_id": "583929927904097913",
         "event_gid": "713407148452742755",
-        "voteupcount": 12,
+        "voteupcount": 13,
         "votedowncount": 1,
         "ban_check_result": 0,
         "banned": 0
@@ -325,7 +410,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "583929927904097913",
-      "rtime32_last_modified": 1788150927,
+      "rtime32_last_modified": 1795642314,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -334,7 +419,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1784602182,
-      "votes_up": 12,
+      "votes_up": 13,
       "votes_down": 1,
       "comment_type": "ForumTopic",
       "gidfeature": "3056237435832679367",
@@ -345,7 +430,7 @@
     }
   },
   {
-    "index": 5,
+    "index": 6,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -399,7 +484,7 @@
         "hidden": 0,
         "forum_topic_id": "594062392368951304",
         "event_gid": "677377899168268308",
-        "voteupcount": 68,
+        "voteupcount": 69,
         "votedowncount": 2,
         "ban_check_result": 0,
         "banned": 0
@@ -412,7 +497,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "594062392368951304",
-      "rtime32_last_modified": 1792711021,
+      "rtime32_last_modified": 1795642318,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1445207,
@@ -421,7 +506,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1783664209,
-      "votes_up": 68,
+      "votes_up": 69,
       "votes_down": 2,
       "comment_type": "ForumTopic",
       "gidfeature": "3056237435832679367",
@@ -430,7 +515,7 @@
     }
   },
   {
-    "index": 6,
+    "index": 7,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -474,7 +559,7 @@
         "posttime": 1782406871,
         "updatetime": 1782948748,
         "body": "[h3]Don't miss out on this opportunity to enjoy KONAMI games![/h3]\n \n[h2]Featured titles！[/h2]\nhttps://store.steampowered.com/app/2947440/\nhttps://store.steampowered.com/app/2124490/\nhttps://store.steampowered.com/app/2417610/\nhttps://store.steampowered.com/app/2989180/\nhttps://store.steampowered.com/app/1932640/\n\n[h2]Upcoming Titles！[/h2]\nhttps://store.steampowered.com/app/3859630/\nhttps://store.steampowered.com/app/1636440/\nhttps://store.steampowered.com/app/4231820/\nhttps://store.steampowered.com/app/3668850/\nhttps://store.steampowered.com/app/3907350/\nhttps://store.steampowered.com/app/3907380/\n\n[URL=https://store.steampowered.com/publisher/Konami/sale/summersale2026][img]{STEAM_CLAN_IMAGE}/39026134/641f702ce9de56b70e349c003aee74bdfba6b20c.jpg[/img][/url]\n",
-        "commentcount": 0,
+        "commentcount": 1,
         "tags": [
           "curator",
           "curator_public",
@@ -484,7 +569,7 @@
         "hidden": 0,
         "forum_topic_id": "573793658843820478",
         "event_gid": "713402709657518101",
-        "voteupcount": 24,
+        "voteupcount": 25,
         "votedowncount": 3,
         "ban_check_result": 0,
         "banned": 0
@@ -497,7 +582,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "573793658843820478",
-      "rtime32_last_modified": 1792710932,
+      "rtime32_last_modified": 1795642331,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1438083,
@@ -506,7 +591,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1779859911,
-      "votes_up": 24,
+      "votes_up": 25,
       "votes_down": 3,
       "comment_type": "ForumTopic",
       "gidfeature": "3056237435832679367",
@@ -515,7 +600,7 @@
     }
   },
   {
-    "index": 7,
+    "index": 8,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -600,7 +685,7 @@
     }
   },
   {
-    "index": 8,
+    "index": 9,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -685,7 +770,7 @@
     }
   },
   {
-    "index": 9,
+    "index": 10,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -770,7 +855,7 @@
     }
   },
   {
-    "index": 10,
+    "index": 11,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -855,7 +940,7 @@
     }
   },
   {
-    "index": 11,
+    "index": 12,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -942,7 +1027,7 @@
     }
   },
   {
-    "index": 12,
+    "index": 13,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1027,7 +1112,7 @@
     }
   },
   {
-    "index": 13,
+    "index": 14,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1114,7 +1199,7 @@
     }
   },
   {
-    "index": 14,
+    "index": 15,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1199,7 +1284,7 @@
     }
   },
   {
-    "index": 15,
+    "index": 16,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1284,7 +1369,7 @@
     }
   },
   {
-    "index": 16,
+    "index": 17,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1369,7 +1454,7 @@
     }
   },
   {
-    "index": 17,
+    "index": 18,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1454,7 +1539,7 @@
     }
   },
   {
-    "index": 18,
+    "index": 19,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1539,7 +1624,7 @@
     }
   },
   {
-    "index": 19,
+    "index": 20,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1624,7 +1709,7 @@
     }
   },
   {
-    "index": 20,
+    "index": 21,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1709,7 +1794,7 @@
     }
   },
   {
-    "index": 21,
+    "index": 22,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1794,7 +1879,7 @@
     }
   },
   {
-    "index": 22,
+    "index": 23,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1879,7 +1964,7 @@
     }
   },
   {
-    "index": 23,
+    "index": 24,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -1964,7 +2049,7 @@
     }
   },
   {
-    "index": 24,
+    "index": 25,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2049,7 +2134,7 @@
     }
   },
   {
-    "index": 25,
+    "index": 26,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2134,7 +2219,7 @@
     }
   },
   {
-    "index": 26,
+    "index": 27,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2221,7 +2306,7 @@
     }
   },
   {
-    "index": 27,
+    "index": 28,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2306,7 +2391,7 @@
     }
   },
   {
-    "index": 28,
+    "index": 29,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2391,7 +2476,7 @@
     }
   },
   {
-    "index": 29,
+    "index": 30,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2478,7 +2563,7 @@
     }
   },
   {
-    "index": 30,
+    "index": 31,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2565,7 +2650,7 @@
     }
   },
   {
-    "index": 31,
+    "index": 32,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2650,7 +2735,7 @@
     }
   },
   {
-    "index": 32,
+    "index": 33,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2735,7 +2820,7 @@
     }
   },
   {
-    "index": 33,
+    "index": 34,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2820,7 +2905,7 @@
     }
   },
   {
-    "index": 34,
+    "index": 35,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2905,7 +2990,7 @@
     }
   },
   {
-    "index": 35,
+    "index": 36,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -2992,7 +3077,7 @@
     }
   },
   {
-    "index": 36,
+    "index": 37,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3077,7 +3162,7 @@
     }
   },
   {
-    "index": 37,
+    "index": 38,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3162,7 +3247,7 @@
     }
   },
   {
-    "index": 38,
+    "index": 39,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3247,7 +3332,7 @@
     }
   },
   {
-    "index": 39,
+    "index": 40,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3332,7 +3417,7 @@
     }
   },
   {
-    "index": 40,
+    "index": 41,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3417,7 +3502,7 @@
     }
   },
   {
-    "index": 41,
+    "index": 42,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3502,7 +3587,7 @@
     }
   },
   {
-    "index": 42,
+    "index": 43,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3587,7 +3672,7 @@
     }
   },
   {
-    "index": 43,
+    "index": 44,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3672,7 +3757,7 @@
     }
   },
   {
-    "index": 44,
+    "index": 45,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3756,7 +3841,7 @@
     }
   },
   {
-    "index": 45,
+    "index": 46,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3841,7 +3926,7 @@
     }
   },
   {
-    "index": 46,
+    "index": 47,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -3925,7 +4010,7 @@
     }
   },
   {
-    "index": 47,
+    "index": 48,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4010,7 +4095,7 @@
     }
   },
   {
-    "index": 48,
+    "index": 49,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4095,7 +4180,7 @@
     }
   },
   {
-    "index": 49,
+    "index": 50,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4180,7 +4265,7 @@
     }
   },
   {
-    "index": 50,
+    "index": 51,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4265,7 +4350,7 @@
     }
   },
   {
-    "index": 51,
+    "index": 52,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4350,7 +4435,7 @@
     }
   },
   {
-    "index": 52,
+    "index": 53,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4435,7 +4520,7 @@
     }
   },
   {
-    "index": 53,
+    "index": 54,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4520,7 +4605,7 @@
     }
   },
   {
-    "index": 54,
+    "index": 55,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4605,7 +4690,7 @@
     }
   },
   {
-    "index": 55,
+    "index": 56,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4690,7 +4775,7 @@
     }
   },
   {
-    "index": 56,
+    "index": 57,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4775,7 +4860,7 @@
     }
   },
   {
-    "index": 57,
+    "index": 58,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4860,7 +4945,7 @@
     }
   },
   {
-    "index": 58,
+    "index": 59,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -4945,7 +5030,7 @@
     }
   },
   {
-    "index": 59,
+    "index": 60,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5030,7 +5115,7 @@
     }
   },
   {
-    "index": 60,
+    "index": 61,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5115,7 +5200,7 @@
     }
   },
   {
-    "index": 61,
+    "index": 62,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5200,7 +5285,7 @@
     }
   },
   {
-    "index": 62,
+    "index": 63,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5285,7 +5370,7 @@
     }
   },
   {
-    "index": 63,
+    "index": 64,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5370,7 +5455,7 @@
     }
   },
   {
-    "index": 64,
+    "index": 65,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5455,7 +5540,7 @@
     }
   },
   {
-    "index": 65,
+    "index": 66,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5540,7 +5625,7 @@
     }
   },
   {
-    "index": 66,
+    "index": 67,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5625,7 +5710,7 @@
     }
   },
   {
-    "index": 67,
+    "index": 68,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5710,7 +5795,7 @@
     }
   },
   {
-    "index": 68,
+    "index": 69,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5795,7 +5880,7 @@
     }
   },
   {
-    "index": 69,
+    "index": 70,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5880,7 +5965,7 @@
     }
   },
   {
-    "index": 70,
+    "index": 71,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,
@@ -5963,7 +6048,7 @@
     }
   },
   {
-    "index": 71,
+    "index": 72,
     "publisher": "Konami",
     "publisher_slug": "konami",
     "group_id": 39026134,

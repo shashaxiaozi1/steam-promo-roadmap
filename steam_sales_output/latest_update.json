@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-11-01 13:08:07 JST",
+  "updated_at": "2026-12-01 23:04:16 JST",
   "min_end_date": "2023-12-01",
-  "total_sales": 258,
+  "total_sales": 262,
   "new_sales_count": 4,
   "new_sales": [
     {
       "publisher": "Bandai Namco",
-      "sale_name": "BANDAI NAMCO Autumn Sale 2026 🍂🍁",
-      "start_date": "2026-10-02",
-      "end_date": "2026-10-02",
-      "event_id": "675132895796398421",
-      "source_url": "https://store.steampowered.com/news/group/33042543/view/675132895796398421?l=english"
+      "sale_name": "The Black Friday Sale 2026 is ON!",
+      "start_date": "2026-11-24",
+      "end_date": "2026-11-24",
+      "event_id": "695404169725478371",
+      "source_url": "https://store.steampowered.com/news/group/33042543/view/695404169725478371?l=english"
     },
     {
-      "publisher": "Bandai Namco",
-      "sale_name": "Last call for the BANDAI NAMCO Autumn Sale! 🍂",
-      "start_date": "2026-10-06",
-      "end_date": "2026-10-06",
-      "event_id": "676259427855108264",
-      "source_url": "https://store.steampowered.com/news/group/33042543/view/676259427855108264?l=english"
+      "publisher": "Konami",
+      "sale_name": "KONAMI Publisher Sale 2026",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-09",
+      "event_id": "692024563197807278",
+      "source_url": "https://store.steampowered.com/news/group/39026134/view/692024563197807278?l=english"
     },
     {
-      "publisher": "SEGA",
-      "sale_name": "SEGA / ATLUS AUTUMN SALE",
-      "start_date": "2026-10-02",
-      "end_date": "2026-10-08",
-      "event_id": "683014827293017053",
-      "source_url": "https://store.steampowered.com/news/group/32528477/view/683014827293017053?l=english"
+      "publisher": "Square Enix",
+      "sale_name": "Life is Strange Franchise Sale",
+      "start_date": "2026-11-18",
+      "end_date": "2026-12-02",
+      "event_id": "714537487845819117",
+      "source_url": "https://store.steampowered.com/news/group/1012195/view/714537487845819117?l=english"
     },
     {
-      "publisher": "SEGA",
-      "sale_name": "Two Point Franchise Sale 2026",
-      "start_date": "2026-10-08",
-      "end_date": "2026-10-15",
-      "event_id": "681884487904135294",
-      "source_url": "https://store.steampowered.com/news/group/32528477/view/681884487904135294?l=english"
+      "publisher": "Square Enix",
+      "sale_name": "Square Enix Black Friday Sale 2026",
+      "start_date": "2026-11-18",
+      "end_date": "2026-12-02",
+      "event_id": "701033125739758408",
+      "source_url": "https://store.steampowered.com/news/group/1012195/view/701033125739758408?l=english"
     }
   ]
 }
