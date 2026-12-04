@@ -1,5 +1,5 @@
 {
-  "run_id": "20261202T224307Z",
+  "run_id": "20261204T022121Z",
   "sources": {
     "KRAFTON, Inc.": 32,
     "KRAFTON": 0,
@@ -46,16 +46,16 @@
     },
     {
       "appid": 2686570,
-      "status": "pending",
+      "status": "review",
       "game_name": "Waltz and Jam",
       "steam_publishers": [
         "Flyway Games, Inc.",
         "KRAFTON, Inc."
       ],
-      "coming_soon": true,
-      "steam_store_release_date": "Dec 3, 2026",
+      "coming_soon": false,
+      "steam_store_release_date": "Dec 2, 2026",
       "standard_package_ids": [],
-      "reason": "awaiting_US_preorder_or_release"
+      "reason": "standard_US_purchase_package_not_unique"
     },
     {
       "appid": 2726580,
