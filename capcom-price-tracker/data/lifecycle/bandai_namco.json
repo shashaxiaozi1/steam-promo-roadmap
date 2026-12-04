@@ -1,9 +1,9 @@
 {
-  "date_jst": "2026-12-03",
+  "date_jst": "2026-12-04",
   "safe_to_confirm": true,
-  "available": 126,
+  "available": 124,
   "unavailable": 0,
-  "unknown": 1,
+  "unknown": 3,
   "pending": {},
   "retired": {}
 }
