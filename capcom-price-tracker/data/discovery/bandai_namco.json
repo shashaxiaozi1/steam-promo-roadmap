@@ -1,8 +1,8 @@
 {
-  "run_id": "20261210T142835Z",
+  "run_id": "20261211T150328Z",
   "sources": {
     "Bandai Namco Entertainment": 38,
-    "Bandai Namco Entertainment Inc.": 33,
+    "Bandai Namco Entertainment Inc.": 34,
     "BANDAI NAMCO Entertainment": 60,
     "BANDAI NAMCO Entertainment Inc.": 2,
     "Bandai Namco Entertainment ": 38,
@@ -10,7 +10,7 @@
     "Bandai Namco Games Inc.": 0,
     "Namco Bandai Games Inc.": 0
   },
-  "appids_seen": 133,
+  "appids_seen": 134,
   "errors": [],
   "candidates": [
     {
@@ -34,6 +34,19 @@
       ],
       "coming_soon": true,
       "steam_store_release_date": "To be announced",
+      "standard_package_ids": [],
+      "reason": "awaiting_US_preorder_or_release"
+    },
+    {
+      "appid": 4413800,
+      "status": "pending",
+      "game_name": "ARMORED CORE PRISONER'S VIGIL",
+      "steam_publishers": [
+        "FromSoftware, Inc.",
+        "Bandai Namco Entertainment Inc."
+      ],
+      "coming_soon": true,
+      "steam_store_release_date": "2027",
       "standard_package_ids": [],
       "reason": "awaiting_US_preorder_or_release"
     }
