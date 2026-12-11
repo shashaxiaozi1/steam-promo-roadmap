@@ -1,11 +1,11 @@
 {
-  "run_id": "20261210T143516Z",
+  "run_id": "20261211T150958Z",
   "sources": {
     "Capcom": 26,
-    "CAPCOM Co., Ltd.": 52,
+    "CAPCOM Co., Ltd.": 54,
     "Capcom U.S.A., Inc.": 1
   },
-  "appids_seen": 79,
+  "appids_seen": 81,
   "errors": [],
   "candidates": [
     {
@@ -21,6 +21,18 @@
       "reason": "awaiting_US_preorder_or_release"
     },
     {
+      "appid": 4270810,
+      "status": "pending",
+      "game_name": "Dead Rising Wreckoning",
+      "steam_publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "coming_soon": true,
+      "steam_store_release_date": "2028",
+      "standard_package_ids": [],
+      "reason": "awaiting_US_preorder_or_release"
+    },
+    {
       "appid": 4824610,
       "status": "pending",
       "game_name": "Resident Evil Veronica",
@@ -29,6 +41,18 @@
       ],
       "coming_soon": true,
       "steam_store_release_date": "2027",
+      "standard_package_ids": [],
+      "reason": "awaiting_US_preorder_or_release"
+    },
+    {
+      "appid": 5785190,
+      "status": "pending",
+      "game_name": "Ace Attorney: Next Chapter",
+      "steam_publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "coming_soon": true,
+      "steam_store_release_date": "To be announced",
       "standard_package_ids": [],
       "reason": "awaiting_US_preorder_or_release"
     }
