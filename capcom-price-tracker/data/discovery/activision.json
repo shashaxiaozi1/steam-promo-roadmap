@@ -1,18 +1,18 @@
 {
-  "run_id": "20261210T153602Z",
+  "run_id": "20261211T160950Z",
   "sources": {
-    "Activision": 70,
+    "Activision": 71,
     "Activision Publishing": 0,
     "Activision Publishing, Inc.": 0,
     "Activision (Excluding Japan and Asia)": 1
   },
-  "appids_seen": 71,
+  "appids_seen": 72,
   "errors": [],
   "candidates": [
     {
-      "appid": 4245560,
+      "appid": 4231510,
       "status": "pending",
-      "game_name": "Spyro™: A Realm Beyond",
+      "game_name": "The Simpsons™: Hit & Run",
       "steam_publishers": [
         "Activision"
       ],
@@ -20,6 +20,22 @@
       "steam_store_release_date": "To be announced",
       "standard_package_ids": [],
       "reason": "awaiting_US_preorder_or_release"
+    },
+    {
+      "appid": 4245560,
+      "status": "added",
+      "game_name": "Spyro™: A Realm Beyond",
+      "steam_publishers": [
+        "Activision"
+      ],
+      "coming_soon": true,
+      "steam_store_release_date": "Apr 2, 2027",
+      "standard_package_ids": [
+        1486149
+      ],
+      "package_id": 1486149,
+      "store_option_price_cents": 5999,
+      "first_sample_date_jst": "2026-12-12"
     }
   ]
 }
