@@ -1,12 +1,29 @@
 {
-  "run_id": "20261210T151741Z",
+  "run_id": "20261211T155208Z",
   "sources": {
-    "Warner Bros. Games": 18,
+    "Warner Bros. Games": 19,
     "Warner Bros. Interactive Entertainment": 32,
     "WB Games": 8,
     "Warner Bros. Interactive": 1
   },
-  "appids_seen": 51,
+  "appids_seen": 52,
   "errors": [],
-  "candidates": []
+  "candidates": [
+    {
+      "appid": 4266320,
+      "status": "added",
+      "game_name": "Injustice™ 3",
+      "steam_publishers": [
+        "Warner Bros. Games"
+      ],
+      "coming_soon": true,
+      "steam_store_release_date": "Apr 27, 2027",
+      "standard_package_ids": [
+        1943738
+      ],
+      "package_id": 1943738,
+      "store_option_price_cents": 6999,
+      "first_sample_date_jst": "2026-12-12"
+    }
+  ]
 }
