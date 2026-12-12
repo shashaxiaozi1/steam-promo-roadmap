@@ -1,5 +1,5 @@
 {
-  "run_id": "20261211T154217Z",
+  "run_id": "20261212T152519Z",
   "sources": {
     "Focus Entertainment": 75,
     "Focus Home Interactive": 3,
@@ -19,22 +19,6 @@
       "steam_store_release_date": "Mar 11, 2027",
       "standard_package_ids": [],
       "reason": "awaiting_US_preorder_or_release"
-    },
-    {
-      "appid": 3061930,
-      "status": "added",
-      "game_name": "CLUTCH",
-      "steam_publishers": [
-        "Focus Entertainment"
-      ],
-      "coming_soon": true,
-      "steam_store_release_date": "Mar 8, 2027",
-      "standard_package_ids": [
-        1088175
-      ],
-      "package_id": 1088175,
-      "store_option_price_cents": 5999,
-      "first_sample_date_jst": "2026-12-12"
     },
     {
       "appid": 3225710,
