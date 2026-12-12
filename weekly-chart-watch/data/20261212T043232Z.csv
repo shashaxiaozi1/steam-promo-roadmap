@@ -1,0 +1,2 @@
+observed_at_utc,date_jst,appid,game_name,currency,list_price_usd,sale_price_usd,discount_percent,price_source,status
+2026-12-12T04:32:32+00:00,2026-12-12,105600,Terraria,,,,,steam_us_appdetails_price_overview,http_403
