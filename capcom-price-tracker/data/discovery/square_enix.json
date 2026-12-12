@@ -1,11 +1,22 @@
 {
-  "run_id": "20261211T152855Z",
+  "run_id": "20261212T151227Z",
   "sources": {
-    "Square Enix": 158
+    "Square Enix": 159
   },
-  "appids_seen": 158,
+  "appids_seen": 159,
   "errors": [],
   "candidates": [
+    {
+      "appid": 8080,
+      "status": "review",
+      "game_name": "Kane and Lynch: Dead Men™",
+      "steam_publishers": [
+        "Square Enix"
+      ],
+      "coming_soon": false,
+      "steam_store_release_date": "Dec 13, 2007",
+      "reason": "older_or_undated_title_requires_review"
+    },
     {
       "appid": 8170,
       "status": "review",
