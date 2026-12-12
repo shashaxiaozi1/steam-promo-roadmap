@@ -1,5 +1,5 @@
 {
-  "run_id": "20261211T154614Z",
+  "run_id": "20261212T152921Z",
   "sources": {
     "2K": 85,
     "2K Games": 2,
@@ -39,7 +39,7 @@
         "2K"
       ],
       "coming_soon": true,
-      "steam_store_release_date": "To be announced",
+      "steam_store_release_date": "2028",
       "standard_package_ids": [],
       "reason": "awaiting_US_preorder_or_release"
     }
