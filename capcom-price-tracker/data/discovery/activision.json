@@ -1,5 +1,5 @@
 {
-  "run_id": "20261211T160950Z",
+  "run_id": "20261212T155258Z",
   "sources": {
     "Activision": 71,
     "Activision Publishing": 0,
@@ -20,22 +20,6 @@
       "steam_store_release_date": "To be announced",
       "standard_package_ids": [],
       "reason": "awaiting_US_preorder_or_release"
-    },
-    {
-      "appid": 4245560,
-      "status": "added",
-      "game_name": "Spyro™: A Realm Beyond",
-      "steam_publishers": [
-        "Activision"
-      ],
-      "coming_soon": true,
-      "steam_store_release_date": "Apr 2, 2027",
-      "standard_package_ids": [
-        1486149
-      ],
-      "package_id": 1486149,
-      "store_option_price_cents": 5999,
-      "first_sample_date_jst": "2026-12-12"
     }
   ]
 }
