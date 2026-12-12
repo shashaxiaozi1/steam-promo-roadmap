@@ -25753,5 +25753,6 @@ date_jst,publisher,expected_games,observed_games,missing_games,is_complete,missi
 2026-12-13,ROCKSTAR GAMES,13,13,0,1,,complete
 2026-12-13,SEGA,104,104,0,1,,complete
 2026-12-13,SQUARE ENIX,146,146,0,1,,complete
+2026-12-13,UBISOFT,141,140,1,0,4084710,incomplete
 2026-12-13,VALVE,18,18,0,1,,complete
 2026-12-13,WARNER BROS. GAMES,52,52,0,1,,complete
