@@ -30932,6 +30932,7 @@ date_jst,publisher,expected_games,observed_games,missing_games,is_complete,missi
 2026-12-14,VALVE,18,18,0,1,,complete
 2026-12-14,WARNER BROS. GAMES,52,52,0,1,,complete
 2026-12-14,XBOX GAME STUDIOS,68,68,0,1,,complete
+2026-12-15,2K,79,78,1,0,8870,incomplete
 2026-12-15,ACTIVISION,67,67,0,1,,complete
 2026-12-15,BANDAI NAMCO,127,127,0,1,,complete
 2026-12-15,BETHESDA SOFTWORKS,56,56,0,1,,complete
