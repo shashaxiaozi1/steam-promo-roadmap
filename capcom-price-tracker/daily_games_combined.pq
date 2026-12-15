@@ -12,7 +12,8 @@ let
         ),
     Games = Table.Combine({
         ReadCsv("daily_games.csv"),
-        ReadCsv("daily_games_koei_tecmo_history.csv")
+        ReadCsv("daily_games_koei_tecmo_history.csv"),
+        ReadCsv("daily_games_square_enix_history.csv")
     }),
     Typed = Table.TransformColumnTypes(Games, {
         {"date_jst", type date},

@@ -245,8 +245,11 @@ def write_daily_games(output: Path, games: list[dict]) -> None:
     """Keep sampled days in the primary feed and reuse the linked history feed."""
     primary = []
     publisher_history = []
+    square_history = []
     for row in games:
-        if row["publisher"] in {"KOEI TECMO", "BANDAI NAMCO"} and int(row["sample_count"]) == 0:
+        if row["publisher"] == "SQUARE ENIX" and int(row["sample_count"]) == 0:
+            square_history.append(row)
+        elif row["publisher"] in {"KOEI TECMO", "BANDAI NAMCO"} and int(row["sample_count"]) == 0:
             publisher_history.append(row)
         else:
             primary.append(row)
@@ -256,6 +259,9 @@ def write_daily_games(output: Path, games: list[dict]) -> None:
     history_path = directory / "daily_games_koei_tecmo_history.csv"
     if publisher_history or history_path.exists():
         atomic_csv(history_path, GAME_FIELDS, publisher_history)
+    square_path = directory / "daily_games_square_enix_history.csv"
+    if square_history or square_path.exists():
+        atomic_csv(square_path, GAME_FIELDS, square_history)
 
 
 def read_csv(path: Path) -> list[dict]:

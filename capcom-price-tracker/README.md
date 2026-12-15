@@ -148,13 +148,15 @@ Power Query 把第一行提升为标题；`date_jst` 设为日期，`appid` 和 
 
 ### 追加光荣特库摩和万代南梦宫逐款历史
 
-发行商热力图继续刷新 `daily_publishers.csv`。逐款查询由原来的 `daily_games.csv` 和新增的
-`daily_games_koei_tecmo_history.csv` 组成。后者收录光荣特库摩和万代南梦宫缺少实际采样的历史日期，沿用原文件名以兼容现有查询。每个发行商的
-同一 AppID、日期组合只出现一次，已采样的日期仍在前一文件中。
+发行商热力图继续刷新 `daily_publishers.csv`。逐款查询合并三份文件，保留原有列名。每款游戏的同一天只出现一次。
+
+- `daily_games.csv` 包含全部实际采样日及原有历史明细。
+- `daily_games_koei_tecmo_history.csv` 包含光荣特库摩和万代南梦宫的历史明细。
+- `daily_games_square_enix_history.csv` 包含 Square Enix 的历史明细。
 
 在 Power BI 的 **转换数据** 中选中现有逐款查询，从 [daily_games_combined.pq](daily_games_combined.pq)
 复制 M 代码到 **高级编辑器**，保留原查询名称，然后 **关闭并应用**。若查询已经包含自定义步骤，保留
-这些步骤，只把读取单个 CSV 的部分改为读取并追加两个来源。逐款矩阵和发行商切片器继续使用原查询。
+这些步骤，只把读取单个 CSV 的部分改为读取并追加三个来源。逐款矩阵和发行商切片器继续使用原查询。
 
 Power BI Service 发布之后，仍需在语义模型中单独配置**计划刷新**；GitHub 更新 CSV 不会主动推送到报表。
 Power BI Desktop 的“刷新”可以先手动验证链路。历史 CSV 会随采样增加；此 MVP 暂不做两年滚动窗口或三日合并。
@@ -200,3 +202,11 @@ Power BI Desktop 的“刷新”可以先手动验证链路。历史 CSV 会随�
 第二批核对了 231 个 Steam AppID，纳入 Focus Entertainment 72 款、2K 79 款、Rockstar Games 13 款、Warner Bros. Games 51 款。详见 `publisher_onboarding_west_batch2_20261110.csv`。第三批核对了 437 个 Steam AppID，纳入 Electronic Arts 146 款、Ubisoft 141 款、Activision 66 款、KRAFTON 20 款。详见 `publisher_onboarding_west_batch3_20261110.csv`。第四批核对了 178 个 Steam AppID，纳入 Bethesda Softworks 56 款、Xbox Game Studios 68 款、PlayStation Publishing LLC 24 款。详见 `publisher_onboarding_west_batch4_20261110.csv`。
 
 永久免费游玩（Free to Play）的本体不采价，也不进入促销率分母；付费本体限时降到零仍属于促销。
+
+## Square Enix 历史回填（2026-12-15）
+
+从 146 款跟踪作品中匹配 137 款的美国区价格记录。历史明细始于 2013-07-26 JST，首个完整发行商日为 2013-07-27。至 2026-11-09 共 351,602 个游戏日，含 71,367 个促销游戏日。自 2026-11-10 起全部使用原自动采样。旧版 Power BI 逐款查询需追加上方第三份 CSV，发行商汇总网址不变。
+
+`data/history/square_enix/sources` 保存 SteamDB 美元导出的 UTC 时间与成交展示价两列。末行空价为 2026-11-09 15:00 UTC 的排他截点，用于在 JST 午夜切换到自动采样。按 AppID 串联当期本体，历史 Package ID 留空。基准价按反复恢复的价格、长期价格及改价时间分段推定，详见 reviewed_periods.json。历史折扣按分段价格四舍五入推算。2013-07-25 前稀疏报价、无法判定的版本、零价及异常高价保留未知。首日按首次有效价格事件确定，若商店发售日明显更早则保留缺口。FFVII 新版 3837340 从首次报价 2026-02-24 UTC 起算，旧版 39140 的发售日不外推到新版。
+
+缺少美元历史文件的 AppID 为 242980、243000、243020、245010、319630、346830、574050、921590。1265920 的单品报价与跟踪合集口径未核实。这 9 款从实际采样开始纳入；历史分母只覆盖当时符合条件的已匹配作品。覆盖不足的日期不发布参与率，详见 `data/powerbi/square_enix_historical_coverage_gaps.csv`。

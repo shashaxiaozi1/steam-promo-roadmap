@@ -1,0 +1,2112 @@
+{
+  "games": {
+    "6870": {
+      "game_name": "Battlestations: Midway",
+      "eligible_start_utc": "2007-03-15T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T00:43:47+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "3491f7bf8b8dc8b0af17d95d6e82ea5f981bce66b81941fa2645e42d76bcb3e6",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T00:43:47+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "6.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "6880": {
+      "game_name": "Just Cause",
+      "eligible_start_utc": "2007-03-15T00:00:00+00:00",
+      "first_source_event_utc": "2012-10-27T17:23:07+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "1d322bf8a43806ac5ef11b6629597379d6a708f968e5880675e4d16752f96e6d",
+      "periods": [
+        {
+          "start_utc": "2012-10-27T17:23:07+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "6.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "7010": {
+      "game_name": "Project: Snowblind",
+      "eligible_start_utc": "2007-03-29T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T00:43:46+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "0672beb5f2966f535911b587326c769807c62e324ff2bbebe8841d1d3d26a7a1",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T00:43:46+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "5.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "8100": {
+      "game_name": "Conflict: Denied Ops",
+      "eligible_start_utc": "2008-02-08T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T00:43:47+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "8370e8a22530142f9a1cb6f5979dd2b935f8f168b285891010bbb31d2fa16648",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T00:43:47+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "5.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "8190": {
+      "game_name": "Just Cause 2",
+      "eligible_start_utc": "2010-03-23T00:00:00+00:00",
+      "first_source_event_utc": "2012-10-27T17:23:07+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "58a4561ac8d97fd2253dc42adc8401db14b6533107c16bc6ee6931a79c9fe462",
+      "periods": [
+        {
+          "start_utc": "2012-10-27T17:23:07+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "14.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "9350": {
+      "game_name": "Supreme Commander",
+      "eligible_start_utc": "2011-09-28T00:00:00+00:00",
+      "first_source_event_utc": "2012-10-04T17:03:07+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "987f88de8b5bcadbb3b8284d12d66fcf37a0f1bea36d716fb600a07750d545b0",
+      "periods": [
+        {
+          "start_utc": "2012-10-04T17:03:07+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:43+00:00",
+          "list_price_usd": "14.99"
+        },
+        {
+          "start_utc": "2018-06-09T00:20:11+00:00",
+          "list_price_usd": "12.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "9420": {
+      "game_name": "Supreme Commander: Forged Alliance",
+      "eligible_start_utc": "2011-09-28T00:00:00+00:00",
+      "first_source_event_utc": "2012-10-04T17:03:07+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "153b3b18a0b9d96373e5e4f206b853876ca3a254b73b4dc1b1db542555119b93",
+      "periods": [
+        {
+          "start_utc": "2012-10-04T17:03:07+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:43+00:00",
+          "list_price_usd": "14.99"
+        },
+        {
+          "start_utc": "2018-06-09T00:20:12+00:00",
+          "list_price_usd": "12.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "23300": {
+      "game_name": "Yosumin!™",
+      "eligible_start_utc": "2009-05-26T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T14:23:41+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "982ead45e135c36dff47c45f9e9fa8177e6cec750cee45c7ec1a2a53cb7c3573",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T14:23:41+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:45+00:00",
+          "list_price_usd": "5.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "23380": {
+      "game_name": "Gyromancer",
+      "eligible_start_utc": "2009-11-18T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-25T22:48:30+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "73b082d6ca5818740098e3993028a08249527d64727ab256b176f1fd50c48751",
+      "periods": [
+        {
+          "start_utc": "2012-11-25T22:48:30+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:45+00:00",
+          "list_price_usd": "5.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "28000": {
+      "game_name": "Kane & Lynch 2: Dog Days",
+      "eligible_start_utc": "2010-08-17T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T00:43:46+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "74e931658cd789bef526cd065d8a7721434f22a3fbfdc4076d88ac9704b044a8",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T00:43:46+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "9.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "34600": {
+      "game_name": "Order of War™",
+      "eligible_start_utc": "2009-09-17T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T00:43:47+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "3a65623cc98cf03bda09248c7e3b7647e6797f70a9ffecf8598c0ddbc428f8c5",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T00:43:47+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "7.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "35000": {
+      "game_name": "Mini Ninjas",
+      "eligible_start_utc": "2009-09-08T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-25T22:48:19+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "ef4a9ecdde5832327d1823fa6b259d20f39189f1fd34e5dbfefdad06d2a74cd9",
+      "periods": [
+        {
+          "start_utc": "2012-11-25T22:48:19+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "9.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "35070": {
+      "game_name": "Flora's Fruit Farm",
+      "eligible_start_utc": "2009-10-01T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T00:43:47+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "7ea5d174b536ab197a7c87f5d436b0fbec024ab8754b1867f2287b092a44383a",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T00:43:47+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "3.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "39110": {
+      "game_name": "SEASON OF MYSTERY: The Cherry Blossom Murders",
+      "eligible_start_utc": "2010-02-03T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T00:43:47+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e02d9d1a0aa12fe508a543b2f060521792f49f36c9b982097edc3fb493c3999a",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T00:43:47+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "4.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "39150": {
+      "game_name": "FINAL FANTASY VIII",
+      "eligible_start_utc": "2013-12-05T00:00:00+00:00",
+      "first_source_event_utc": "2013-12-07T05:31:51+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "ef9f64897f332106df7847feb9849d9b897c884c92f3808fa64a44ab4db33e95",
+      "periods": [
+        {
+          "start_utc": "2013-12-07T05:31:51+00:00",
+          "list_price_usd": "11.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "39160": {
+      "game_name": "Dungeon Siege III",
+      "eligible_start_utc": "2011-06-20T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-25T22:48:18+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e2a8927918cfa03d9bb8a363022830f16d0fac4789fb62b52a5ac8ce2791c376",
+      "periods": [
+        {
+          "start_utc": "2012-11-25T22:48:18+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "14.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "39190": {
+      "game_name": "Dungeon Siege",
+      "eligible_start_utc": "2011-04-05T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T07:03:54+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "882013caa656ec017da935764a70090db35f49e280144119b4cde8c80c46d191",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T07:03:54+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "6.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "39200": {
+      "game_name": "Dungeon Siege II",
+      "eligible_start_utc": "2005-08-16T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T07:03:54+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "a601a922acbe3f4627c39dba68e59c9b696419b9dddf8f0424fa7e572338a2d3",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T07:03:54+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "6.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "39210": {
+      "game_name": "FINAL FANTASY XIV Online",
+      "eligible_start_utc": "2014-02-18T00:00:00+00:00",
+      "first_source_event_utc": "2015-04-26T09:05:05+00:00",
+      "historical_edition": "Historical base game",
+      "source_sha256": "72e28ff3ad439397dda09c99749e46b55fb2968506608dda590369d1918e0ff1",
+      "periods": [
+        {
+          "start_utc": "2015-04-26T09:05:05+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "40100": {
+      "game_name": "Supreme Commander 2",
+      "eligible_start_utc": "2010-03-01T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-25T22:48:23+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "51e0e08f6e388b88158fe007023bbbbf6b230e7b60aef70aac30ea991ccd1c13",
+      "periods": [
+        {
+          "start_utc": "2012-11-25T22:48:23+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "12.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "43000": {
+      "game_name": "Front Mission Evolved",
+      "eligible_start_utc": "2010-09-28T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T00:43:47+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "d233a55da28f4e68853af0cc4cd6e8bcfc5ee89959ce8ad417ae471746cec780",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T00:43:47+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:45+00:00",
+          "list_price_usd": "9.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "200010": {
+      "game_name": "Quantum Conundrum",
+      "eligible_start_utc": "2012-06-21T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T07:03:54+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "9939acac5ea17291aec4a5e0de549779da9d7dc62efed9f7d867bf11e018d33e",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T07:03:54+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "8.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "202370": {
+      "game_name": "Scary Girl",
+      "eligible_start_utc": "2012-04-09T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T14:23:30+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "10dc50eb4c064f11fc3ec6c2c2cb8be3228f8db9b89879299d116bd4075c1507",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T14:23:30+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "6.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "211780": {
+      "game_name": "Conflict Desert Storm™",
+      "eligible_start_utc": "2012-05-28T00:00:00+00:00",
+      "first_source_event_utc": "2012-11-22T07:03:52+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "f79f60a07a4a5aabfac2ccf1e7ad7767369fe7be5cae295b1962eb6f4c2afbf4",
+      "periods": [
+        {
+          "start_utc": "2012-11-22T07:03:52+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "6.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "225540": {
+      "game_name": "Just Cause™ 3",
+      "eligible_start_utc": "2015-04-28T19:30:03+00:00",
+      "first_source_event_utc": "2015-04-28T19:30:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "b6c83b40d5304b18be83a0db789e57e167cb189375792d88e89d8c480e744de9",
+      "periods": [
+        {
+          "start_utc": "2015-04-28T19:30:03+00:00",
+          "list_price_usd": "59.99"
+        },
+        {
+          "start_utc": "2017-06-08T21:40:10+00:00",
+          "list_price_usd": "49.99"
+        },
+        {
+          "start_utc": "2018-01-19T02:00:23+00:00",
+          "list_price_usd": "29.99"
+        },
+        {
+          "start_utc": "2019-02-11T20:30:15+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "230330": {
+      "game_name": "FINAL FANTASY® XI: Ultimate Collection Seekers Edition",
+      "eligible_start_utc": "2013-04-19T00:00:00+00:00",
+      "first_source_event_utc": "2013-07-25T15:40:44+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "03eb842bf3d8a7110b486732d5e7d58b3524b110159c391e42fab69acbea09d2",
+      "periods": [
+        {
+          "start_utc": "2013-07-25T15:40:44+00:00",
+          "list_price_usd": "39.99"
+        },
+        {
+          "start_utc": "2017-10-06T22:20:15+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "233290": {
+      "game_name": "Murdered: Soul Suspect",
+      "eligible_start_utc": "2014-03-21T11:28:33+00:00",
+      "first_source_event_utc": "2014-03-21T11:28:33+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "5fdc09539f9f9f56fd4d43047bad49a12e06f8b07889f6b5413499331adb320a",
+      "periods": [
+        {
+          "start_utc": "2014-03-21T11:28:33+00:00",
+          "list_price_usd": "49.99"
+        },
+        {
+          "start_utc": "2014-11-18T05:20:52+00:00",
+          "list_price_usd": "29.99"
+        },
+        {
+          "start_utc": "2019-04-29T03:40:19+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "239120": {
+      "game_name": "Final Fantasy III (3D Remake)",
+      "eligible_start_utc": "2014-05-27T00:00:00+00:00",
+      "first_source_event_utc": "2014-05-28T04:30:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "6194e583447074eafe73d6487bab8b9f6b14ae384d85d6a720bc14ef9c01c6d6",
+      "periods": [
+        {
+          "start_utc": "2014-05-28T04:30:03+00:00",
+          "list_price_usd": "15.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "242940": {
+      "game_name": "Anachronox",
+      "eligible_start_utc": "2013-10-17T00:00:00+00:00",
+      "first_source_event_utc": "2013-10-18T04:40:27+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "b33eeb96860c59d60ff8820fe60121fa26546e2933d28853c599e6650e3d897f",
+      "periods": [
+        {
+          "start_utc": "2013-10-18T04:40:27+00:00",
+          "list_price_usd": "6.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "292120": {
+      "game_name": "FINAL FANTASY® XIII",
+      "eligible_start_utc": "2014-09-18T17:15:03+00:00",
+      "first_source_event_utc": "2014-09-18T17:15:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "a52f2f703894d6340597eb0423b65cb1ea2f3b0dccc5ce9bbf9eab6277701098",
+      "periods": [
+        {
+          "start_utc": "2014-09-18T17:15:03+00:00",
+          "list_price_usd": "15.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "292140": {
+      "game_name": "FINAL FANTASY® XIII-2",
+      "eligible_start_utc": "2014-11-11T17:24:05+00:00",
+      "first_source_event_utc": "2014-11-11T17:24:05+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "6bff7594ec32c16e8b8fa1ca97dca0a1319b967c21a6162bd76adc5fda00b878",
+      "periods": [
+        {
+          "start_utc": "2014-11-11T17:24:05+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "307690": {
+      "game_name": "Sleeping Dogs: Definitive Edition",
+      "eligible_start_utc": "2014-10-01T17:43:38+00:00",
+      "first_source_event_utc": "2014-10-01T17:43:38+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "1bddef351beff4318e407b7d3e0ac961b374f1146fc67b0c5146a38289f4abcf",
+      "periods": [
+        {
+          "start_utc": "2014-10-01T17:43:38+00:00",
+          "list_price_usd": "29.99"
+        },
+        {
+          "start_utc": "2019-04-26T16:30:19+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "308060": {
+      "game_name": "Black The Fall",
+      "eligible_start_utc": "2014-07-04T14:45:52+00:00",
+      "first_source_event_utc": "2014-07-04T14:45:52+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "30c921b2deb313b4ce33ecfce310efd4d7387c0648e12d96bb83498c99af0b76",
+      "periods": [
+        {
+          "start_utc": "2014-07-04T14:45:52+00:00",
+          "list_price_usd": "8.99"
+        },
+        {
+          "start_utc": "2017-07-11T15:50:07+00:00",
+          "list_price_usd": "14.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "312750": {
+      "game_name": "Final Fantasy IV (3D Remake)",
+      "eligible_start_utc": "2014-09-17T00:00:00+00:00",
+      "first_source_event_utc": "2014-09-18T04:30:28+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "708b273474e785587d436e92dd006d6ee13491e9172f75f9c6685f06371f22d9",
+      "periods": [
+        {
+          "start_utc": "2014-09-18T04:30:28+00:00",
+          "list_price_usd": "15.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "340170": {
+      "game_name": "FINAL FANTASY TYPE-0™ HD",
+      "eligible_start_utc": "2015-07-28T16:00:02+00:00",
+      "first_source_event_utc": "2015-07-28T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "60bae085eee68c8ba5149093c2efac113caba0b19942254987834d966e05543b",
+      "periods": [
+        {
+          "start_utc": "2015-07-28T16:00:02+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "345350": {
+      "game_name": "LIGHTNING RETURNS™: FINAL FANTASY® XIII",
+      "eligible_start_utc": "2015-12-10T15:40:10+00:00",
+      "first_source_event_utc": "2015-12-10T15:40:10+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "abc52fa205f6168b4a61c8c5c3dfe1f8e2848f90240a85cddb3b19c995da624d",
+      "periods": [
+        {
+          "start_utc": "2015-12-10T15:40:10+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "359870": {
+      "game_name": "FINAL FANTASY X/X-2 HD Remaster",
+      "eligible_start_utc": "2016-05-12T16:10:27+00:00",
+      "first_source_event_utc": "2016-05-12T16:10:27+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "14f73cd74a9d3e45647555fc464605bc24f1ab70dfaca42b58bcc7b8e78f4eeb",
+      "periods": [
+        {
+          "start_utc": "2016-05-12T16:10:27+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "377840": {
+      "game_name": "FINAL FANTASY IX",
+      "eligible_start_utc": "2016-04-14T07:10:06+00:00",
+      "first_source_event_utc": "2016-04-14T07:10:06+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e01cc6484839f14a779ca27b06b89db65811d28e9e84677d6be7a9c78a779471",
+      "periods": [
+        {
+          "start_utc": "2016-04-14T07:10:06+00:00",
+          "list_price_usd": "20.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "410850": {
+      "game_name": "DRAGON QUEST HEROES™ Slime Edition",
+      "eligible_start_utc": "2015-11-19T17:05:07+00:00",
+      "first_source_event_utc": "2015-11-19T17:05:07+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e4247897a3eb29c31d638c7cccd96adfc99da722895eab9b50c5eb40a5fe83c7",
+      "periods": [
+        {
+          "start_utc": "2015-11-19T17:05:07+00:00",
+          "list_price_usd": "59.99"
+        },
+        {
+          "start_utc": "2016-10-24T21:40:18+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "436290": {
+      "game_name": "Children of Zodiarcs",
+      "eligible_start_utc": "2017-07-18T16:00:06+00:00",
+      "first_source_event_utc": "2017-07-18T16:00:06+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "02c599a4263bea5f946aaa00ba5d4700b801137c290515c7accd4e9c38ac7ac3",
+      "periods": [
+        {
+          "start_utc": "2017-07-18T16:00:06+00:00",
+          "list_price_usd": "17.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "441830": {
+      "game_name": "I am Setsuna",
+      "eligible_start_utc": "2016-05-24T16:30:14+00:00",
+      "first_source_event_utc": "2016-05-24T16:30:14+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "587f6f1b08f4f0e5bb5e5bcb128c2fdaad432753af966cd88be9f1034fb8e170",
+      "periods": [
+        {
+          "start_utc": "2016-05-24T16:30:14+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "524220": {
+      "game_name": "NieR:Automata™",
+      "eligible_start_utc": "2017-03-03T16:50:13+00:00",
+      "first_source_event_utc": "2017-03-03T16:50:13+00:00",
+      "historical_edition": "Historical base game",
+      "source_sha256": "28280a3964689da3c125db3b7bd2f6c8a3d8f517b5c6d60b6002db2a5aeabe0a",
+      "periods": [
+        {
+          "start_utc": "2017-03-03T16:50:13+00:00",
+          "list_price_usd": "59.99"
+        },
+        {
+          "start_utc": "2019-02-26T17:20:12+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01",
+      "historical_edition_periods": [
+        {
+          "start_utc": "2019-02-26T17:20:12+00:00",
+          "tracked_edition": "NieR:Automata™ Game of the YoRHa Edition"
+        }
+      ]
+    },
+    "525240": {
+      "game_name": "LOST SPHEAR",
+      "eligible_start_utc": "2017-07-26T22:00:14+00:00",
+      "first_source_event_utc": "2017-07-26T22:00:14+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "35bfe6011769aa4e4b8306bd5fd2b99752cdf6bc483f5a523b7a1e59c9c16bb6",
+      "periods": [
+        {
+          "start_utc": "2017-07-26T22:00:14+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "546900": {
+      "game_name": "Fear Effect Sedna",
+      "eligible_start_utc": "2018-03-06T17:00:11+00:00",
+      "first_source_event_utc": "2018-03-06T17:00:11+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "cc49b3b4cdc1f99aa8e82630d9b2d1b81d0af71f2a2a560b3a24bb5eca9fbb11",
+      "periods": [
+        {
+          "start_utc": "2018-03-06T17:00:11+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "552700": {
+      "game_name": "WORLD OF FINAL FANTASY®",
+      "eligible_start_utc": "2017-11-21T17:10:10+00:00",
+      "first_source_event_utc": "2017-11-21T17:10:10+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "3b3e79bd94015e9b4cd3c4fd1f6ec387cc16a944423c0a6bfd17a878a4a25f28",
+      "periods": [
+        {
+          "start_utc": "2017-11-21T17:10:10+00:00",
+          "list_price_usd": "39.99"
+        },
+        {
+          "start_utc": "2018-11-06T16:40:31+00:00",
+          "list_price_usd": "24.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "554620": {
+      "game_name": "Life is Strange: Before the Storm",
+      "eligible_start_utc": "2017-06-12T16:30:08+00:00",
+      "first_source_event_utc": "2017-06-12T16:30:08+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "9b2dfd369480be672250f00be6d445c57bce2a3dd6252eb348c64df0f5051543",
+      "periods": [
+        {
+          "start_utc": "2017-06-12T16:30:08+00:00",
+          "list_price_usd": "16.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "595520": {
+      "game_name": "FINAL FANTASY XII THE ZODIAC AGE",
+      "eligible_start_utc": "2018-02-01T17:00:08+00:00",
+      "first_source_event_utc": "2018-02-01T17:00:08+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "23121c5fce927e95500c5c3b8f031144bd446f2cb5668b3b4bb6d2ca3d3a847f",
+      "periods": [
+        {
+          "start_utc": "2018-02-01T17:00:08+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "606370": {
+      "game_name": "Romancing SaGa 2™",
+      "eligible_start_utc": "2017-12-15T08:50:12+00:00",
+      "first_source_event_utc": "2017-12-15T08:50:12+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "23adf17a6ddbcf2ceebe8abf44978562015451f2a518efb01910e489ff4da864",
+      "periods": [
+        {
+          "start_utc": "2017-12-15T08:50:12+00:00",
+          "list_price_usd": "24.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "609150": {
+      "game_name": "STAR OCEAN™ - THE LAST HOPE -™ 4K & Full HD Remaster",
+      "eligible_start_utc": "2017-11-28T17:00:08+00:00",
+      "first_source_event_utc": "2017-11-28T17:00:08+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "d247fbc6bc1d0be1ddee9a82624b2296a8bbf57a0b2f60039e699a5e007d67c2",
+      "periods": [
+        {
+          "start_utc": "2017-11-28T17:00:08+00:00",
+          "list_price_usd": "20.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "613830": {
+      "game_name": "CHRONO TRIGGER®",
+      "eligible_start_utc": "2018-02-27T17:00:12+00:00",
+      "first_source_event_utc": "2018-02-27T17:00:12+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "32b0c479fbc4c96e9063612b2162d7ebc19c853285565b4c845c348e4916fa91",
+      "periods": [
+        {
+          "start_utc": "2018-02-27T17:00:12+00:00",
+          "list_price_usd": "14.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "614090": {
+      "game_name": "Deadbeat Heroes",
+      "eligible_start_utc": "2017-10-10T16:00:06+00:00",
+      "first_source_event_utc": "2017-10-10T16:00:06+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "de0e58171c97eff30905863518f95c55df0c1ba79668639776e7d16937edbf57",
+      "periods": [
+        {
+          "start_utc": "2017-10-10T16:00:06+00:00",
+          "list_price_usd": "14.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "629860": {
+      "game_name": "Spelunker Party!",
+      "eligible_start_utc": "2017-09-26T16:10:20+00:00",
+      "first_source_event_utc": "2017-09-26T16:10:20+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "2d1ff414fb19c52d0b1f77be1a5b6474397790742d52a1eb875ed16a3bb569f4",
+      "periods": [
+        {
+          "start_utc": "2017-09-26T16:10:20+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "637650": {
+      "game_name": "FINAL FANTASY XV WINDOWS EDITION",
+      "eligible_start_utc": "2018-02-01T17:10:14+00:00",
+      "first_source_event_utc": "2018-02-01T17:10:14+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "d5639c3c6db887ee26eb19d88538ca2d632708b9ae1441bae9a98f91cb515c79",
+      "periods": [
+        {
+          "start_utc": "2018-02-01T17:10:14+00:00",
+          "list_price_usd": "49.99"
+        },
+        {
+          "start_utc": "2019-11-19T17:10:13+00:00",
+          "list_price_usd": "34.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "637670": {
+      "game_name": "Secret of Mana",
+      "eligible_start_utc": "2017-08-25T16:20:12+00:00",
+      "first_source_event_utc": "2017-08-25T16:20:12+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e16941a1d0744f0e61173329ed9ea3da75d70265933ade8a3848d0df744020d6",
+      "periods": [
+        {
+          "start_utc": "2017-08-25T16:20:12+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "680420": {
+      "game_name": "OUTRIDERS",
+      "eligible_start_utc": "2020-10-01T16:10:06+00:00",
+      "first_source_event_utc": "2020-10-01T16:10:06+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "f0aa187cd588036a0505315848d9907d02e02c93ea73b5a95698340e4386226b",
+      "periods": [
+        {
+          "start_utc": "2020-10-01T16:10:06+00:00",
+          "list_price_usd": "59.99"
+        },
+        {
+          "start_utc": "2022-04-21T16:05:03+00:00",
+          "list_price_usd": "39.99"
+        },
+        {
+          "start_utc": "2024-02-08T17:15:02+00:00",
+          "list_price_usd": null
+        },
+        {
+          "start_utc": "2024-02-08T17:20:02+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "686720": {
+      "game_name": "SaGa SCARLET GRACE: AMBITIONS™",
+      "eligible_start_utc": "2018-08-01T00:00:00+00:00",
+      "first_source_event_utc": "2019-12-03T17:10:04+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "3c86b29f0b3047b09b16029ffd96637fbf4b36ccf1c371b79b9d32f22c028e99",
+      "periods": [
+        {
+          "start_utc": "2019-12-03T17:10:04+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "687260": {
+      "game_name": "Tokyo Dark",
+      "eligible_start_utc": "2017-09-07T10:10:11+00:00",
+      "first_source_event_utc": "2017-09-07T10:10:11+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "49cc24ec8a48917e814548143fd686e3c1d192c21574e1cdec391ef0309eb9e4",
+      "periods": [
+        {
+          "start_utc": "2017-09-07T10:10:11+00:00",
+          "list_price_usd": "17.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "692360": {
+      "game_name": "Tales of Wedding Rings VR",
+      "eligible_start_utc": "2018-09-24T15:10:05+00:00",
+      "first_source_event_utc": "2018-09-24T15:10:05+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "9a6553f57be3b1dff5d369825b2d47fe8a4e544222ca4eb5326d13abc2d9070a",
+      "periods": [
+        {
+          "start_utc": "2018-09-24T15:10:05+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "714370": {
+      "game_name": "LEFT ALIVE™",
+      "eligible_start_utc": "2018-10-09T16:10:14+00:00",
+      "first_source_event_utc": "2018-10-09T16:10:14+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "33fc7d086f0002b689eac7c97c82fa6ad838bf81b8606518710c2b87d1cf258c",
+      "periods": [
+        {
+          "start_utc": "2018-10-09T16:10:14+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "790540": {
+      "game_name": "THE QUIET MAN™",
+      "eligible_start_utc": "2018-11-01T16:10:33+00:00",
+      "first_source_event_utc": "2018-11-01T16:10:33+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "d36491128b6d024106236c54bd841c40f09b653b6ef873781ca22b84eb366d7b",
+      "periods": [
+        {
+          "start_utc": "2018-11-01T16:10:33+00:00",
+          "list_price_usd": "14.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "921570": {
+      "game_name": "OCTOPATH TRAVELER™",
+      "eligible_start_utc": "2019-05-16T16:00:11+00:00",
+      "first_source_event_utc": "2019-05-16T16:00:11+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "16dc7a67b20b4c5e9a6fbd35ac63bb2650ec7a71c9ddebf4df00def6b655d93e",
+      "periods": [
+        {
+          "start_utc": "2019-05-16T16:00:11+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "924980": {
+      "game_name": "Trials of Mana",
+      "eligible_start_utc": "2019-09-04T23:10:05+00:00",
+      "first_source_event_utc": "2019-09-04T23:10:05+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e3b12a3a20dc968fd78149a11bb51ed36ff002447e7d1879084f02618d386887",
+      "periods": [
+        {
+          "start_utc": "2019-09-04T23:10:05+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "936790": {
+      "game_name": "Life is Strange: True Colors",
+      "eligible_start_utc": "2021-09-09T16:05:06+00:00",
+      "first_source_event_utc": "2021-09-09T16:05:06+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "bc09608b6126b37e340e3487d89d25b40a9659a9d6c2751045d06ee2bb882f46",
+      "periods": [
+        {
+          "start_utc": "2021-09-09T16:05:06+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "952540": {
+      "game_name": "Romancing SaGa 3™",
+      "eligible_start_utc": "2019-11-11T16:40:03+00:00",
+      "first_source_event_utc": "2019-11-11T16:40:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "acb11b9d920a15526590a87d2ae7dda0d3c97579bd1cab73790d04de148ea11c",
+      "periods": [
+        {
+          "start_utc": "2019-11-11T16:40:03+00:00",
+          "list_price_usd": "28.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "987720": {
+      "game_name": "ONINAKI",
+      "eligible_start_utc": "2019-07-23T16:10:08+00:00",
+      "first_source_event_utc": "2019-07-23T16:10:08+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "3c8e4619f0d298993e59004f04b17e49d444b3086c20a1a693c23665e5531a02",
+      "periods": [
+        {
+          "start_utc": "2019-07-23T16:10:08+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "989550": {
+      "game_name": "Million Arthur: Arcana Blood",
+      "eligible_start_utc": "2019-06-20T16:10:13+00:00",
+      "first_source_event_utc": "2019-06-20T16:10:13+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "ac5a46964f767827bd41a526b04580155c95a09b381f3c20fce64f0433e00e34",
+      "periods": [
+        {
+          "start_utc": "2019-06-20T16:10:13+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1004640": {
+      "game_name": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+      "eligible_start_utc": "2025-06-05T16:00:02+00:00",
+      "first_source_event_utc": "2025-06-05T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "5fda2b3d5853b6314f809c1d8cc7065bfa93b4c41c8432e7752621c3c63f4ae6",
+      "periods": [
+        {
+          "start_utc": "2025-06-05T16:00:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1026680": {
+      "game_name": "FINAL FANTASY VIII - REMASTERED",
+      "eligible_start_utc": "2019-08-20T16:10:05+00:00",
+      "first_source_event_utc": "2019-08-20T16:10:05+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "a5e5f2029df92e24edfe1510710115b5d79870a64a1febd0a198d9ff41c85ccc",
+      "periods": [
+        {
+          "start_utc": "2019-08-20T16:10:05+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1072420": {
+      "game_name": "DRAGON QUEST BUILDERS™ 2",
+      "eligible_start_utc": "2019-11-18T17:10:04+00:00",
+      "first_source_event_utc": "2019-11-18T17:10:04+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "7e18d59530fb2db1577f4566c04419f7baeff6f08aaabc8dc87cde18898368c2",
+      "periods": [
+        {
+          "start_utc": "2019-11-18T17:10:04+00:00",
+          "list_price_usd": "59.99"
+        },
+        {
+          "start_utc": "2021-05-04T01:25:04+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1113560": {
+      "game_name": "NieR Replicant™ ver.1.22474487139...",
+      "eligible_start_utc": "2020-09-24T16:10:06+00:00",
+      "first_source_event_utc": "2020-09-24T16:10:06+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "a0db470e7eef9db418e5da9093ef7086a319cc25780534841e6e15d87ecc295d",
+      "periods": [
+        {
+          "start_utc": "2020-09-24T16:10:06+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1113570": {
+      "game_name": "Voice of Cards: The Isle Dragon Roars",
+      "eligible_start_utc": "2021-09-24T16:15:21+00:00",
+      "first_source_event_utc": "2021-09-24T16:15:21+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "50331731e83228568aac9b4a52c8b0cb883776da913a40e5ff5afa814348eba7",
+      "periods": [
+        {
+          "start_utc": "2021-09-24T16:15:21+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1133760": {
+      "game_name": "CHRONO CROSS: THE RADICAL DREAMERS EDITION",
+      "eligible_start_utc": "2022-02-10T16:05:02+00:00",
+      "first_source_event_utc": "2022-02-10T16:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "0ce5ea56c978840fd9449371d3c7ff4b1e2d848d51074494d28f3efeb9217354",
+      "periods": [
+        {
+          "start_utc": "2022-02-10T16:05:02+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1173770": {
+      "game_name": "FINAL FANTASY",
+      "eligible_start_utc": "2021-06-30T16:05:09+00:00",
+      "first_source_event_utc": "2021-06-30T16:05:09+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "764a9c9b6fbf8bcefe3835abb6d22be007ae9b404c1519f1929e0c54c154a239",
+      "periods": [
+        {
+          "start_utc": "2021-06-30T16:05:09+00:00",
+          "list_price_usd": "11.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1173780": {
+      "game_name": "FINAL FANTASY II",
+      "eligible_start_utc": "2021-06-30T16:10:09+00:00",
+      "first_source_event_utc": "2021-06-30T16:10:09+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "43e5c542cee0597dd5fb65245fb2db61d775138ddcebb351b63db1299debe5a0",
+      "periods": [
+        {
+          "start_utc": "2021-06-30T16:10:09+00:00",
+          "list_price_usd": "11.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1173790": {
+      "game_name": "FINAL FANTASY III",
+      "eligible_start_utc": "2021-06-30T16:10:22+00:00",
+      "first_source_event_utc": "2021-06-30T16:10:22+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "ac40f3a26efd22a072c746614cdb964595c7621a2ff923a60c0b890829881329",
+      "periods": [
+        {
+          "start_utc": "2021-06-30T16:10:22+00:00",
+          "list_price_usd": "17.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1173800": {
+      "game_name": "FINAL FANTASY IV",
+      "eligible_start_utc": "2021-08-24T16:05:03+00:00",
+      "first_source_event_utc": "2021-08-24T16:05:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "29ef832485da122f8459c6c1b2fc8526e31604b7dbe6288cbe172c9d3fc0c557",
+      "periods": [
+        {
+          "start_utc": "2021-08-24T16:05:03+00:00",
+          "list_price_usd": "17.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1173810": {
+      "game_name": "FINAL FANTASY V",
+      "eligible_start_utc": "2021-10-27T16:05:13+00:00",
+      "first_source_event_utc": "2021-10-27T16:05:13+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "4656a36742a6ddbd70a65383c0b3b90a03f13b2a493307d7be83bdcec2f6330c",
+      "periods": [
+        {
+          "start_utc": "2021-10-27T16:05:13+00:00",
+          "list_price_usd": "17.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1173820": {
+      "game_name": "FINAL FANTASY VI",
+      "eligible_start_utc": "2022-02-09T17:00:02+00:00",
+      "first_source_event_utc": "2022-02-09T17:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "8d9af4147c1d1fab1e195e2e908e7ac8fca15ce91c0ac2476aa50839e406ec02",
+      "periods": [
+        {
+          "start_utc": "2022-02-09T17:00:02+00:00",
+          "list_price_usd": "17.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1175830": {
+      "game_name": "Legend of Mana",
+      "eligible_start_utc": "2021-02-18T17:00:07+00:00",
+      "first_source_event_utc": "2021-02-18T17:00:07+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "141bfb67e806c3b6612c22e0ce9e5686619cc5811ad19bbae3e5913d829ca700",
+      "periods": [
+        {
+          "start_utc": "2021-02-18T17:00:07+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1295270": {
+      "game_name": "SaGa Frontier Remastered",
+      "eligible_start_utc": "2021-03-11T17:05:05+00:00",
+      "first_source_event_utc": "2021-03-11T17:05:05+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "a29038732907d20e848ecb732cd570d3e3bc9a3bf1421be84c41a4fb1f130179",
+      "periods": [
+        {
+          "start_utc": "2021-03-11T17:05:05+00:00",
+          "list_price_usd": "24.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1295510": {
+      "game_name": "DRAGON QUEST® XI S: Echoes of an Elusive Age™ - Definitive Edition",
+      "eligible_start_utc": "2020-07-23T18:10:21+00:00",
+      "first_source_event_utc": "2020-07-23T18:10:21+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "f87ad767c813c27afeb0e5c52cf8aaabe75350fdf3cad3bf6a3bdc9f5e2e4bf7",
+      "periods": [
+        {
+          "start_utc": "2020-07-23T18:10:21+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1341050": {
+      "game_name": "BALAN WONDERWORLD",
+      "eligible_start_utc": "2020-09-17T15:20:08+00:00",
+      "first_source_event_utc": "2020-09-17T15:20:08+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "77ffed02f59f2983d5d24af2068d33797a6afed1bc3712e25526b5bd69d1a75e",
+      "periods": [
+        {
+          "start_utc": "2020-09-17T15:20:08+00:00",
+          "list_price_usd": "59.99"
+        },
+        {
+          "start_utc": "2021-06-11T16:05:08+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1358700": {
+      "game_name": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
+      "eligible_start_utc": "2023-04-06T16:00:02+00:00",
+      "first_source_event_utc": "2023-04-06T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "856dd8f2eb7947dfde55ae61144e22d68715ad3fec10b1e9a3b6ab9edd76edee",
+      "periods": [
+        {
+          "start_utc": "2023-04-06T16:00:02+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1393370": {
+      "game_name": "Actraiser Renaissance",
+      "eligible_start_utc": "2021-09-23T23:05:10+00:00",
+      "first_source_event_utc": "2021-09-23T23:05:10+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "7b44e306d809924b70418567aea104b91411939916bc88f945b30223c2c12812",
+      "periods": [
+        {
+          "start_utc": "2021-09-23T23:05:10+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1399080": {
+      "game_name": "The DioField Chronicle",
+      "eligible_start_utc": "2022-07-06T16:10:02+00:00",
+      "first_source_event_utc": "2022-07-06T16:10:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e2a874859c949ac425b55ae18af0830bd0730599534fa4e5ccef6bb0092244be",
+      "periods": [
+        {
+          "start_utc": "2022-07-06T16:10:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1446650": {
+      "game_name": "BRAVELY DEFAULT II",
+      "eligible_start_utc": "2021-08-26T17:05:36+00:00",
+      "first_source_event_utc": "2021-08-26T17:05:36+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "188798cc4f06ca6d1ac8f90af784da7b34939882da28c06cb333cb9a2b253d40",
+      "periods": [
+        {
+          "start_utc": "2021-08-26T17:05:36+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1451080": {
+      "game_name": "DUNGEON ENCOUNTERS",
+      "eligible_start_utc": "2021-10-01T16:05:14+00:00",
+      "first_source_event_utc": "2021-10-01T16:05:14+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "1a515b005584567a411b52ca6352abddae4f222bda1fa50154e0b2c24bc6ab72",
+      "periods": [
+        {
+          "start_utc": "2021-10-01T16:05:14+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1451090": {
+      "game_name": "Tactics Ogre: Reborn",
+      "eligible_start_utc": "2022-08-04T16:05:02+00:00",
+      "first_source_event_utc": "2022-08-04T16:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "2a819fa53999872e01973137b05221c84f589b3ba49aeea33c76658fa4250e9a",
+      "periods": [
+        {
+          "start_utc": "2022-08-04T16:05:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1462040": {
+      "game_name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "eligible_start_utc": "2022-06-17T07:05:02+00:00",
+      "first_source_event_utc": "2022-06-17T07:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "728294064175e72bba7e8a00017acc04c83bfeec40b4368d34069a91ea3b5787",
+      "periods": [
+        {
+          "start_utc": "2022-06-17T07:05:02+00:00",
+          "list_price_usd": "69.99"
+        },
+        {
+          "start_utc": "2024-12-13T04:35:02+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1598230": {
+      "game_name": "KILLER INN",
+      "eligible_start_utc": "2026-02-12T17:05:02+00:00",
+      "first_source_event_utc": "2026-02-12T17:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "bf3afee014a940804688dab4347a7f3ccb6f6e65f36ef443ef6f6a4f4535b6e3",
+      "periods": [
+        {
+          "start_utc": "2026-02-12T17:05:02+00:00",
+          "list_price_usd": "9.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1608070": {
+      "game_name": "CRISIS CORE –FINAL FANTASY VII– REUNION",
+      "eligible_start_utc": "2022-09-14T16:05:03+00:00",
+      "first_source_event_utc": "2022-09-14T16:05:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e1b4cac1a09701c861461ad42d97972de6e253275923d1c6ee4761c3774dcba1",
+      "periods": [
+        {
+          "start_utc": "2022-09-14T16:05:03+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1612780": {
+      "game_name": "The Centennial Case : A Shijima Story",
+      "eligible_start_utc": "2022-02-10T17:05:02+00:00",
+      "first_source_event_utc": "2022-02-10T17:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "56ef66cac490852a0d7fa4ab904295608c405c82cd7f398697436e9a6e6f8d2d",
+      "periods": [
+        {
+          "start_utc": "2022-02-10T17:05:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1642620": {
+      "game_name": "COLLECTION of SaGa FINAL FANTASY LEGEND",
+      "eligible_start_utc": "2021-09-30T16:00:12+00:00",
+      "first_source_event_utc": "2021-09-30T16:00:12+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "8ab20c67a2186a9f47e27a442574725fa711d0b57ed17791ad9e130388f575c5",
+      "periods": [
+        {
+          "start_utc": "2021-09-30T16:00:12+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1647550": {
+      "game_name": "NEO: The World Ends with You",
+      "eligible_start_utc": "2022-10-19T16:30:02+00:00",
+      "first_source_event_utc": "2022-10-19T16:30:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "255707d83b871373aca5a8bd9a5fa32b87bee7d70a76691cce3f4c172f3371a6",
+      "periods": [
+        {
+          "start_utc": "2022-10-19T16:30:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1680880": {
+      "game_name": "Forspoken",
+      "eligible_start_utc": "2021-12-10T03:00:01+00:00",
+      "first_source_event_utc": "2021-12-10T03:00:01+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "4a1fd74356c6d38d8239d6a7b7528c403aff1b5ddb5e468b7a57ff54c06f9c33",
+      "periods": [
+        {
+          "start_utc": "2021-12-10T03:00:01+00:00",
+          "list_price_usd": "69.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1748660": {
+      "game_name": "Voice of Cards: The Forsaken Maiden",
+      "eligible_start_utc": "2022-02-04T17:05:02+00:00",
+      "first_source_event_utc": "2022-02-04T17:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "5c65e6d2579389ed7e4948dab629368dbf2032c2ac719fa89f87e2969c4d5e05",
+      "periods": [
+        {
+          "start_utc": "2022-02-04T17:05:02+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1776380": {
+      "game_name": "STAR OCEAN THE DIVINE FORCE",
+      "eligible_start_utc": "2022-06-29T16:05:02+00:00",
+      "first_source_event_utc": "2022-06-29T16:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "46923d8c49df61eeb51e517484469f3f6081f003b08f7e5b2290209f9bf0d5b4",
+      "periods": [
+        {
+          "start_utc": "2022-06-29T16:05:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1793030": {
+      "game_name": "Romancing SaGa -Minstrel Song- Remastered",
+      "eligible_start_utc": "2022-09-14T17:05:03+00:00",
+      "first_source_event_utc": "2022-09-14T17:05:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "927a9dd57d224e93a6c3bf12bc4d94d19b11cffbe6f0011dc251600a697a1389",
+      "periods": [
+        {
+          "start_utc": "2022-09-14T17:05:03+00:00",
+          "list_price_usd": "24.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1812370": {
+      "game_name": "Little Goody Two Shoes",
+      "eligible_start_utc": "2023-10-09T13:35:02+00:00",
+      "first_source_event_utc": "2023-10-09T13:35:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "0a1d9146c36e11d4f23c4e74b121cea487fd321849064efb30c5bc16577d64df",
+      "periods": [
+        {
+          "start_utc": "2023-10-09T13:35:02+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1816300": {
+      "game_name": "HARVESTELLA",
+      "eligible_start_utc": "2022-06-28T15:35:02+00:00",
+      "first_source_event_utc": "2022-06-28T15:35:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "39e59804abe267c2c8b1c0e1a215860087c64dae870c9c56de62f7aa17d34816",
+      "periods": [
+        {
+          "start_utc": "2022-06-28T15:35:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1850510": {
+      "game_name": "TRIANGLE STRATEGY",
+      "eligible_start_utc": "2022-09-13T17:05:02+00:00",
+      "first_source_event_utc": "2022-09-13T17:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "ed356d722a05fd71b45b5a870ed0dcecddc06fb7a2ea40038f81ad39eb17f058",
+      "periods": [
+        {
+          "start_utc": "2022-09-13T17:05:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1874000": {
+      "game_name": "Life is Strange: Double Exposure",
+      "eligible_start_utc": "2024-06-09T19:00:02+00:00",
+      "first_source_event_utc": "2024-06-09T19:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "d29f46168cf1f2c48629b5efe0f9ed518244b33999baeb7e3cc7b72889a7eca5",
+      "periods": [
+        {
+          "start_utc": "2024-06-09T19:00:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1890740": {
+      "game_name": "Voice of Cards: The Beasts of Burden",
+      "eligible_start_utc": "2022-09-01T16:05:04+00:00",
+      "first_source_event_utc": "2022-09-01T16:05:04+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "30eddf7f0e86e43f012d603160d97ebed415a56bf455cd245f7354b593346e65",
+      "periods": [
+        {
+          "start_utc": "2022-09-01T16:05:04+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1895810": {
+      "game_name": "Infinity Strash: DRAGON QUEST The Adventure of Dai",
+      "eligible_start_utc": "2023-05-27T01:05:02+00:00",
+      "first_source_event_utc": "2023-05-27T01:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "07f67901c32294d61316096f7a3b382460fe803850313c4a329eb67ae795cde5",
+      "periods": [
+        {
+          "start_utc": "2023-05-27T01:05:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1897050": {
+      "game_name": "VARIOUS DAYLIFE",
+      "eligible_start_utc": "2022-09-13T17:05:02+00:00",
+      "first_source_event_utc": "2022-09-13T17:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "71056ecf36bae5c0df2475867a21862263261a1f40c7301a222c9ab8047ead00",
+      "periods": [
+        {
+          "start_utc": "2022-09-13T17:05:02+00:00",
+          "list_price_usd": "28.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1963210": {
+      "game_name": "VALKYRIE ELYSIUM",
+      "eligible_start_utc": "2022-07-06T00:05:02+00:00",
+      "first_source_event_utc": "2022-07-06T00:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "fac6f0eb6d5a2325951e26f25fc4306178d8d60c6cbd447e9546f44b8a8561fa",
+      "periods": [
+        {
+          "start_utc": "2022-07-06T00:05:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "1971650": {
+      "game_name": "OCTOPATH TRAVELER II",
+      "eligible_start_utc": "2022-09-13T15:35:01+00:00",
+      "first_source_event_utc": "2022-09-13T15:35:01+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "ead8996599d672772fd6a6540e6c23c245055fc35e05e2da290010fadb78a58c",
+      "periods": [
+        {
+          "start_utc": "2022-09-13T15:35:01+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2014380": {
+      "game_name": "LIVE A LIVE",
+      "eligible_start_utc": "2023-03-30T16:05:02+00:00",
+      "first_source_event_utc": "2023-03-30T16:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "f047434fcba53ec29caf7d5dd2b7d8b6a823ba6896993206d9f3dcf07b035155",
+      "periods": [
+        {
+          "start_utc": "2023-03-30T16:05:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2021210": {
+      "game_name": "DRAGON QUEST TREASURES",
+      "eligible_start_utc": "2023-07-14T16:00:02+00:00",
+      "first_source_event_utc": "2023-07-14T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "0731236c190fecdff9f21d157651e436313731fa7414c9f0f400378c01e82ab8",
+      "periods": [
+        {
+          "start_utc": "2023-07-14T16:00:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2085000": {
+      "game_name": "SaGa Emerald Beyond ",
+      "eligible_start_utc": "2024-04-04T16:30:02+00:00",
+      "first_source_event_utc": "2024-04-04T16:30:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "2f8183ff7128588f643d17290478fe351f854ecc96e462f5f8a16b78ad9da6ad",
+      "periods": [
+        {
+          "start_utc": "2024-04-04T16:30:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2106840": {
+      "game_name": "PARANORMASIGHT: The Seven Mysteries of Honjo",
+      "eligible_start_utc": "2023-02-08T23:10:03+00:00",
+      "first_source_event_utc": "2023-02-08T23:10:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "78cd957be4b76c914cd9b28d34685011b1c12bf54de8e33492fb283349f21876",
+      "periods": [
+        {
+          "start_utc": "2023-02-08T23:10:03+00:00",
+          "list_price_usd": "19.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2175540": {
+      "game_name": "DRAGON QUEST MONSTERS: The Dark Prince",
+      "eligible_start_utc": "2024-08-27T16:10:02+00:00",
+      "first_source_event_utc": "2024-08-27T16:10:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "ce3f25b2508338395a6cad05d191ae4e2af1cfbb620e0f4e23a24d0f8f92d578",
+      "periods": [
+        {
+          "start_utc": "2024-08-27T16:10:02+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2238900": {
+      "game_name": "STAR OCEAN THE SECOND STORY R",
+      "eligible_start_utc": "2023-06-21T16:05:02+00:00",
+      "first_source_event_utc": "2023-06-21T16:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "e3c2872007c3f8fc795f21867faadb9890543059a1cc84e890713d19c18856ab",
+      "periods": [
+        {
+          "start_utc": "2023-06-21T16:05:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2436570": {
+      "game_name": "DRAGON QUEST BUILDERS",
+      "eligible_start_utc": "2024-01-29T17:05:02+00:00",
+      "first_source_event_utc": "2024-01-29T17:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "0ed8140c8e2f0d18daf577f3e82cdbafa530d09413b421d54f8484f8f0861704",
+      "periods": [
+        {
+          "start_utc": "2024-01-29T17:05:02+00:00",
+          "list_price_usd": "27.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2452080": {
+      "game_name": "SaGa Frontier 2 Remastered",
+      "eligible_start_utc": "2025-03-27T16:00:03+00:00",
+      "first_source_event_utc": "2025-03-27T16:00:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "d8efb6ebee9455228f2d9703600c6a8ce9a3af8731fa3148a397c16fbfa4721d",
+      "periods": [
+        {
+          "start_utc": "2025-03-27T16:00:03+00:00",
+          "list_price_usd": "29.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2455640": {
+      "game_name": "Romancing SaGa 2: Revenge of the Seven",
+      "eligible_start_utc": "2024-06-18T16:00:02+00:00",
+      "first_source_event_utc": "2024-06-18T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "177bfa1f950e9562aca26da1b1e36ea7f2adae359d784624db9623d51e976222",
+      "periods": [
+        {
+          "start_utc": "2024-06-18T16:00:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2490990": {
+      "game_name": "Visions of Mana",
+      "eligible_start_utc": "2024-06-12T16:00:02+00:00",
+      "first_source_event_utc": "2024-06-12T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "79bfed5ee791d0051d57b64fbc27887a5bf2f67af97d9dd4939226d08841ce46",
+      "periods": [
+        {
+          "start_utc": "2024-06-12T16:00:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2499860": {
+      "game_name": "DRAGON QUEST VII Reimagined",
+      "eligible_start_utc": "2025-09-12T16:00:03+00:00",
+      "first_source_event_utc": "2025-09-12T16:00:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "0277ec293f3a6c242d3778545e86402b426724b6901e13e17800a8edc8d9128f",
+      "periods": [
+        {
+          "start_utc": "2025-09-12T16:00:03+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2515020": {
+      "game_name": "FINAL FANTASY XVI",
+      "eligible_start_utc": "2024-08-19T16:00:01+00:00",
+      "first_source_event_utc": "2024-08-19T16:00:01+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "0d89748c7e090ad336004f2fc436c07277d695e30722ed361523d8084832d57f",
+      "periods": [
+        {
+          "start_utc": "2024-08-19T16:00:01+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2552430": {
+      "game_name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+      "eligible_start_utc": "2024-06-13T16:00:02+00:00",
+      "first_source_event_utc": "2024-06-13T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "c2a9712912b43b7ba2c6fc99190aa6fd0544be62543efafa73e87ff9b42b44e1",
+      "periods": [
+        {
+          "start_utc": "2024-06-13T16:00:02+00:00",
+          "list_price_usd": "49.99"
+        },
+        {
+          "start_utc": "2026-10-08T17:17:51+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2552440": {
+      "game_name": "KINGDOM HEARTS HD 2.8 Final Chapter Prologue",
+      "eligible_start_utc": "2024-06-13T16:10:02+00:00",
+      "first_source_event_utc": "2024-06-13T16:10:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "de52d3ce66e360689d0688f3e91db7bfde22cc8c423c22b72666c4a340c940f3",
+      "periods": [
+        {
+          "start_utc": "2024-06-13T16:10:02+00:00",
+          "list_price_usd": "59.99"
+        },
+        {
+          "start_utc": "2026-10-08T17:17:51+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2552450": {
+      "game_name": "KINGDOM HEARTS III + Re Mind (DLC)",
+      "eligible_start_utc": "2024-06-13T16:10:02+00:00",
+      "first_source_event_utc": "2024-06-13T16:10:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "b6982ba5c187f60a2247aed71663e9184646600d609638548aac8b22075348f8",
+      "periods": [
+        {
+          "start_utc": "2024-06-13T16:10:02+00:00",
+          "list_price_usd": "59.99"
+        },
+        {
+          "start_utc": "2026-10-08T17:17:51+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2624870": {
+      "game_name": "Life is Strange: Reunion",
+      "eligible_start_utc": "2026-01-20T18:07:46+00:00",
+      "first_source_event_utc": "2026-01-20T18:07:46+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "be31a46c04cfc361b21f2c6de2d275ed486e267dbcb1c0b91a9d2c9b710b9643",
+      "periods": [
+        {
+          "start_utc": "2026-01-20T18:07:46+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2701440": {
+      "game_name": "PARANORMASIGHT: The Mermaid's Curse",
+      "eligible_start_utc": "2026-02-05T16:00:02+00:00",
+      "first_source_event_utc": "2026-02-05T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "fa75b0807992e42ee4cfab1f733c44ee4cd14338e536725add427cca4630699a",
+      "periods": [
+        {
+          "start_utc": "2026-02-05T16:00:02+00:00",
+          "list_price_usd": "24.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2701660": {
+      "game_name": "DRAGON QUEST III HD-2D Remake",
+      "eligible_start_utc": "2024-06-18T16:30:02+00:00",
+      "first_source_event_utc": "2024-06-18T16:30:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "84e2460280b0141550725c6b9fe2296a6a4d80691409d0f71591456766d55935",
+      "periods": [
+        {
+          "start_utc": "2024-06-18T16:30:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2833580": {
+      "game_name": "BRAVELY DEFAULT FLYING FAIRY HD Remaster",
+      "eligible_start_utc": "2026-03-12T17:09:25+00:00",
+      "first_source_event_utc": "2026-03-12T17:09:25+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "89773f51c874cb290249c5b6a6019b7fe8303ccbc1f1229a9e535ef7f5617d06",
+      "periods": [
+        {
+          "start_utc": "2026-03-12T17:09:25+00:00",
+          "list_price_usd": "39.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2844850": {
+      "game_name": "FANTASIAN Neo Dimension",
+      "eligible_start_utc": "2024-09-25T01:05:02+00:00",
+      "first_source_event_utc": "2024-09-25T01:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "2826ce92385aeff6bd8240b1ca49171d555bc9df7ea5c86f353821fa6ea22d00",
+      "periods": [
+        {
+          "start_utc": "2024-09-25T01:05:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2893570": {
+      "game_name": "DRAGON QUEST I & II HD-2D Remake",
+      "eligible_start_utc": "2025-05-27T16:05:03+00:00",
+      "first_source_event_utc": "2025-05-27T16:05:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "1fbf326f1540dd2512f9f2b4f7b0dfd7e317932d8fb15533b0c41982e0ca9558",
+      "periods": [
+        {
+          "start_utc": "2025-05-27T16:05:03+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "2909400": {
+      "game_name": "FINAL FANTASY VII REBIRTH",
+      "eligible_start_utc": "2024-12-13T04:35:02+00:00",
+      "first_source_event_utc": "2024-12-13T04:35:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "859377b63718df9c317e057588b66edc0331d622abaf6b4ae062856deeccefa4",
+      "periods": [
+        {
+          "start_utc": "2024-12-13T04:35:02+00:00",
+          "list_price_usd": "69.99"
+        },
+        {
+          "start_utc": "2026-02-09T17:05:01+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "3014320": {
+      "game_name": "OCTOPATH TRAVELER 0",
+      "eligible_start_utc": "2025-07-31T16:05:03+00:00",
+      "first_source_event_utc": "2025-07-31T16:05:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "10653e957c85feaf46fc4cf7a10d98bf556e2930ca36f3fd7a4ac7f354455c4a",
+      "periods": [
+        {
+          "start_utc": "2025-07-31T16:05:03+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "3259780": {
+      "game_name": "FINAL FANTASY RESONANCE",
+      "eligible_start_utc": "2026-06-09T15:05:02+00:00",
+      "first_source_event_utc": "2026-06-09T15:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "26f260c1939a4509ea98058e0800dbb41cfca764be72a8baafde25445fd13964",
+      "periods": [
+        {
+          "start_utc": "2026-06-09T15:05:02+00:00",
+          "list_price_usd": "49.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "3483510": {
+      "game_name": "The Adventures of Elliot: The Millennium Tales",
+      "eligible_start_utc": "2026-02-05T16:00:02+00:00",
+      "first_source_event_utc": "2026-02-05T16:00:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "fa5086d633771c367a688c699f82f2e72f15e3b1033eeba81e4801a473f75799",
+      "periods": [
+        {
+          "start_utc": "2026-02-05T16:00:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "3681610": {
+      "game_name": "DRAGON QUEST MONSTERS: The Withered World",
+      "eligible_start_utc": "2026-06-09T16:45:03+00:00",
+      "first_source_event_utc": "2026-06-09T16:45:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "faf3bedcd8d402249e1e130b2699dd8c2bea31f1e09cc7909f4b0221cf6794e0",
+      "periods": [
+        {
+          "start_utc": "2026-06-09T16:45:03+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "3837340": {
+      "game_name": "FINAL FANTASY VII",
+      "eligible_start_utc": "2026-02-24T17:05:02+00:00",
+      "first_source_event_utc": "2026-02-24T17:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "5d1d25059b7d7fe1a365d9a2a1a54460b179e14f07569ced5122012a4e6cb799",
+      "periods": [
+        {
+          "start_utc": "2026-02-24T17:05:02+00:00",
+          "list_price_usd": "11.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "4027450": {
+      "game_name": "Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD-",
+      "eligible_start_utc": "2026-09-09T16:05:02+00:00",
+      "first_source_event_utc": "2026-09-09T16:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "ce2342b6ee5bd635539a7ffd097a82137258f9ca195662fd80cdd4bafdb67b25",
+      "periods": [
+        {
+          "start_utc": "2026-09-09T16:05:02+00:00",
+          "list_price_usd": "24.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "4214960": {
+      "game_name": "Romancing SaGa 3: Destinies United",
+      "eligible_start_utc": "2026-09-09T15:05:02+00:00",
+      "first_source_event_utc": "2026-09-09T15:05:02+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "969f33f81bc771314874ab702417b36ecdfb6dff6fdd55ef48ecc51d562e6332",
+      "periods": [
+        {
+          "start_utc": "2026-09-09T15:05:02+00:00",
+          "list_price_usd": "59.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    },
+    "4354570": {
+      "game_name": "FINAL FANTASY VII REVELATION",
+      "eligible_start_utc": "2026-09-03T14:05:03+00:00",
+      "first_source_event_utc": "2026-09-03T14:05:03+00:00",
+      "historical_edition": "Base",
+      "source_sha256": "b39fbce34c67d8279834f5dd5aeb1f300255bd61ab7329e6564efec7f3b71cad",
+      "periods": [
+        {
+          "start_utc": "2026-09-03T14:05:03+00:00",
+          "list_price_usd": "69.99"
+        }
+      ],
+      "sale_price_tolerance_usd": "0.01"
+    }
+  }
+}
