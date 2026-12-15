@@ -1,0 +1,75 @@
+appid,game_name,start_date_jst,end_date_jst,days,reason
+6870,Battlestations: Midway,2012-10-05,2012-11-21,48,no_price_coverage
+6870,Battlestations: Midway,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+6880,Just Cause,2012-10-05,2012-10-27,23,no_price_coverage
+6880,Just Cause,2012-10-28,2013-07-26,272,edition_or_opening_baseline_unknown
+7010,Project: Snowblind,2012-10-05,2012-11-21,48,no_price_coverage
+7010,Project: Snowblind,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+8100,Conflict: Denied Ops,2012-10-05,2012-11-21,48,no_price_coverage
+8100,Conflict: Denied Ops,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+8190,Just Cause 2,2012-10-05,2012-10-27,23,no_price_coverage
+8190,Just Cause 2,2012-10-28,2013-07-26,272,edition_or_opening_baseline_unknown
+9350,Supreme Commander,2012-10-05,2013-07-26,295,edition_or_opening_baseline_unknown
+9350,Supreme Commander,2022-10-15,2022-10-15,1,price_above_reviewed_baseline
+9350,Supreme Commander,2022-10-18,2022-10-18,1,price_above_reviewed_baseline
+9420,Supreme Commander: Forged Alliance,2012-10-05,2013-07-26,295,edition_or_opening_baseline_unknown
+23300,Yosumin!™,2012-10-05,2012-11-21,48,no_price_coverage
+23300,Yosumin!™,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+23380,Gyromancer,2012-10-05,2012-11-25,52,no_price_coverage
+23380,Gyromancer,2012-11-26,2013-07-26,243,edition_or_opening_baseline_unknown
+28000,Kane & Lynch 2: Dog Days,2012-10-05,2012-11-21,48,no_price_coverage
+28000,Kane & Lynch 2: Dog Days,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+34600,Order of War™,2012-10-05,2012-11-21,48,no_price_coverage
+34600,Order of War™,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+35000,Mini Ninjas,2012-10-05,2012-11-25,52,no_price_coverage
+35000,Mini Ninjas,2012-11-26,2013-07-26,243,edition_or_opening_baseline_unknown
+35070,Flora's Fruit Farm,2012-10-05,2012-11-21,48,no_price_coverage
+35070,Flora's Fruit Farm,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+39110,SEASON OF MYSTERY: The Cherry Blossom Murders,2012-10-05,2012-11-21,48,no_price_coverage
+39110,SEASON OF MYSTERY: The Cherry Blossom Murders,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+39150,FINAL FANTASY VIII,2013-12-05,2013-12-06,2,no_price_coverage
+39150,FINAL FANTASY VIII,2013-12-07,2013-12-07,1,partial_day_without_sale_evidence
+39160,Dungeon Siege III,2012-10-05,2012-11-25,52,no_price_coverage
+39160,Dungeon Siege III,2012-11-26,2013-07-26,243,edition_or_opening_baseline_unknown
+39160,Dungeon Siege III,2022-10-18,2022-10-18,1,price_above_reviewed_baseline
+39190,Dungeon Siege,2012-10-05,2012-11-21,48,no_price_coverage
+39190,Dungeon Siege,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+39200,Dungeon Siege II,2012-10-05,2012-11-21,48,no_price_coverage
+39200,Dungeon Siege II,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+39200,Dungeon Siege II,2023-04-18,2023-05-09,22,missing_or_zero_price
+39210,FINAL FANTASY XIV Online,2014-02-18,2015-04-25,432,no_price_coverage
+39210,FINAL FANTASY XIV Online,2015-04-26,2015-04-26,1,partial_day_without_sale_evidence
+39210,FINAL FANTASY XIV Online,2021-12-17,2022-01-26,41,missing_or_zero_price
+39210,FINAL FANTASY XIV Online,2022-05-25,2022-05-25,1,missing_or_zero_price
+40100,Supreme Commander 2,2012-10-05,2012-11-25,52,no_price_coverage
+40100,Supreme Commander 2,2012-11-26,2013-07-26,243,edition_or_opening_baseline_unknown
+43000,Front Mission Evolved,2012-10-05,2012-11-21,48,no_price_coverage
+43000,Front Mission Evolved,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+200010,Quantum Conundrum,2012-10-05,2012-11-21,48,no_price_coverage
+200010,Quantum Conundrum,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+202370,Scary Girl,2012-10-05,2012-11-21,48,no_price_coverage
+202370,Scary Girl,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+211780,Conflict Desert Storm™,2012-10-05,2012-11-21,48,no_price_coverage
+211780,Conflict Desert Storm™,2012-11-22,2013-07-26,247,edition_or_opening_baseline_unknown
+230330,FINAL FANTASY® XI: Ultimate Collection Seekers Edition,2013-04-19,2013-07-25,98,no_price_coverage
+230330,FINAL FANTASY® XI: Ultimate Collection Seekers Edition,2013-07-26,2013-07-26,1,partial_day_without_sale_evidence
+239120,Final Fantasy III (3D Remake),2014-05-27,2014-05-27,1,no_price_coverage
+239120,Final Fantasy III (3D Remake),2014-05-28,2014-05-28,1,partial_day_without_sale_evidence
+242940,Anachronox,2013-10-17,2013-10-17,1,no_price_coverage
+242940,Anachronox,2013-10-18,2013-10-18,1,partial_day_without_sale_evidence
+312750,Final Fantasy IV (3D Remake),2014-09-17,2014-09-17,1,no_price_coverage
+312750,Final Fantasy IV (3D Remake),2014-09-18,2014-09-18,1,partial_day_without_sale_evidence
+312750,Final Fantasy IV (3D Remake),2022-10-18,2022-10-18,1,price_above_reviewed_baseline
+613830,CHRONO TRIGGER®,2018-05-01,2018-05-01,1,missing_or_zero_price
+680420,OUTRIDERS,2021-04-16,2021-04-16,1,missing_or_zero_price
+680420,OUTRIDERS,2024-02-09,2024-02-09,1,edition_or_opening_baseline_unknown
+686720,SaGa SCARLET GRACE: AMBITIONS™,2018-08-01,2019-12-03,490,no_price_coverage
+1451090,Tactics Ogre: Reborn,2022-10-18,2022-10-18,1,price_above_reviewed_baseline
+1680880,Forspoken,2022-10-05,2022-10-05,1,missing_or_zero_price
+1748660,Voice of Cards: The Forsaken Maiden,2022-09-01,2022-09-01,1,missing_or_zero_price
+1776380,STAR OCEAN THE DIVINE FORCE,2022-10-05,2022-10-05,1,missing_or_zero_price
+1776380,STAR OCEAN THE DIVINE FORCE,2022-10-13,2022-10-13,1,price_above_reviewed_baseline
+1776380,STAR OCEAN THE DIVINE FORCE,2022-10-15,2022-10-15,1,price_above_reviewed_baseline
+1776380,STAR OCEAN THE DIVINE FORCE,2022-10-18,2022-10-18,1,price_above_reviewed_baseline
+1816300,HARVESTELLA,2022-10-05,2022-10-05,1,missing_or_zero_price
+2021210,DRAGON QUEST TREASURES,2023-07-29,2023-07-29,1,missing_or_zero_price
