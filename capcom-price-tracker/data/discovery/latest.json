@@ -1,5 +1,5 @@
 {
-  "run_id": "20261216T115142Z",
+  "run_id": "20261217T055759Z",
   "sources": {
     "Capcom": 26,
     "CAPCOM Co., Ltd.": 55,
@@ -10,15 +10,19 @@
   "candidates": [
     {
       "appid": 4223290,
-      "status": "pending",
+      "status": "added",
       "game_name": "Mega Man: Dual Override",
       "steam_publishers": [
         "CAPCOM Co., Ltd."
       ],
       "coming_soon": true,
-      "steam_store_release_date": "2027",
-      "standard_package_ids": [],
-      "reason": "awaiting_US_preorder_or_release"
+      "steam_store_release_date": "Apr 22, 2027",
+      "standard_package_ids": [
+        1478706
+      ],
+      "package_id": 1478706,
+      "store_option_price_cents": 3999,
+      "first_sample_date_jst": "2026-12-17"
     },
     {
       "appid": 4270810,
