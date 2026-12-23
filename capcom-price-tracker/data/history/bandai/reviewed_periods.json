@@ -484,7 +484,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:04:41+00:00",
+          "source_price_usd": "8.99",
+          "effective_price_usd": "49.99",
+          "basis": "US SubID 103371: Initial = Final = $49.99 from 2026-11-05T17:06:47+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "429660": {
       "game_name": "Tales of Berseria™",
@@ -653,7 +661,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:05:07+00:00",
+          "source_price_usd": "14.39",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 134247: Initial = Final = $59.99 from 2026-11-05T17:06:47+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "570940": {
       "game_name": "DARK SOULS™: REMASTERED",
@@ -790,7 +806,15 @@
           "basis": "Source event starts a sustained regular-price regime."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:05:20+00:00",
+          "source_price_usd": "9.99",
+          "effective_price_usd": "19.99",
+          "basis": "US SubID 172542: Initial = Final = $19.99 from 2026-10-22T17:27:43+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "638650": {
       "game_name": "Sword Art Online Re: Hollow Fragment",
@@ -880,7 +904,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:05:35+00:00",
+          "source_price_usd": "8.44",
+          "effective_price_usd": "49.99",
+          "basis": "US SubID 206668: Initial = Final = $49.99 from 2026-11-05T17:06:47+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "728530": {
       "game_name": "SD GUNDAM G GENERATION CROSS RAYS",
@@ -1005,7 +1037,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:05:41+00:00",
+          "source_price_usd": "8.99",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 222699: Initial = Final = $59.99 from 2026-11-05T17:06:48+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "756530": {
       "game_name": "TOKYO GHOUL:re [CALL to EXIST]",
@@ -1037,7 +1077,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:05:46+00:00",
+          "source_price_usd": "14.39",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 232758: Initial = Final = $59.99 from 2026-11-05T17:06:48+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "798460": {
       "game_name": "Ni no Kuni Wrath of the White Witch™ Remastered",
@@ -1106,7 +1154,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:05:51+00:00",
+          "source_price_usd": "21.24",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 253146: Initial = Final = $59.99 from 2026-10-22T17:27:51+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "840720": {
       "game_name": "Sword Art Online: Lost Song",
@@ -1255,7 +1311,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:06:20+00:00",
+          "source_price_usd": "7.99",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 326774: Initial = Final = $59.99 from 2026-11-05T17:06:48+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1009290": {
       "game_name": "SWORD ART ONLINE Alicization Lycoris",
@@ -1292,7 +1356,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:06:25+00:00",
+          "source_price_usd": "25.49",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 338613: Initial = Final = $59.99 from 2026-11-05T17:06:48+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1042550": {
       "game_name": "Digimon Story Cyber Sleuth: Complete Edition",
@@ -1525,7 +1597,15 @@
           "basis": "Source event starts a sustained regular-price regime."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-19T17:05:03+00:00",
+          "source_price_usd": "12.49",
+          "effective_price_usd": "19.99",
+          "basis": "US SubID 520450: Initial = Final = $19.99 from 2026-11-05T17:06:50+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1492730": {
       "game_name": "DORAEMON STORY OF SEASONS: Friends of the Great Kingdom",
@@ -1573,7 +1653,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:08:16+00:00",
+          "source_price_usd": "21.24",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 553568: Initial = Final = $59.99 from 2026-10-22T17:27:56+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1665130": {
       "game_name": "PAC-MAN MUSEUM+",
@@ -1605,7 +1693,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:08:40+00:00",
+          "source_price_usd": "39.99",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 594633: Initial = Final = $59.99 from 2026-10-22T17:27:57+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1689620": {
       "game_name": "BLEACH Rebirth of Souls",
@@ -1621,7 +1717,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:08:40+00:00",
+          "source_price_usd": "25.49",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 601796: Initial = Final = $59.99 from 2026-11-05T17:06:51+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1730680": {
       "game_name": "Klonoa Phantasy Reverie Series",
@@ -1679,7 +1783,15 @@
           "basis": "Source event starts a sustained regular-price regime."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-17T18:08:17+00:00",
+          "source_price_usd": "27.49",
+          "effective_price_usd": "39.99",
+          "basis": "US SubID 912716: Initial = Final = $39.99 from 2026-10-22T17:28:08+00:00. All 5 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1790600": {
       "game_name": "DRAGON BALL: Sparking! ZERO",
@@ -1780,7 +1892,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:16:09+00:00",
+          "source_price_usd": "19.99",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 675816: Initial = Final = $59.99 from 2026-10-22T17:28:00+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1880620": {
       "game_name": "Once Upon A KATAMARI",
@@ -1844,7 +1964,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:09:16+00:00",
+          "source_price_usd": "23.99",
+          "effective_price_usd": "29.99",
+          "basis": "US SubID 687871: Initial = Final = $29.99 from 2026-11-05T17:06:51+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1963680": {
       "game_name": "GUNDAM ROGUE ORBIT",
@@ -1876,7 +2004,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:16:26+00:00",
+          "source_price_usd": "39.89",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 714643: Initial = Final = $59.99 from 2026-10-08T17:59:47+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1984270": {
       "game_name": "Digimon Story Time Stranger",
@@ -1892,7 +2028,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:16:26+00:00",
+          "source_price_usd": "59.99",
+          "effective_price_usd": "69.99",
+          "basis": "US SubID 1325197: Initial = Final = $69.99 from 2026-11-05T17:06:53+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "2146170": {
       "game_name": "Baten Kaitos I & II HD Remaster",
@@ -1956,7 +2100,15 @@
           "basis": "Regular USD price inferred from the source, checked against the pinned package when unchanged."
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-05T18:16:16+00:00",
+          "source_price_usd": "20.99",
+          "effective_price_usd": "49.99",
+          "basis": "US SubID 1062714: Initial = Final = $49.99 from 2026-10-08T18:04:29+00:00. All 8 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "2213190": {
       "game_name": "DEATH NOTE Killer Within",

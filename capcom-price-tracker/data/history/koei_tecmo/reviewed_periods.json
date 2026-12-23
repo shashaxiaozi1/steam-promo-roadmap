@@ -1218,6 +1218,14 @@
           "list_price_usd": "39.99",
           "basis": "Observed transition to a persistent regular price matching the pinned package."
         }
+      ],
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-03T18:07:40+00:00",
+          "source_price_usd": "23.99",
+          "effective_price_usd": "39.99",
+          "basis": "US SubID 794140: Initial = Final = $39.99 from 2026-10-08T18:01:01+00:00. All 28 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
       ]
     },
     "1502970": {
@@ -1495,6 +1503,14 @@
           "list_price_usd": "69.99",
           "basis": "Pinned US package list price checked against repeated prices in the export."
         }
+      ],
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-17T18:11:15+00:00",
+          "source_price_usd": "39.99",
+          "effective_price_usd": "69.99",
+          "basis": "US SubID 1223895: Initial = Final = $69.99 from 2026-11-17T18:28:07+00:00. All 1 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
       ]
     },
     "3178350": {
@@ -1599,6 +1615,14 @@
           "start_utc": "2025-09-24T23:15:02+00:00",
           "list_price_usd": "69.99",
           "basis": "Pinned US package list price checked against repeated prices in the export."
+        }
+      ],
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-03T18:12:36+00:00",
+          "source_price_usd": "59.39",
+          "effective_price_usd": "69.99",
+          "basis": "US SubID 1394720: Initial = Final = $69.99 from 2026-10-08T18:08:01+00:00. All 28 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
         }
       ]
     },

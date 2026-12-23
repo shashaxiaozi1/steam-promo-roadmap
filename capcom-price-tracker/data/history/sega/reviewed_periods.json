@@ -91,7 +91,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:14:07+00:00",
+          "source_price_usd": "10.00",
+          "effective_price_usd": "19.99",
+          "basis": "US SubID 17092: Initial = Final = $19.99 from 2026-10-15T17:26:19+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "10680": {
       "game_name": "Aliens vs. Predator™",
@@ -200,7 +208,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:14:07+00:00",
+          "source_price_usd": "10.00",
+          "effective_price_usd": "19.99",
+          "basis": "US SubID 17093: Initial = Final = $19.99 from 2026-10-15T17:26:19+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "34190": {
       "game_name": "Sonic & SEGA All-Stars Racing",
@@ -524,7 +540,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:14:15+00:00",
+          "source_price_usd": "26.40",
+          "effective_price_usd": "39.99",
+          "basis": "US SubID 51156: Initial = Final = $39.99 from 2026-11-02T18:36:28+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "214950": {
       "game_name": "Total War: ROME II - Emperor Edition",
@@ -813,7 +837,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:14:33+00:00",
+          "source_price_usd": "54.80",
+          "effective_price_usd": "59.99",
+          "basis": "US SubID 109561: Initial = Final = $59.99 from 2026-10-15T17:26:21+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "434460": {
       "game_name": "Rock of Ages 2: Bigger & Boulder™",
@@ -1300,7 +1332,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:17:18+00:00",
+          "source_price_usd": "28.00",
+          "effective_price_usd": "39.99",
+          "basis": "US SubID 754036: Initial = Final = $39.99 from 2026-10-15T17:26:30+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1259790": {
       "game_name": "Puyo Puyo™ Tetris® 2",
@@ -1423,6 +1463,11 @@
           "start_utc": "2021-10-15T16:00:16+00:00",
           "list_price_usd": "59.99",
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
+        },
+        {
+          "start_utc": "2026-10-12T17:18:10+00:00",
+          "list_price_usd": "39.99",
+          "basis": "US SubID 525537: Initial = Final = $39.99 from 2026-10-12T17:35:21+00:00. All 23 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
         }
       ],
       "sale_price_tolerance_usd": "0.01",
@@ -1471,7 +1516,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:18:39+00:00",
+          "source_price_usd": "19.52",
+          "effective_price_usd": "29.99",
+          "basis": "US SubID 751179: Initial = Final = $29.99 from 2026-10-15T17:26:30+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "1687950": {
       "game_name": "Persona 5 Royal",
@@ -1702,7 +1755,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:26:35+00:00",
+          "source_price_usd": "28.00",
+          "effective_price_usd": "39.99",
+          "basis": "US SubID 914485: Initial = Final = $39.99 from 2026-10-15T17:26:32+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "2055290": {
       "game_name": "Sonic Colors: Ultimate",
@@ -1734,7 +1795,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:26:35+00:00",
+          "source_price_usd": "33.00",
+          "effective_price_usd": "39.99",
+          "basis": "US SubID 735323: Initial = Final = $39.99 from 2026-10-15T17:26:37+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "2058190": {
       "game_name": "Lost Judgment",
@@ -1755,7 +1824,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:26:35+00:00",
+          "source_price_usd": "33.00",
+          "effective_price_usd": "39.99",
+          "basis": "US SubID 735326: Initial = Final = $39.99 from 2026-10-15T17:26:37+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "2072450": {
       "game_name": "Like a Dragon: Infinite Wealth",
@@ -1771,7 +1848,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:26:42+00:00",
+          "source_price_usd": "36.00",
+          "effective_price_usd": "69.99",
+          "basis": "US SubID 927860: Initial = Final = $69.99 from 2026-10-15T17:26:37+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "2161700": {
       "game_name": "Persona 3 Reload",
@@ -1932,6 +2017,12 @@
           "source_price_usd": "59.99",
           "effective_price_usd": "49.99",
           "basis": "User permits ignoring brief price anomalies; 300s spike above reviewed standard price, identical 49.99 source prices before/after. Inference, not a historical API observation."
+        },
+        {
+          "start_utc": "2026-11-02T18:27:00+00:00",
+          "source_price_usd": "31.50",
+          "effective_price_usd": "49.99",
+          "basis": "US SubID 903622: Initial = Final = $49.99 from 2026-10-15T17:26:32+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
         }
       ]
     },
@@ -2102,7 +2193,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:23:21+00:00",
+          "source_price_usd": "19.98",
+          "effective_price_usd": "19.99",
+          "basis": "US SubID 1308688: Initial = Final = $19.99 from 2026-10-15T17:26:42+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "3717340": {
       "game_name": "Yakuza Kiwami 2",
@@ -2118,7 +2217,15 @@
           "basis": "Reviewed source transition and recurring full-price plateau; current pinned-package USD price checked; inferred historical baseline"
         }
       ],
-      "sale_price_tolerance_usd": "0.01"
+      "sale_price_tolerance_usd": "0.01",
+      "price_overrides": [
+        {
+          "start_utc": "2026-11-02T18:23:21+00:00",
+          "source_price_usd": "19.98",
+          "effective_price_usd": "19.99",
+          "basis": "US SubID 1308691: Initial = Final = $19.99 from 2026-10-15T17:26:42+00:00. All 9 overlapping Steam observations agree. See package_review_20261223/audit.csv. AppID event times retained."
+        }
+      ]
     },
     "3937550": {
       "game_name": "Yakuza Kiwami 3 & Dark Ties",
