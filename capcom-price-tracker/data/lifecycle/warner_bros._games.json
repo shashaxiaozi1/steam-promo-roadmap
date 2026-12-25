@@ -1,5 +1,5 @@
 {
-  "date_jst": "2026-12-24",
+  "date_jst": "2026-12-25",
   "safe_to_confirm": true,
   "available": 51,
   "unavailable": 1,
@@ -7,11 +7,12 @@
   "pending": {
     "818320": {
       "dates": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "package_id": "260560",
       "signal": "released_without_purchase_offer",
-      "last_checked_utc": "2026-12-24T06:55:45+00:00",
+      "last_checked_utc": "2026-12-25T06:52:12+00:00",
       "first_unavailable_observed_utc": "2026-12-24T06:55:45+00:00"
     }
   },
