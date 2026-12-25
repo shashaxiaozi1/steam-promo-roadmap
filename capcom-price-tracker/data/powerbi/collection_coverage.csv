@@ -31152,3 +31152,4 @@ date_jst,publisher,expected_games,observed_games,missing_games,is_complete,missi
 2026-12-26,SEGA,104,104,0,1,,complete
 2026-12-26,SQUARE ENIX,146,146,0,1,,complete
 2026-12-26,VALVE,18,18,0,1,,complete
+2026-12-26,WARNER BROS. GAMES,52,51,1,0,818320,incomplete
