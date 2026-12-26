@@ -1,20 +1,39 @@
 {
-  "date_jst": "2026-12-25",
+  "date_jst": "2026-12-26",
   "safe_to_confirm": true,
   "available": 51,
   "unavailable": 1,
   "unknown": 0,
-  "pending": {
+  "pending": {},
+  "retired": {
     "818320": {
-      "dates": [
-        "2026-12-24",
-        "2026-12-25"
-      ],
-      "package_id": "260560",
-      "signal": "released_without_purchase_offer",
-      "last_checked_utc": "2026-12-25T06:52:12+00:00",
-      "first_unavailable_observed_utc": "2026-12-24T06:55:45+00:00"
+      "effective_date_jst": "2026-12-25",
+      "first_unavailable_date_jst": "2026-12-24",
+      "retired_at_utc": "2026-12-24T06:55:45+00:00",
+      "confirmed_at_utc": "2026-12-26T06:45:43+00:00",
+      "retirement_time_is_exact": false,
+      "reason": "confirmed_US_purchase_unavailable",
+      "catalog_entry": {
+        "publisher": "WARNER BROS. GAMES",
+        "appid": "818320",
+        "game_name": "LEGO® The Incredibles",
+        "package_id": "260560",
+        "tracked_edition": "Base",
+        "steam_store_release_date": "Jun 15, 2018",
+        "release_date_source": "https://store.steampowered.com/app/818320/?cc=us&l=english",
+        "tracking_note": ""
+      },
+      "evidence": {
+        "dates": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26"
+        ],
+        "package_id": "260560",
+        "signal": "released_without_purchase_offer",
+        "last_checked_utc": "2026-12-26T06:45:43+00:00",
+        "first_unavailable_observed_utc": "2026-12-24T06:55:45+00:00"
+      }
     }
-  },
-  "retired": {}
+  }
 }
