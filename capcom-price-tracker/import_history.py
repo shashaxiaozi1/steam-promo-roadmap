@@ -36,7 +36,7 @@ def main():
     if previous and previous != manifest:
         parser.error("Different history already imported for this AppID; review replacement coverage first")
     # Validate every output before replacing the existing daily reports.
-    rows = c.read_csv(args.output / "powerbi" / "snapshots.csv")
+    rows = c.read_snapshots(args.output)
     live, _ = c.rollups(c.report_rows(rows, args.output, c.REPORT_START_RUN_ID))
     others = [r for p in sorted((args.output / "history").glob("*/daily_games.csv"))
               if p.parent != dest for r in c.read_csv(p)]
@@ -48,7 +48,7 @@ def main():
     c.atomic_csv(dest / "intervals.csv", list(intervals[0]), intervals)
     c.write_json(dest / "manifest.json", manifest)
     games, pubs = c.build_reports(rows, args.output)
-    c.atomic_csv(args.output / "powerbi" / "daily_games.csv", c.GAME_FIELDS, games)
+    c.write_daily_games(args.output, games)
     c.atomic_csv(args.output / "powerbi" / "daily_publishers.csv", c.PUBLISHER_FIELDS, pubs)
     print(f"Imported {len(days)} JST days; {manifest['sale_days']} days include a sale")
 

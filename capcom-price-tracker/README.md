@@ -16,6 +16,7 @@
 - 不根据 App 页面的 `price_overview` 猜版本，直接请求固定购买包，且核验其包含目标 AppID。
 - 单款购买包请求或价格失败时，其他游戏的有效采样照常保存，失败项及预期清单写入 `data/collection_status/`。当日仍有应采游戏缺少有效观察时，发行商参与率及促销数留空，监测数保留应采数量，不把缺失当成 0 或缩小分母。部分失败以 Actions warning 提醒；全数失败仍报错并保存缺失记录。新作候选核验失败时单独记录。
 - 每天采价两次：09:17、21:17 日本时间（cron 为 00:17、12:17 UTC）。早间运行同时查新，手动运行也会查新。GitHub 的实际启动可能延迟。
+- 遇到 Steam HTTP 429 时，同一发行商的采集线程共同暂停，优先采用 Retry-After。累计等待预算为 120 秒，超出预算则停止本轮后续请求并保留缺价记录。
 - **不补齐采样间隔，不声称知道折扣的准确开始/结束时间。** 每天热力图代表这一天任一成功采样发现促销；最大折扣为当天观测到的最大值。
 
 ## 发售日元数据
@@ -48,14 +49,14 @@ Steam 官方发售公告修正日期。新增 24 款的 UTC 日期取自各游�
 | `data/snapshots/<run_id>.csv` | 当次成功采价游戏各一行的不可变快照 |
 | `data/collection_status/<run_id>.json` | 当次预期游戏、采价成功游戏与错误 |
 | `data/discovery/latest.json` | 最近一次查新的来源、候选和处理结果 |
-| `data/powerbi/snapshots.csv` | 所有历史采样，便于分析一天内变化 |
-| `data/powerbi/daily_games.csv` | 日期 × 游戏；当天最高折扣、最低观察售价、采样次数 |
+| `data/powerbi/snapshots_files.json` | 全部采样文件的有序清单，含最新的 `snapshots.csv` |
+| `data/powerbi/daily_games_files.json` | 逐款日表的文件清单，每款游戏每天一行，含当天最高折扣、最低观察售价和采样次数 |
 | `data/powerbi/daily_publishers.csv` | 日期 × 发行商；当天至少一次处于促销的游戏数 / 监测游戏数；缺失未解决时参与率留空 |
 | `data/powerbi/collection_coverage.csv` | 日期 × 发行商；应采数、已观测数、缺失 AppID 和完整性状态 |
 | `data/powerbi/historical_coverage_gaps.csv` | CAPCOM 无法确定促销状态的游戏、连续日期区间及原因 |
 
 新运行时写新 raw 和 snapshot 文件，随后重建 Power BI 用的 CSV。历史采样保留在 Git；
-`snapshots.csv` 仍保存旧 49 款观察值。API 采样口径从首次 73 款完整采样（2026-11-06）开始，
+采样全表仍保存旧 49 款观察值。API 采样口径从首次 73 款完整采样（2026-11-06）开始，
 新规则使用当日有效清单的不同 AppID 作为预期分母，并与当日成功观察核对。一天两轮中任一有效观察即可覆盖该游戏，当天采到任何促销即计入促销；单轮失败但另一轮成功时，当日结果仍可完整。旧运行未记录预期清单的日期继续保留原观察口径。自动扩容不会让旧 49 款口径重回报表，也不会移除已发布的 73 款日期。
 
 ### 导入历史价格
@@ -67,7 +68,7 @@ Steam 官方发售公告修正日期。新增 24 款的 UTC 日期取自各游�
 
 `reviewed_periods.json` 逐款记录资格起点、分段基准价、版本口径和依据。历史原文件只有成交展示价，没有每条记录的原价、折扣标签或 Package ID；基准价按复核后的价格变动及反复出现的正常价格平台**推断**，不冒充发行商公布的历史改价时刻。永久改价从对应源事件切换基准价，不把其后所有日期算作促销。高于该段基准价的短时跳价、0 价和空值保留未知，不补 0 或 100% 折扣。`data/powerbi/historical_price_intervals.csv` 保存每个可用价格区间及其基准价，`data/powerbi/historical_unknown_intervals.csv` 保存源事件级缺口。
 
-用户已同意按 AppID 衔接当时的完整本体版本，例如 RE5 原版至 Gold、RE6 原版至 Complete、DMC5 原版至 +Vergil，每款仍只计一次。历史包号未经证实的日期，`daily_games.csv` 的 `package_id` 留空，`tracked_edition` 标明历史完整本体；实际 API 采样日仍使用已验证的购买包。Revelations 2 的 Episode One 单章节不能代表完整本体，其 2015-02-25 至 2024-12-17 JST 的整款促销状态保留缺失。大逆转裁判早期 $59.99、Village 早期 $79.99 等版本归属不明确区间也不强行换算；洛克人 EXE 两个分卷的合集预购价不重复当作两个独立分卷预购。
+用户已同意按 AppID 衔接当时的完整本体版本，例如 RE5 原版至 Gold、RE6 原版至 Complete、DMC5 原版至 +Vergil，每款仍只计一次。历史包号未经证实的日期，逐款日表的 `package_id` 留空，`tracked_edition` 标明历史完整本体；实际 API 采样日仍使用已验证的购买包。Revelations 2 的 Episode One 单章节不能代表完整本体，其 2015-02-25 至 2024-12-17 JST 的整款促销状态保留缺失。大逆转裁判早期 $59.99、Village 早期 $79.99 等版本归属不明确区间也不强行换算；洛克人 EXE 两个分卷的合集预购价不重复当作两个独立分卷预购。
 
 历史整体参与率已接入原来的 `daily_publishers.csv`。范围是**目前已核对的 79 个 CAPCOM AppID 在当时的符合条件作品**，不是 CAPCOM 历年来所有发行作品，也不含被用户明确排除的作品。已核对发售日之前有有效完整本体付费预购证据时，从该证据起纳入；尚未开卖的作品不倒填分母。已确认历史停售再上架的 DuckTales 在相应不可购区间退出分母，观察边界及官方停售依据保存在计划中；仅有 0 价的 DMC5 等不据此自动断定停售。
 
@@ -87,7 +88,7 @@ UTC 原始时间转换为日本时间，使用左闭右开区间；某个日本�
 
 历史还原行的 `sample_count` 为 0，表示不是 API 采样；观察时间列保留支持该日价格的原始事件时间，覆盖边界详见历史目录。
 自动采样快照不改写。每日重建时加载导入历史；重叠日期合并当天最高折扣和最低售价，但不增加 API 采样次数；购买包或版本不同则停止并要求复核。
-`daily_games.csv` 保持原有 12 列，因此 Power BI 连接不变。
+逐款日表保持原有 12 列，完整历史请使用下方的合并查询。
 单款历史不足以计算整个发行商的历史参与率。FM26 的单款导入不改变 SEGA 历史整体日表；CAPCOM 使用上文明确的完整范围和逐日完整性校验补算。
 
 ```bash
@@ -128,11 +129,9 @@ GitHub Actions 工作流应放在**仓库根目录**的 `.github/workflows/capco
 
 ## Power BI Desktop：原生矩阵热力图
 
-代码发布在 `shashaxiaozi1/steam-promo-roadmap` 默认分支后，通过 **获取数据 → Web** 分别读取以下固定 URL；
-数据源凭据选择匿名（该仓库目前为公开仓库）：
+逐款表使用 [合并查询](daily_games_combined.pq)。发行商汇总通过 **获取数据 → Web** 读取下方地址。公开仓库的数据源凭据选匿名。
 
 ```text
-https://raw.githubusercontent.com/shashaxiaozi1/steam-promo-roadmap/main/capcom-price-tracker/data/powerbi/daily_games.csv
 https://raw.githubusercontent.com/shashaxiaozi1/steam-promo-roadmap/main/capcom-price-tracker/data/powerbi/daily_publishers.csv
 ```
 
@@ -146,17 +145,17 @@ Power Query 把第一行提升为标题；`date_jst` 设为日期，`appid` 和 
 
 如需表格显示当天是否促销，也可在游戏层使用 `is_on_sale_any`。两层的日期均按日本时间分组。
 
-### 追加光荣特库摩和万代南梦宫逐款历史
+### 读取全部逐款历史和后续分卷
 
-发行商热力图继续刷新 `daily_publishers.csv`。逐款查询合并三份文件，保留原有列名。每款游戏的同一天只出现一次。
+在 Power BI 的 **转换数据** 中选中现有逐款查询，把 [daily_games_combined.pq](daily_games_combined.pq) 的 M 代码复制到 **高级编辑器**，保留原查询名和已有的自定义步骤，然后 **关闭并应用**。查询会按 [daily_games_files.json](data/powerbi/daily_games_files.json) 自动读取所有分卷。发行商汇总仍使用原地址。
 
-- `daily_games.csv` 包含全部实际采样日及原有历史明细。
-- `daily_games_koei_tecmo_history.csv` 包含光荣特库摩和万代南梦宫的历史明细。
-- `daily_games_square_enix_history.csv` 包含 Square Enix 的历史明细。
+2026-12-27 调整后，原三份 CSV 合并仍覆盖全部游戏日。单独读取主表会漏掉部分早期历史。只写死三个文件名的旧查询应在首次新增分卷前改用上述清单。
 
-在 Power BI 的 **转换数据** 中选中现有逐款查询，从 [daily_games_combined.pq](daily_games_combined.pq)
-复制 M 代码到 **高级编辑器**，保留原查询名称，然后 **关闭并应用**。若查询已经包含自定义步骤，保留
-这些步骤，只把读取单个 CSV 的部分改为读取并追加三个来源。逐款矩阵和发行商切片器继续使用原查询。
+- `daily_games.csv` 保留最新采样和下列两组以外的历史。
+- `daily_games_koei_tecmo_history.csv` 包含光荣特库摩和万代南梦宫的历史回填。
+- `daily_games_square_enix_history.csv` 包含 Square Enix 的历史回填，以及其他尚未分组的 2022 年以前的回填记录。
+
+逐款日表与采样全表按 UTF-8 编码后的字节数自动分卷，每份最多 90 MiB，含表头。写满的旧卷按 `_part_0001.csv` 等编号，原文件名保留最新一卷。读取完整采样请按 [snapshots_files.json](data/powerbi/snapshots_files.json) 的顺序合并。自动采价、离线重建、历史导入均遵循相同规则。
 
 Power BI Service 发布之后，仍需在语义模型中单独配置**计划刷新**；GitHub 更新 CSV 不会主动推送到报表。
 Power BI Desktop 的“刷新”可以先手动验证链路。历史 CSV 会随采样增加；此 MVP 暂不做两年滚动窗口或三日合并。
@@ -205,7 +204,7 @@ Power BI Desktop 的“刷新”可以先手动验证链路。历史 CSV 会随�
 
 ## Square Enix 历史回填（2026-12-15）
 
-从 146 款跟踪作品中匹配 137 款的美国区价格记录。历史明细始于 2013-07-26 JST，首个完整发行商日为 2013-07-27。至 2026-11-09 共 351,602 个游戏日，含 71,367 个促销游戏日。自 2026-11-10 起全部使用原自动采样。旧版 Power BI 逐款查询需追加上方第三份 CSV，发行商汇总网址不变。
+从 146 款跟踪作品中匹配 137 款的美国区价格记录。历史明细始于 2013-07-26 JST，首个完整发行商日为 2013-07-27。至 2026-11-09 共 351,602 个游戏日，含 71,367 个促销游戏日。自 2026-11-10 起全部使用原自动采样。逐款查询应按上方清单合并，发行商汇总网址不变。
 
 `data/history/square_enix/sources` 保存 SteamDB 美元导出的 UTC 时间与成交展示价两列。末行空价为 2026-11-09 15:00 UTC 的排他截点，用于在 JST 午夜切换到自动采样。按 AppID 串联当期本体，历史 Package ID 留空。基准价按反复恢复的价格、长期价格及改价时间分段推定，详见 reviewed_periods.json。历史折扣按分段价格四舍五入推算。2013-07-25 前稀疏报价、无法判定的版本、零价及异常高价保留未知。首日按首次有效价格事件确定，若商店发售日明显更早则保留缺口。FFVII 新版 3837340 从首次报价 2026-02-24 UTC 起算，旧版 39140 的发售日不外推到新版。
 

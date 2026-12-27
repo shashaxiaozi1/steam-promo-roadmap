@@ -6,6 +6,8 @@ import argparse
 import concurrent.futures
 import csv
 import datetime as dt
+from email.utils import parsedate_to_datetime
+import io
 import json
 import os
 from pathlib import Path
@@ -23,7 +25,7 @@ ROOT = Path(__file__).resolve().parent
 CATALOG = ROOT / "catalog.csv"
 DATA = ROOT / "data"
 # First successful run after the one-time 49 → 73 reconciliation. Older
-# observations remain in snapshots.csv but do not re-enter the published series.
+# observations remain in the snapshot export but do not re-enter the published series.
 REPORT_START_RUN_ID = "20261106T061310Z"
 SNAPSHOT_FIELDS = [
     "run_id", "observed_at_utc", "date_jst", "publisher", "appid", "game_name",
@@ -39,8 +41,13 @@ PUBLISHER_FIELDS = [
     "date_jst", "publisher", "games_monitored", "games_on_sale",
     "sale_share", "sample_count_min", "sample_count_max",
 ]
+# Leave headroom below GitHub's 100 MiB limit. Count actual CSV bytes, not rows.
+CSV_PART_BYTES = 90 * 1024 * 1024
 _pace_lock = threading.Lock()
 _next_request = 0.0
+# One collector process per publisher. Both workers share the cooldown and
+# a bounded wait budget so persistent throttling still leaves time to publish.
+_rate_wait_left = 120
 
 
 class CollectionError(Exception):
@@ -125,11 +132,23 @@ def fetch_package(package_id: int) -> dict:
     return {"package_id": package_id, **fetch_json(url)}
 
 
+def _retry_delay(value: str, attempt: int) -> int:
+    if value.isdigit():
+        return max(1, int(value))
+    try:
+        return max(1, int(parsedate_to_datetime(value).timestamp() - time.time()) + 1)
+    except (ValueError, TypeError, OverflowError, OSError):
+        return 30 * attempt
+
+
 def fetch_json(url: str) -> dict:
-    global _next_request
+    global _next_request, _rate_wait_left
     last = None
     for attempt in range(1, 4):
         with _pace_lock:
+            if _rate_wait_left < 0:
+                return last or {"url": url, "attempt": 0, "observed_at_utc": timestamp(),
+                                "error": "Skipped after Steam HTTP 429", "rate_limited": True}
             pause = max(0, _next_request - time.monotonic())
             if pause:
                 time.sleep(pause)
@@ -146,6 +165,12 @@ def fetch_json(url: str) -> dict:
                 )
         except urllib.error.HTTPError as exc:
             request.update(http_status=exc.code, error=str(exc))
+            if exc.code == 429:
+                delay = _retry_delay((exc.headers or {}).get("Retry-After", "").strip(), attempt)
+                request.update(rate_limited=True, retry_after_seconds=delay)
+                with _pace_lock:
+                    _rate_wait_left -= delay
+                    _next_request = max(_next_request, time.monotonic() + delay)
         except (urllib.error.URLError, TimeoutError, ValueError) as exc:
             request["error"] = str(exc)
         request["observed_at_utc"] = timestamp()
@@ -154,13 +179,15 @@ def fetch_json(url: str) -> dict:
             break
         if request.get("http_status") in (401, 403, 404):
             break
-        if attempt < 3:
+        if attempt < 3 and not request.get("rate_limited"):
             time.sleep(2 * attempt)
     return last
 
 
 def parse_price(item: dict, response: dict, run_id: str) -> dict:
     package_id = int(item["package_id"])
+    if response.get("rate_limited"):
+        raise CollectionError(f"Package {package_id}: {response['error']}")
     entry = (response.get("body") or {}).get(str(package_id), {})
     if not entry.get("success"):
         raise CollectionError(f"Package {package_id} did not return success=true")
@@ -241,27 +268,92 @@ def atomic_csv(path: Path, fields: list[str], rows: list[dict]) -> None:
             os.unlink(name)
 
 
+def _csv_records(fields: list[str], rows: list[dict]):
+    """Serialize complete records, including quotes, embedded newlines and CRLF."""
+    buf = io.StringIO(newline="")
+    writer = csv.DictWriter(buf, fieldnames=fields)
+    writer.writeheader()
+    yield buf.getvalue().encode("utf-8")
+    for row in rows:
+        buf.seek(0)
+        buf.truncate()
+        writer.writerow(row)
+        yield buf.getvalue().encode("utf-8")
+
+
+def _write_parts(directory: Path, stem: str, fields: list[str], rows: list[dict]) -> list[str]:
+    records = _csv_records(fields, rows)
+    header = next(records)
+    record = next(records, None)
+    names = []
+    while True:
+        path = directory / (stem + ".csv")
+        with path.open("wb") as handle:
+            size = handle.write(header)
+            while record is not None and size + len(record) <= CSV_PART_BYTES:
+                size += handle.write(record)
+                record = next(records, None)
+            if size > CSV_PART_BYTES or (record is not None and size == len(header)):
+                raise CollectionError(f"{stem}: a single CSV record exceeds the size limit")
+        # The original URL always serves the latest observations. Full older
+        # parts stay byte-stable as new rows arrive at the end of the series.
+        if record is None:
+            return [*names, path.name]
+        name = f"{stem}_part_{len(names) + 1:04d}.csv"
+        path.rename(directory / name)
+        names.append(name)
+
+
+def write_export(output: Path, fields: list[str], feeds: dict[str, list[dict]]) -> None:
+    """Stage the full table before publishing its CSVs and ordered file list."""
+    directory = output / "powerbi"
+    directory.mkdir(parents=True, exist_ok=True)
+    index = directory / (next(iter(feeds)) + "_files.json")
+    with tempfile.TemporaryDirectory(dir=directory) as tmp:
+        names = []
+        for stem, rows in feeds.items():
+            names.extend(_write_parts(Path(tmp), stem, fields, rows))
+        for name in names:
+            os.replace(Path(tmp) / name, directory / name)
+        write_json(index, {"files": names})
+        for stem in feeds:
+            for path in directory.glob(stem + "_part_*.csv"):
+                if path.stem.removeprefix(stem + "_part_").isdigit() and path.name not in names:
+                    path.unlink()
+
+
+def read_snapshots(output: Path) -> list[dict]:
+    directory = output / "powerbi"
+    index = directory / "snapshots_files.json"
+    if not index.exists():  # Before the first rebuild, or an empty collection.
+        if any(directory.glob("snapshots_part_*.csv")):
+            raise CollectionError("Snapshot parts exist without a file list")
+        return read_csv(directory / "snapshots.csv")
+    names = read_state(index)["files"]
+    expected = [f"snapshots_part_{i:04d}.csv" for i in range(1, len(names))] + ["snapshots.csv"]
+    if names != expected or not all((directory / name).is_file() for name in names):
+        raise CollectionError("Missing or invalid consolidated snapshot parts")
+    return [row for name in names for row in read_csv(directory / name)]
+
+
 def write_daily_games(output: Path, games: list[dict]) -> None:
-    """Keep sampled days in the primary feed and reuse the linked history feed."""
-    primary = []
-    publisher_history = []
-    square_history = []
+    """Reuse the three Power BI URLs, keeping all current sample days together."""
+    primary, koei_history, square_history = [], [], []
     for row in games:
-        if row["publisher"] == "SQUARE ENIX" and int(row["sample_count"]) == 0:
+        if int(row["sample_count"]) > 0:
+            primary.append(row)
+        elif row["publisher"] in {"KOEI TECMO", "BANDAI NAMCO"}:
+            koei_history.append(row)
+        elif row["publisher"] == "SQUARE ENIX" or row["date_jst"] < "2022-01-01":
+            # The third feed has room for the oldest backfills from the first.
             square_history.append(row)
-        elif row["publisher"] in {"KOEI TECMO", "BANDAI NAMCO"} and int(row["sample_count"]) == 0:
-            publisher_history.append(row)
         else:
             primary.append(row)
-    directory = output / "powerbi"
-    atomic_csv(directory / "daily_games.csv", GAME_FIELDS, primary)
-    # Keep the original filename for Power BI clients already using this feed.
-    history_path = directory / "daily_games_koei_tecmo_history.csv"
-    if publisher_history or history_path.exists():
-        atomic_csv(history_path, GAME_FIELDS, publisher_history)
-    square_path = directory / "daily_games_square_enix_history.csv"
-    if square_history or square_path.exists():
-        atomic_csv(square_path, GAME_FIELDS, square_history)
+    write_export(output, GAME_FIELDS, {
+        "daily_games": primary,
+        "daily_games_koei_tecmo_history": koei_history,
+        "daily_games_square_enix_history": square_history,
+    })
 
 
 def read_csv(path: Path) -> list[dict]:
@@ -438,7 +530,7 @@ def collect(catalog: list[dict], output: Path = DATA, fetch=fetch_package, run_i
         raise CollectionError(f"Run crossed midnight JST; raw saved at {raw}; retry for a full day")
     if rows:
         run_date = rows[0]["date_jst"]
-    old = read_csv(output / "powerbi" / "snapshots.csv")
+    old = read_snapshots(output)
     if any(x["run_id"] == run_id for x in old):
         raise CollectionError(f"Run already in history: {run_id}")
     additions = []
@@ -516,7 +608,7 @@ def collect(catalog: list[dict], output: Path = DATA, fetch=fetch_package, run_i
         name = PUBLISHER_FILES[publisher][2]
         write_json(output / "discovery" / name, {"run_id": run_id, **discovery_report})
     atomic_csv(snapshot, SNAPSHOT_FIELDS, rows)
-    atomic_csv(output / "powerbi" / "snapshots.csv", SNAPSHOT_FIELDS, combined)
+    write_export(output, SNAPSHOT_FIELDS, {"snapshots": combined})
     write_daily_games(output, games)
     atomic_csv(output / "powerbi" / "daily_publishers.csv", PUBLISHER_FIELDS, pubs)
     from collection_coverage import FIELDS

@@ -1,20 +1,19 @@
 let
+    ReadFile = (FileName as text) as binary =>
+        Web.Contents(
+            "https://raw.githubusercontent.com/",
+            [RelativePath = "shashaxiaozi1/steam-promo-roadmap/main/capcom-price-tracker/data/powerbi/" & FileName]
+        ),
     ReadCsv = (FileName as text) as table =>
         Table.PromoteHeaders(
             Csv.Document(
-                Web.Contents(
-                    "https://raw.githubusercontent.com/",
-                    [RelativePath = "shashaxiaozi1/steam-promo-roadmap/main/capcom-price-tracker/data/powerbi/" & FileName]
-                ),
+                ReadFile(FileName),
                 [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
             ),
             [PromoteAllScalars = true]
         ),
-    Games = Table.Combine({
-        ReadCsv("daily_games.csv"),
-        ReadCsv("daily_games_koei_tecmo_history.csv"),
-        ReadCsv("daily_games_square_enix_history.csv")
-    }),
+    Files = Json.Document(ReadFile("daily_games_files.json"))[files],
+    Games = Table.Combine(List.Transform(Files, ReadCsv)),
     Typed = Table.TransformColumnTypes(Games, {
         {"date_jst", type date},
         {"publisher", type text},

@@ -6,7 +6,7 @@ import collector as c
 
 
 def rebuild(output: Path = c.DATA) -> dict:
-    rows = c.read_csv(output / "powerbi" / "snapshots.csv")
+    rows = c.read_snapshots(output)
     key = lambda r: (r["run_id"], r["publisher"], str(r["appid"]))
     samples = {key(row): row for row in rows}
     if len(samples) != len(rows):
@@ -23,7 +23,7 @@ def rebuild(output: Path = c.DATA) -> dict:
                 recovered += 1
     combined = sorted(samples.values(), key=lambda x: (x["run_id"], int(x["appid"])))
     games, pubs, coverage = c.build_reports(combined, output, include_coverage=True)
-    c.atomic_csv(output / "powerbi" / "snapshots.csv", c.SNAPSHOT_FIELDS, combined)
+    c.write_export(output, c.SNAPSHOT_FIELDS, {"snapshots": combined})
     c.write_daily_games(output, games)
     c.atomic_csv(output / "powerbi" / "daily_publishers.csv", c.PUBLISHER_FIELDS, pubs)
     from collection_coverage import FIELDS
