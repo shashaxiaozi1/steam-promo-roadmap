@@ -7,6 +7,8 @@ on:
       - 'capcom-price-tracker/catalog*.csv'
       - 'capcom-price-tracker/excluded*.csv'
       - 'capcom-price-tracker/collector.py'
+      - 'capcom-price-tracker/package_recovery.py'
+      - 'capcom-price-tracker/reviewed_gaps.py'
       - 'capcom-price-tracker/discovery.py'
       - 'capcom-price-tracker/publisher_config.py'
       - 'capcom-price-tracker/availability.py'
@@ -44,6 +46,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Test collector and reviewed prices on changes
+        if: github.event_name == 'push'
+        run: python3 -m unittest discover -s capcom-price-tracker/tests
       - name: Rebuild approved history before collecting prices
         run: |
           python3 capcom-price-tracker/rebuild_reports.py
@@ -72,6 +77,9 @@ jobs:
           echo "publishers=$publishers" >> "$GITHUB_OUTPUT"
 
   collect:
+    # A reviewed backfill can publish reports without taking extra intraday samples.
+    # Scheduled and manually dispatched runs always collect as usual.
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[rebuild-only]')
     needs: plan
     strategy:
       # Every publisher starts on a fresh runner. Serialize publication of the

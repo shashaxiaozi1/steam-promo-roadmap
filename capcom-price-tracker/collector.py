@@ -189,7 +189,7 @@ def parse_price(item: dict, response: dict, run_id: str) -> dict:
     if response.get("rate_limited"):
         raise CollectionError(f"Package {package_id}: {response['error']}")
     entry = (response.get("body") or {}).get(str(package_id), {})
-    if not entry.get("success"):
+    if entry.get("success") is not True:
         raise CollectionError(f"Package {package_id} did not return success=true")
     package = entry.get("data") or {}
     price = package.get("price") or {}
@@ -198,8 +198,8 @@ def parse_price(item: dict, response: dict, run_id: str) -> dict:
         raise CollectionError(f"AppID {item['appid']} absent from package {package_id}")
     initial, final, discount = (price.get(k) for k in ("initial", "final", "discount_percent"))
     if (price.get("currency") != "USD" or not all(type(x) is int for x in (initial, final, discount))
-            or not (0 <= final <= initial and 0 <= discount <= 100)
-            or abs(discount - (100 * (initial - final) / initial if initial else 0)) > 1):
+            or initial <= 0 or not (0 <= final <= initial and 0 <= discount <= 100)
+            or abs(discount - 100 * (initial - final) / initial) > 1):
         raise CollectionError(f"Package {package_id} has an invalid US price: {price}")
     observed = response["observed_at_utc"]
     date_jst = dt.datetime.fromisoformat(observed.replace("Z", "+00:00")).astimezone(
@@ -440,17 +440,20 @@ def build_reports(rows: list[dict], output: Path, report_start: str = REPORT_STA
     stops = retirement_stops(output, current_state)
     historical = [x for x in historical if x["date_jst"] <
                   stops.get((x["publisher"], str(x["appid"])), "9999-12-31")]
+    from collection_coverage import build_coverage
+    import reviewed_gaps
+    raw_coverage = build_coverage(live, output, report_start, stops, current_state)
+    recovered, coverage, audit = reviewed_gaps.resolve(output, raw_coverage)
+    historical.extend(recovered)
     try:
         merged_days = merge_daily(live, historical)
         games = [{field: row[field] for field in GAME_FIELDS} for row in merged_days]
     except ValueError as exc:
         raise CollectionError(str(exc)) from exc
     # Single-game backfills do not imply complete publisher coverage.
-    live_keys = {(x["date_jst"], x["publisher"], str(x["appid"])) for x in live}
+    covered_keys = {(x["date_jst"], x["publisher"], str(x["appid"])) for x in live + recovered}
     pubs = publisher_rollups([x for x in games
-                             if (x["date_jst"], x["publisher"], str(x["appid"])) in live_keys])
-    from collection_coverage import build_coverage
-    coverage = build_coverage(live, output, report_start, stops, current_state)
+                             if (x["date_jst"], x["publisher"], str(x["appid"])) in covered_keys])
     by_key = {(p["date_jst"], p["publisher"]): p for p in pubs}
     for record in coverage:
         if record["is_complete"]:
@@ -463,14 +466,59 @@ def build_reports(rows: list[dict], output: Path, report_start: str = REPORT_STA
     pubs = [by_key[k] for k in sorted(by_key)]
     for publisher, folder, history_plans, history_metadata in reviewed:
         history_pubs, history_coverage, gaps = publisher_history(
-            merged_days, live, folder, stops, history_plans, history_metadata, coverage, publisher=publisher)
+            merged_days, live, folder, stops, history_plans, history_metadata, raw_coverage, publisher=publisher)
         pubs = sorted([p for p in pubs if p['publisher'] != publisher] + history_pubs,
                       key=lambda p: (p['date_jst'], p['publisher']))
         coverage = sorted([p for p in coverage if p['publisher'] != publisher] + history_coverage,
                           key=lambda p: (p['date_jst'], p['publisher']))
         atomic_csv(output / 'powerbi' / (export_prefix(publisher, folder) + 'historical_coverage_gaps.csv'),
                    ['appid', 'game_name', 'start_date_jst', 'end_date_jst', 'days', 'reason'], gaps)
+    atomic_csv(output / 'powerbi' / 'reconstructed_days.csv', reviewed_gaps.AUDIT_FIELDS, audit)
     return (games, pubs, coverage) if include_coverage else (games, pubs)
+
+
+def recover_packages(failures, reserved, app_checks, app_request, fetch, raw, run_id,
+                     run_date, publisher_size):
+    """Only a verified same-day package observation can replace a failed price."""
+    from availability import app_url
+    from discovery import DiscoveryError
+    from package_recovery import select, verify
+
+    decisions, changed, recovered = [], {}, []
+    with raw.open("a", encoding="utf-8") as log:
+        for item, failure in failures:
+            aid, old = int(item["appid"]), int(item["package_id"])
+            check = dict(appid=aid, old_package_id=old, trigger=failure, status="review")
+            decisions.append(check)
+            try:
+                if len(failures) > max(2, publisher_size // 10):
+                    raise ValueError("widespread_package_failures")
+                app_response = app_checks.get(aid)
+                if app_response is None:
+                    app_response = app_request(app_url(aid))
+                log.write(json.dumps({"appid": aid, "recovery": "store", **app_response},
+                                     ensure_ascii=False) + "\n")
+                candidate, app, offer, labels = select(item, app_response, reserved, check)
+                pid = int(candidate["package_id"])
+                response = fetch(pid)
+                log.write(json.dumps({"appid": aid, "recovery": "package", **response},
+                                     ensure_ascii=False) + "\n")
+                verify(candidate, app, offer, labels, response)
+                row = parse_price(candidate, response, run_id)
+                if row["date_jst"] != run_date:
+                    raise ValueError("replacement_crossed_midnight_JST")
+            except (DiscoveryError, CollectionError, OSError, ValueError, KeyError,
+                    TypeError, AttributeError, OverflowError) as exc:
+                check["reason"] = str(exc)
+                continue
+            note = f"{run_date} JST: verified US package {old} -> {pid} ({candidate['tracked_edition']})."
+            candidate["tracking_note"] = " ".join(filter(None, (item.get("tracking_note"), note)))
+            changed[aid] = candidate
+            reserved.add(pid)
+            recovered.append(row)
+            check.update(status="replaced", new_package_id=pid, tracked_edition=candidate["tracked_edition"],
+                         observed_at_utc=row["observed_at_utc"], sale_price_usd=row["sale_price_usd"])
+    return decisions, changed, recovered
 
 
 def collect(catalog: list[dict], output: Path = DATA, fetch=fetch_package, run_id: str | None = None,
@@ -505,7 +553,7 @@ def collect(catalog: list[dict], output: Path = DATA, fetch=fetch_package, run_i
     with raw.open("x", encoding="utf-8") as f:
         for item, response in zip(catalog, responses):
             f.write(json.dumps({"appid": int(item["appid"]), **response}, ensure_ascii=False) + "\n")
-    confirmed = []
+    confirmed, checks = [], []
     run_date = dt.datetime.strptime(run_id, "%Y%m%dT%H%M%SZ").replace(tzinfo=dt.timezone.utc).astimezone(
         dt.timezone(dt.timedelta(hours=9))).date().isoformat()
     if availability_request is not None:
@@ -519,17 +567,33 @@ def collect(catalog: list[dict], output: Path = DATA, fetch=fetch_package, run_i
         # Persist availability evidence independently of individual price failures.
         write_json(state_path, state)
     removed = {int(x["appid"]) for x in confirmed}
-    rows, errors = [], []
+    from package_recovery import checkable_failure
+    rows, errors, failures = [], [], []
+    app_request = edition_request or availability_request
     for item, response in zip(catalog, responses):
         try:
             rows.append(parse_price(item, response, run_id))
-        except (CollectionError, KeyError, TypeError) as exc:
-            if int(item["appid"]) not in removed:
-                errors.append({"appid": int(item["appid"]), "error": str(exc)})
+        except (CollectionError, KeyError, TypeError, AttributeError, ValueError, OverflowError) as exc:
+            if int(item["appid"]) in removed:
+                continue
+            errors.append({"appid": int(item["appid"]), "error": str(exc)})
+            if catalog_path is not None and app_request is not None and checkable_failure(item, response):
+                failures.append((item, str(exc)))
     if rows and len({row["date_jst"] for row in rows}) != 1:
         raise CollectionError(f"Run crossed midnight JST; raw saved at {raw}; retry for a full day")
     if rows:
         run_date = rows[0]["date_jst"]
+    package_checks, replacements = [], {}
+    if failures:
+        package_checks, replacements, recovered = recover_packages(
+            failures, {int(x["package_id"]) for x in original_catalog},
+            {int(item["appid"]): response for item, _, response in checks},
+            app_request, fetch, raw, run_id, run_date, len(catalog))
+        rows.extend(recovered)
+        errors = [e for e in errors if e["appid"] not in replacements]
+        original_catalog = [replacements.get(int(x["appid"]), x) for x in original_catalog]
+        for aid in replacements:
+            state.get("pending", {}).pop(str(aid), None)
     old = read_snapshots(output)
     if any(x["run_id"] == run_id for x in old):
         raise CollectionError(f"Run already in history: {run_id}")
@@ -589,20 +653,22 @@ def collect(catalog: list[dict], output: Path = DATA, fetch=fetch_package, run_i
               "expected_appids": [int(x["appid"]) for x in catalog + additions],
               "successful_appids": [int(x["appid"]) for x in rows], "errors": errors,
               "status": "partial" if errors and rows else "failed" if errors else "complete"}
+    if package_checks:
+        status["package_checks"] = package_checks
     write_json(output / "collection_status" / (run_id + ".json"), status)
     games, pubs, coverage = build_reports(combined, output, report_start, state, include_coverage=True)
-    if additions or confirmed:
+    if additions or confirmed or replacements:
         with catalog_path.open(newline="", encoding="utf-8-sig") as f:
             catalog_fields = next(csv.reader(f))
         catalog_fields = list(dict.fromkeys([*catalog_fields, "steam_store_release_date"]))
-        if any("tracking_note" in item for item in additions) and "tracking_note" not in catalog_fields:
+        if (replacements or any("tracking_note" in item for item in additions)) and "tracking_note" not in catalog_fields:
             catalog_fields.append("tracking_note")
         saved_catalog = mark_retired_entries(original_catalog + additions, state)
         if confirmed:
             catalog_fields = list(dict.fromkeys([*catalog_fields, "tracking_status", "retired_at_utc",
                                                 "retirement_effective_date_jst", "retirement_reason"]))
         atomic_csv(catalog_path, catalog_fields, saved_catalog)
-    if confirmed:
+    if confirmed or (replacements and state):
         write_json(state_path, state)
     if discovery_report is not None:
         name = PUBLISHER_FILES[publisher][2]
@@ -617,7 +683,7 @@ def collect(catalog: list[dict], output: Path = DATA, fetch=fetch_package, run_i
             "raw": str(raw), "snapshot": str(snapshot), "history_rows": len(combined),
             "added_appids": [int(x["appid"]) for x in additions],
             "publisher": publisher, "retired_appids": sorted(removed),
-            "status": status["status"], "collection_errors": errors,
+            "status": status["status"], "collection_errors": errors, "package_checks": package_checks,
             "discovery_errors": (discovery_report or {}).get("errors", [])}
 
 
@@ -647,6 +713,12 @@ if __name__ == "__main__":
                                  availability_request=fetch_json if args.audit_availability else None,
                                  edition_request=fetch_json)
         print(json.dumps(result, ensure_ascii=False))
+        for check in result["package_checks"]:
+            target = f"{args.publisher} AppID {check['appid']} package {check['old_package_id']}"
+            if check["status"] == "replaced":
+                print(f"::notice::{target} replaced with verified US package {check['new_package_id']}")
+            else:
+                print(f"::warning::{target} requires review; see collection_status/{result['run_id']}.json")
         if result["status"] == "partial":
             print(f"::warning::{args.publisher}: {len(result['collection_errors'])} games lack valid prices; see collection_status and coverage exports")
         elif result["status"] == "failed":

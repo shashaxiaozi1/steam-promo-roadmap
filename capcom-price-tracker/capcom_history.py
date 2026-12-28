@@ -136,8 +136,9 @@ def publisher_history(games, live, folder, stops, plans, metadata, collection_re
                     gaps.append(opened.pop(aid))
                 continue
             eligible.append(aid)
-            complete = row is not None and ((date, aid) in live_keys or int(row['is_on_sale_any']) or
-                       float(row.get('coverage_seconds', 0)) >= required)
+            complete = row is not None and (
+                (date, aid) in live_keys or row.get('reviewed_gap') is True
+                or int(row['is_on_sale_any']) or float(row.get('coverage_seconds', 0)) >= required)
             if complete:
                 known.append(row)
                 samples.append(int(row['sample_count']))

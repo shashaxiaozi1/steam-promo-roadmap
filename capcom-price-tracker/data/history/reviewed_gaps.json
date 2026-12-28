@@ -1,0 +1,78 @@
+[
+  {
+    "publisher": "UBISOFT",
+    "appid": 4084710,
+    "game_name": "Rayman Legends Retold",
+    "tracked_edition": "Base",
+    "start_jst": "2026-12-05",
+    "end_jst": "2026-12-26",
+    "usd_list_cents": 3999,
+    "usd_final_cents": 3999,
+    "discount_percent": 0,
+    "failed_package": 1603344,
+    "basis": "price_history",
+    "evidence": "Coilr tracked the US game from Dec 4 through Dec 27 at $39.99 without discounts. SteamDB US low and the Dec 27 standard package match.",
+    "sources": [
+      "https://coilr.org/game/4084710/price",
+      "https://steamdb.info/app/4084710/",
+      "https://steamdb.info/sub/1431921/"
+    ]
+  },
+  {
+    "publisher": "KOEI TECMO",
+    "appid": 2916700,
+    "game_name": "Attack on Titan 3 / A.O.T. 3",
+    "tracked_edition": "Base",
+    "start_jst": "2026-12-10",
+    "end_jst": "2026-12-10",
+    "usd_list_cents": 6999,
+    "usd_final_cents": 6999,
+    "discount_percent": 0,
+    "failed_package": 1039243,
+    "basis": "launch_day_inference",
+    "evidence": "Inferred for the release day only. The last preorder sample, the US early purchase offer and the recorded US historical low agree at $69.99. Coilr tracking starts Dec 11. No intraday observation or exact package transition is claimed.",
+    "sources": [
+      "https://steamdb.info/app/2916700/",
+      "https://store.steampowered.com/app/2916700/Attack_on_Titan_3__AOT3/",
+      "https://steamdb.info/sub/1725138/"
+    ]
+  },
+  {
+    "publisher": "KOEI TECMO",
+    "appid": 2916700,
+    "game_name": "Attack on Titan 3 / A.O.T. 3",
+    "tracked_edition": "Base",
+    "start_jst": "2026-12-11",
+    "end_jst": "2026-12-26",
+    "usd_list_cents": 6999,
+    "usd_final_cents": 6999,
+    "discount_percent": 0,
+    "failed_package": 1039243,
+    "basis": "price_history",
+    "evidence": "No US discount in the tracked period starting Dec 11. Early purchase and regular standard offers have the same US list price. The Dec 27 package sample also shows $69.99.",
+    "sources": [
+      "https://coilr.org/game/2916700/price",
+      "https://steamdb.info/app/2916700/",
+      "https://store.steampowered.com/app/2916700/Attack_on_Titan_3__AOT3/"
+    ]
+  },
+  {
+    "publisher": "2K",
+    "appid": 8870,
+    "game_name": "BioShock Infinite",
+    "tracked_edition": "Legacy Edition",
+    "start_jst": "2026-12-12",
+    "end_jst": "2026-12-26",
+    "usd_list_cents": 1999,
+    "usd_final_cents": 700,
+    "discount_percent": 65,
+    "failed_package": 26595,
+    "basis": "price_history",
+    "evidence": "SteamPeaks records $7.00 from Dec 12 at 00:15 UTC (09:15 JST) through Dec 26. Steam shows 65% off the new $19.99 list price. The Dec 27 package sample agrees. Dec 12 is a sale day under the any-sale rule.",
+    "sources": [
+      "https://steampeaks.com/app/8870/bioshock-infinite-legacy-edition/price-history",
+      "https://store.steampowered.com/app/8870/BioShock_Infinite_Legacy_Edition/",
+      "https://steamdb.info/sub/1932380/"
+    ]
+  }
+]
