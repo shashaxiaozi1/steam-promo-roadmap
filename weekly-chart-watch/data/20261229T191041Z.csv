@@ -1,0 +1,115 @@
+observed_at_utc,date_jst,appid,game_name,currency,list_price_usd,sale_price_usd,discount_percent,price_source,status
+2026-12-29T19:10:41+00:00,2026-12-30,105600,Terraria,USD,9.99,4.99,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:42+00:00,2026-12-30,108600,Project Zomboid,USD,24.99,16.74,33,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:44+00:00,2026-12-30,221100,DayZ,USD,49.99,22.49,55,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:45+00:00,2026-12-30,227300,Euro Truck Simulator 2,USD,19.99,4.99,75,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:46+00:00,2026-12-30,250900,The Binding of Isaac: Rebirth,USD,14.99,4.94,67,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:47+00:00,2026-12-30,251570,7 Days to Die,USD,44.99,24.74,45,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:49+00:00,2026-12-30,252490,Rust,USD,39.99,19.99,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:50+00:00,2026-12-30,261550,Mount & Blade II: Bannerlord,USD,49.99,19.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:51+00:00,2026-12-30,264710,Subnautica,USD,29.99,7.49,75,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:52+00:00,2026-12-30,266410,iRacing,USD,11.59,4.63,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:54+00:00,2026-12-30,270880,American Truck Simulator,USD,19.99,4.99,75,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:55+00:00,2026-12-30,275850,No Man's Sky,USD,59.99,23.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:56+00:00,2026-12-30,284160,BeamNG.drive,USD,24.99,19.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:57+00:00,2026-12-30,294100,RimWorld,USD,34.99,27.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:10:59+00:00,2026-12-30,312520,Rain World,USD,24.99,11.24,55,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:00+00:00,2026-12-30,322330,Don't Starve Together,USD,14.99,4.94,67,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:01+00:00,2026-12-30,346110,ARK: Survival Evolved,USD,14.99,9.89,34,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:02+00:00,2026-12-30,381210,Dead by Daylight,USD,19.99,7.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:04+00:00,2026-12-30,413150,Stardew Valley,USD,14.99,8.99,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:05+00:00,2026-12-30,431960,Wallpaper Engine,USD,4.99,3.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:06+00:00,2026-12-30,457140,Oxygen Not Included,USD,24.99,7.49,70,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:07+00:00,2026-12-30,477160,Human Fall Flat,USD,19.99,5.99,70,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:09+00:00,2026-12-30,513710,SCUM,USD,44.99,17.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:10+00:00,2026-12-30,526870,Satisfactory,USD,39.99,27.99,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:11+00:00,2026-12-30,534380,Dying Light 2 Stay Human: Reloaded Edition,USD,59.99,5.99,90,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:12+00:00,2026-12-30,582660,Black Desert,USD,9.99,0.99,90,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:14+00:00,2026-12-30,588650,Dead Cells,USD,24.99,12.49,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:15+00:00,2026-12-30,594650,Hunt: Showdown 1896,USD,29.99,11.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:16+00:00,2026-12-30,646570,Slay the Spire,USD,24.99,6.24,75,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:17+00:00,2026-12-30,648800,Raft,USD,19.99,13.39,33,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:19+00:00,2026-12-30,673750,Super Bunny Man,USD,14.99,7.49,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:20+00:00,2026-12-30,703080,Planet Zoo,USD,44.99,11.24,75,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:21+00:00,2026-12-30,728880,Overcooked! 2,USD,24.99,6.24,75,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:22+00:00,2026-12-30,739630,Phasmophobia,USD,19.99,13.99,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:24+00:00,2026-12-30,815370,Green Hell,USD,24.99,2.49,90,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:25+00:00,2026-12-30,880940,Pummel Party,USD,14.99,14.99,0,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:26+00:00,2026-12-30,881020,Granblue Fantasy: Relink,USD,39.99,19.99,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:27+00:00,2026-12-30,960170,DJMAX RESPECT V,USD,49.99,4.99,90,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:29+00:00,2026-12-30,1144200,Ready or Not,USD,49.99,19.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:30+00:00,2026-12-30,1149460,ICARUS,USD,37.49,3.74,90,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:31+00:00,2026-12-30,1203620,Enshrouded,USD,39.99,31.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:32+00:00,2026-12-30,1222140,Detroit: Become Human,USD,39.99,3.99,90,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:34+00:00,2026-12-30,1260320,Party Animals,USD,19.99,11.99,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:35+00:00,2026-12-30,1289670,EA Play,USD,5.99,5.99,0,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:36+00:00,2026-12-30,1304930,The Outlast Trials,USD,39.99,11.99,70,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:37+00:00,2026-12-30,1326470,Sons Of The Forest,USD,29.99,8.09,73,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:39+00:00,2026-12-30,1361210,"Warhammer 40,000: Darktide",USD,39.99,9.99,75,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:40+00:00,2026-12-30,1371980,No Rest for the Wicked,USD,39.99,27.99,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:41+00:00,2026-12-30,1384160,GUILTY GEAR -STRIVE-,USD,39.99,39.99,0,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:42+00:00,2026-12-30,1401590,Disney Dreamlight Valley,USD,39.99,23.99,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:44+00:00,2026-12-30,1431300,SAND: Raiders of Sophie,USD,24.99,19.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:45+00:00,2026-12-30,1466060,Tainted Grail: The Fall of Avalon,USD,44.99,17.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:46+00:00,2026-12-30,1478500,Big Walk,USD,19.99,14.99,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:47+00:00,2026-12-30,1488490,Nivalis Nights,USD,24.99,19.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:49+00:00,2026-12-30,1621690,Core Keeper,USD,19.99,11.99,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:50+00:00,2026-12-30,1623730,Palworld,USD,29.99,20.99,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:51+00:00,2026-12-30,1671210,DELTARUNE,USD,24.99,19.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:52+00:00,2026-12-30,1808500,ARC Raiders,USD,39.99,19.99,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:54+00:00,2026-12-30,1863430,Dragonkin: The Banished,USD,24.99,9.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:55+00:00,2026-12-30,1867240,WARDOGS,USD,39.99,31.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:56+00:00,2026-12-30,1868140,DAVE THE DIVER,USD,19.99,9.99,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:57+00:00,2026-12-30,1876890,Wandering Sword,USD,24.99,17.49,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:11:59+00:00,2026-12-30,1903340,Clair Obscur: Expedition 33,USD,49.99,34.99,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:00+00:00,2026-12-30,1938090,Call of Duty®,,,,,steam_us_appdetails_price_overview,no_valid_us_storefront_price
+2026-12-29T19:12:01+00:00,2026-12-30,1943950,Escape the Backrooms,USD,9.99,6.99,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:02+00:00,2026-12-30,1962700,Subnautica 2,USD,29.99,29.99,0,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:04+00:00,2026-12-30,2111630,JR EAST Train Simulator,USD,22.99,18.39,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:05+00:00,2026-12-30,2178480,Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island,USD,39.99,15.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:06+00:00,2026-12-30,2190220,Touhou Danmaku Kagura Phantasia Lost,USD,19.99,5.99,70,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:07+00:00,2026-12-30,2253100,Everwind,USD,24.99,18.74,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:09+00:00,2026-12-30,2291060,EARTH DEFENSE FORCE 6,USD,59.99,23.99,60,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:10+00:00,2026-12-30,2300320,Farming Simulator 25,USD,24.99,24.99,0,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:11+00:00,2026-12-30,2344520,Diablo® IV,USD,49.99,29.99,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:12+00:00,2026-12-30,2358720,Black Myth: Wukong,USD,59.99,41.99,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:14+00:00,2026-12-30,2399830,ARK: Survival Ascended,USD,44.99,11.24,75,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:15+00:00,2026-12-30,2406770,Bodycam,USD,33.32,24.99,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:16+00:00,2026-12-30,2567870,Chained Together,USD,4.99,3.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:17+00:00,2026-12-30,2592160,Dispatch,USD,29.99,22.49,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:19+00:00,2026-12-30,2694490,Path of Exile 2,,,,,steam_us_appdetails_price_overview,paid_base_game_not_confirmed
+2026-12-29T19:12:20+00:00,2026-12-30,2744880,Climber Animals: Together,USD,3.99,2.39,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:21+00:00,2026-12-30,2754380,The Roottrees are Dead,USD,19.99,14.99,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:22+00:00,2026-12-30,2799860,INAZUMA ELEVEN: Victory Road,USD,69.99,41.99,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:24+00:00,2026-12-30,2868840,Slay the Spire 2,USD,24.99,19.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:25+00:00,2026-12-30,2968420,PowerWash Simulator 2,USD,24.99,18.74,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:26+00:00,2026-12-30,2993780,FANTASY LIFE i: The Girl Who Steals Time,USD,59.99,35.99,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:27+00:00,2026-12-30,3008130,Dying Light: The Beast,USD,59.99,26.99,55,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:29+00:00,2026-12-30,3041230,Windrose,USD,29.99,26.99,10,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:30+00:00,2026-12-30,3065800,Marathon,USD,39.99,19.99,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:31+00:00,2026-12-30,3101040,Magical Girl Witch Trials,USD,29.99,23.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:32+00:00,2026-12-30,3105440,Heroes of Might and Magic: Olden Era,USD,39.99,29.19,27,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:33+00:00,2026-12-30,3164500,Schedule I,USD,19.99,11.99,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:35+00:00,2026-12-30,3167020,Escape From Duckov,USD,17.99,13.49,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:36+00:00,2026-12-30,3241660,R.E.P.O.,USD,9.99,6.49,35,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:37+00:00,2026-12-30,3321460,Crimson Desert Enhanced,USD,69.99,55.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:39+00:00,2026-12-30,3375780,Trails in the Sky 1st Chapter,USD,59.99,29.99,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:40+00:00,2026-12-30,3443820,BUNNY GARDEN 2,USD,24.99,17.49,30,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:41+00:00,2026-12-30,3489700,Stellar Blade™,USD,59.99,40.19,33,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:42+00:00,2026-12-30,3527290,PEAK,USD,7.99,4.95,38,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:44+00:00,2026-12-30,3576350,"Sex, Secrets & Used Tech",USD,16.99,15.29,10,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:45+00:00,2026-12-30,3711590,Train45,USD,10.99,9.89,10,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:46+00:00,2026-12-30,3722330,Shift At Midnight,USD,9.99,8.99,10,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:47+00:00,2026-12-30,3768760,007 First Light,USD,69.99,34.99,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:49+00:00,2026-12-30,3892270,Gamble With Your Friends,USD,7.99,4.95,38,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:50+00:00,2026-12-30,3932890,Escape from Tarkov,USD,49.99,37.49,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:51+00:00,2026-12-30,3934250,Village in the Shade,USD,49.99,49.99,0,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:52+00:00,2026-12-30,3949040,RV There Yet?,USD,7.99,4.79,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:54+00:00,2026-12-30,4001890,How to Fish,USD,7.99,4.95,38,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:55+00:00,2026-12-30,4019220,Dressmaker,USD,14.99,11.99,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:56+00:00,2026-12-30,4108000,Machine Party,USD,7.99,5.99,25,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:57+00:00,2026-12-30,4115450,Phantom Blade Zero,USD,59.99,59.99,0,steam_us_appdetails_price_overview,ok
+2026-12-29T19:12:59+00:00,2026-12-30,4128580,BidKing,USD,2.99,1.49,50,steam_us_appdetails_price_overview,ok
+2026-12-29T19:13:00+00:00,2026-12-30,4164790,Survival Log,USD,10.99,8.79,20,steam_us_appdetails_price_overview,ok
+2026-12-29T19:13:01+00:00,2026-12-30,4656000,BOMBANANA!,USD,7.99,4.79,40,steam_us_appdetails_price_overview,ok
+2026-12-29T19:13:02+00:00,2026-12-30,4704690,MECCHA CHAMELEON,USD,5.99,3.59,40,steam_us_appdetails_price_overview,ok
