@@ -4,6 +4,91 @@
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
+    "event_id": "702161471183781994",
+    "app_id": "",
+    "source_title": "Square Enix Winter Sale 2026",
+    "subtitle": "see announcement body",
+    "event_type": 20,
+    "event_type_name": "",
+    "start_time_raw": "1797530640",
+    "end_time_raw": "1799085600",
+    "start_time": "2026-12-17 18:04:00",
+    "end_time": "2027-01-04 18:00:00",
+    "start_date": "2026-12-17",
+    "end_date": "2027-01-04",
+    "posttime_raw": "1797530646",
+    "updatetime_raw": "1797531914",
+    "url": "https://store.steampowered.com/news/group/1012195/view/702161471183781994?l=english",
+    "body_text": "Score great deals on titles including:-FINAL FANTASY VII REMAKE INTERGRADE-FINAL FANTASY VII REBIRTH-FINAL FANTASY RESONANCE-KINGDOM HEARTS Collection \\-Romancing SaGa 2: Revenge of the Seven-Life is Strange: Double Exposure",
+    "body_raw": "[p]Score great deals on titles including:[/p][p]-FINAL FANTASY VII REMAKE INTERGRADE[/p][p]-FINAL FANTASY VII REBIRTH[/p][p]-FINAL FANTASY RESONANCE[/p][p]-KINGDOM HEARTS Collection \\[I～III][/p][p]-Romancing SaGa 2: Revenge of the Seven[/p][p]-Life is Strange: Double Exposure[/p]",
+    "raw": {
+      "gid": "702161471183781994",
+      "clan_steamid": "103582791430533603",
+      "event_name": "Square Enix Winter Sale 2026",
+      "event_type": 20,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1797530640,
+      "rtime32_end_time": 1799085600,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[\"Embark on a season of adventure with games from Square Enix.\",\"Erlebe eine ganze Saison voller Abenteuer mit Spielen von Square Enix.\",\"Emnbarquez pour une saison d\\u2019aventures avec les jeux Square Enix.\",\"Vivi una stagione piena di avventure con i giochi di Square Enix.\",\"\\u300eFINAL FANTASY RESONANCE\\u300f \\ub4f1 \\ud654\\uc81c\\uc758 \\uc2e0\\uc791\\ub3c4 \\uc138\\uc77c \\uc2e4\\uc2dc!\",\"Emb\\u00e1rcate en una estaci\\u00f3n llena de aventuras con juegos de Square Enix.\",\"\\u300aFINAL FANTASY RESONANCE\\u300b\\u7b49\\u8bdd\\u9898\\u65b0\\u4f5c\\u52a0\\u5165\\u4f18\\u60e0\\u9635\\u5bb9\\uff01\",\"\\u300aFINAL FANTASY RESONANCE\\u300b\\u7b49\\u8a71\\u984c\\u65b0\\u4f5c\\u52a0\\u5165\\u512a\\u60e0\\u9663\\u5bb9\\uff01\",null,null,\"\\u300e\\u30d5\\u30a1\\u30a4\\u30ca\\u30eb\\u30d5\\u30a1\\u30f3\\u30bf\\u30b8\\u30fc \\u30ec\\u30be\\u30ca\\u30f3\\u30b9\\u300f\\u306a\\u3069\\u8a71\\u984c\\u306e\\u65b0\\u4f5c\\u3082\\u30e9\\u30a4\\u30f3\\u30a2\\u30c3\\u30d7\\uff01\",null,null,null,null,null,null,null,null,null,null,null,\"Embarque em uma temporada de aventuras com jogos da Square Enix.\",null,null,null,null,\"Vive una temporada de aventuras con los juegos de Square Enix.\",null,null,null,null],\"localized_title_image\":[\"640775a2348fdc104acb35176206e303ba989de5.png\",\"502163d22b0b8a2f67a6608564f0bedfeeb555ee.jpg\",\"c76d39b6308b88be50a22d218a872f3f384337f4.jpg\",\"36020305549e3e5a8fb0262b1fec08b41bc1a5fc.jpg\",\"62acbc667c725c916e2bdd135f5b57348ca9b99f.jpg\",\"3d296f98c6283685370cad94b3d4aa97c5252089.jpg\",\"580f7dc337a75587923a2db6c306f78900563928.jpg\",\"1d6db3a73b01a85bf6de4af6b422d56a04b3c06d.jpg\",null,null,\"2ef6e1db75a63fc316ac34c7f7b7990e72234e41.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"1c14fda1410405cabea8ab093cd0ef10a2847342.jpg\",null,null,null,null,\"dbef53ddc7d9bbbeeda14bbaaf33ac4aa580fe94.jpg\",null,null,null,null],\"localized_capsule_image\":[\"f7720a8b2cc33dfdb3914c8d3a6e4757b65cad4d.png\",\"142ad6a1591107b2cd3b9ee845f4dfd735d08c35.jpg\",\"f095ecbacc13e53409625b4178b4dc3b2ac3e265.jpg\",\"2542c2960d301da155572b315e0df3c28f54e547.jpg\",\"8779dc4295c1bdf1c07dff7e75df5aee9acf8699.jpg\",\"a94809286d7dc5fdb41b03114c4250fbcd432074.jpg\",\"4da1ae4b1453e018e6ead68ceb93f977b067a6d4.jpg\",\"311b4a0127ed17b059f2fd4c31faa02db175c2f9.jpg\",null,null,\"a3a7104e2032395837222781def3ef2e42d1312d.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"e4cec5718f2d7299ee88f8d1bb2dee0746ed912e.jpg\",null,null,null,null,\"0c62e649326cf48dd99a200c10e8d615074240f1.jpg\",null,null,null,null],\"bSaleEnabled\":true,\"sale_show_creator\":false,\"sale_sections\":[{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"tabs\",\"unique_id\":29664,\"internal_section_data\":null,\"tabs\":[{\"unique_id\":7,\"default_label\":\"#Sale_default_label_1\",\"localized_label\":null,\"capsules\":[]},{\"unique_id\":1,\"default_label\":\"#Sale_default_label_267\",\"localized_label\":null,\"capsules\":[]},{\"unique_id\":2,\"default_label\":\"#Sale_default_label_281\",\"localized_label\":null,\"capsules\":[]},{\"unique_id\":3,\"default_label\":\"#Sale_default_label_85\",\"localized_label\":null,\"capsules\":[]},{\"unique_id\":4,\"default_label\":\"#Sale_default_label_138\",\"localized_label\":null,\"capsules\":[]},{\"unique_id\":8,\"default_label\":\"#Sale_default_label_57\",\"localized_label\":null,\"capsules\":[]},{\"unique_id\":5,\"default_label\":\"#Sale_default_label_18\",\"localized_label\":null,\"capsules\":[]},{\"unique_id\":6,\"default_label\":\"#Sale_default_label_251\",\"localized_label\":null,\"capsules\":[]}],\"disable_background\":true},{\"capsules\":[{\"id\":2909400,\"type\":\"game\"},{\"id\":1000794,\"type\":\"sub\"},{\"id\":3259780,\"type\":\"game\"},{\"id\":1462040,\"type\":\"game\"},{\"id\":2455640,\"type\":\"game\"},{\"id\":1874000,\"type\":\"game\"},{\"id\":39210,\"type\":\"game\"},{\"id\":2649240,\"type\":\"dlc\"},{\"id\":101072,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_267\",\"section_type\":\"items\",\"unique_id\":78247,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[7,1],\"background_gradient_top\":\"rgba(143, 49, 49, 1)\",\"background_gradient_bottom\":\"rgba(199, 159, 159, 1)\"},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"discoveryqueue\",\"unique_id\":76861,\"internal_section_data\":null,\"diable_tab_id_filtering\":false,\"show_on_tabs\":[7]},{\"capsules\":[{\"id\":3681610,\"type\":\"game\"},{\"id\":4027450,\"type\":\"game\"},{\"id\":3259780,\"type\":\"game\"},{\"id\":3483510,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_281\",\"section_type\":\"items\",\"unique_id\":20640,\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[7,2],\"background_gradient_top\":\"rgba(223, 176, 80, 1)\",\"background_gradient_bottom\":\"rgba(162, 142, 113, 1)\"},{\"capsules\":[{\"id\":2909400,\"type\":\"game\"},{\"id\":1462040,\"type\":\"game\"},{\"id\":101072,\"type\":\"bundle\"},{\"id\":2893570,\"type\":\"game\"},{\"id\":2238900,\"type\":\"game\"},{\"id\":1004640,\"type\":\"game\"},{\"id\":3259780,\"type\":\"game\"},{\"id\":2455640,\"type\":\"game\"},{\"id\":21478,\"type\":\"bundle\"},{\"id\":1295510,\"type\":\"game\"},{\"id\":1647550,\"type\":\"game\"},{\"id\":2833580,\"type\":\"game\"},{\"id\":2490990,\"type\":\"game\"},{\"id\":3014320,\"type\":\"game\"},{\"id\":36119,\"type\":\"bundle\"},{\"id\":1133760,\"type\":\"game\"},{\"id\":2452080,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_85\",\"section_type\":\"items\",\"unique_id\":22190,\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,2],\"carousel_rows\":1,\"show_as_carousel\":false,\"smart_section\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[7,3],\"background_gradient_top\":\"rgba(0, 82, 90, 1)\",\"background_gradient_bottom\":\"rgba(34, 187, 192, 1)\"},{\"capsules\":[{\"id\":2552430,\"type\":\"game\"},{\"id\":1462040,\"type\":\"game\"},{\"id\":1608070,\"type\":\"game\"},{\"id\":2515020,\"type\":\"game\"},{\"id\":39210,\"type\":\"game\"},{\"id\":524220,\"type\":\"game\"},{\"id\":1113560,\"type\":\"game\"},{\"id\":359870,\"type\":\"game\"},{\"id\":637650,\"type\":\"game\"},{\"id\":2499860,\"type\":\"game\"},{\"id\":613830,\"type\":\"game\"},{\"id\":1874000,\"type\":\"game\"},{\"id\":936790,\"type\":\"game\"},{\"id\":2624870,\"type\":\"game\"},{\"id\":2106840,\"type\":\"game\"},{\"id\":2701440,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_138\",\"section_type\":\"items\",\"unique_id\":48836,\"internal_section_data\":null,\"capsules_per_row_array\":[4,4,4],\"carousel_rows\":1,\"show_as_carousel\":true,\"single_item_style\":\"library\",\"capsule_style_per_row_array\":[\"tall\",\"grid\",\"grid\"],\"show_on_tabs\":[7,4],\"background_gradient_top\":\"rgba(156, 178, 181, 1)\",\"background_gradient_bottom\":\"rgba(144, 202, 249, 1)\"},{\"capsules\":[{\"id\":2436570,\"type\":\"game\"},{\"id\":1072420,\"type\":\"game\"},{\"id\":2552430,\"type\":\"game\"},{\"id\":552700,\"type\":\"game\"},{\"id\":2499860,\"type\":\"game\"},{\"id\":2021210,\"type\":\"game\"},{\"id\":1341050,\"type\":\"game\"},{\"id\":1816300,\"type\":\"game\"},{\"id\":1175830,\"type\":\"game\"},{\"id\":1895810,\"type\":\"game\"},{\"id\":2844850,\"type\":\"game\"},{\"id\":239120,\"type\":\"game\"},{\"id\":35000,\"type\":\"game\"},{\"id\":441830,\"type\":\"game\"},{\"id\":35070,\"type\":\"game\"},{\"id\":23300,\"type\":\"game\"},{\"id\":200010,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_57\",\"section_type\":\"items\",\"unique_id\":73663,\"internal_section_data\":null,\"capsules_per_row_array\":[5,3,2],\"carousel_rows\":2,\"show_as_carousel\":false,\"smart_section\":false,\"show_on_tabs\":[7,8],\"capsule_style_per_row_array\":[\"tall\",\"grid\",\"grid\"],\"background_gradient_top\":\"rgba(128, 80, 120, 1)\",\"background_gradient_bottom\":\"rgba(201, 170, 209, 1)\"},{\"capsules\":[{\"id\":4634220,\"type\":\"dlc\"},{\"id\":4214960,\"type\":\"game\"},{\"id\":4354570,\"type\":\"game\"},{\"id\":3216600,\"type\":\"game\"},{\"id\":306910,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_18\",\"section_type\":\"trailercarousel\",\"unique_id\":62472,\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[7,5],\"background_gradient_top\":\"rgba(153, 153, 153, 1)\",\"background_gradient_bottom\":\"rgba(27, 27, 27, 1)\"},{\"capsules\":[{\"id\":1393370,\"type\":\"game\"},{\"id\":1341050,\"type\":\"game\"},{\"id\":1446650,\"type\":\"game\"},{\"id\":2833580,\"type\":\"game\"},{\"id\":1133760,\"type\":\"game\"},{\"id\":613830,\"type\":\"game\"},{\"id\":1642620,\"type\":\"game\"},{\"id\":1608070,\"type\":\"game\"},{\"id\":921590,\"type\":\"game\"},{\"id\":1072420,\"type\":\"game\"},{\"id\":2436570,\"type\":\"game\"},{\"id\":4027450,\"type\":\"game\"},{\"id\":2021210,\"type\":\"game\"},{\"id\":2893570,\"type\":\"game\"},{\"id\":2701660,\"type\":\"game\"},{\"id\":1305710,\"type\":\"sub\"},{\"id\":2499860,\"type\":\"game\"},{\"id\":1451080,\"type\":\"game\"},{\"id\":1295510,\"type\":\"game\"},{\"id\":2844850,\"type\":\"game\"},{\"id\":3259780,\"type\":\"game\"},{\"id\":1004640,\"type\":\"game\"},{\"id\":2909400,\"type\":\"game\"},{\"id\":1462040,\"type\":\"game\"},{\"id\":101072,\"type\":\"bundle\"},{\"id\":2515020,\"type\":\"game\"},{\"id\":2744060,\"type\":\"dlc\"},{\"id\":2744050,\"type\":\"dlc\"},{\"id\":2886900,\"type\":\"dlc\"},{\"id\":637650,\"type\":\"game\"},{\"id\":977610,\"type\":\"dlc\"},{\"id\":359870,\"type\":\"game\"},{\"id\":377840,\"type\":\"game\"},{\"id\":340170,\"type\":\"game\"},{\"id\":3837340,\"type\":\"game\"},{\"id\":39150,\"type\":\"game\"},{\"id\":1026680,\"type\":\"game\"},{\"id\":595520,\"type\":\"game\"},{\"id\":292120,\"type\":\"game\"},{\"id\":292140,\"type\":\"game\"},{\"id\":345350,\"type\":\"game\"},{\"id\":39210,\"type\":\"game\"},{\"id\":2649240,\"type\":\"dlc\"},{\"id\":1173770,\"type\":\"game\"},{\"id\":1173780,\"type\":\"game\"},{\"id\":1173790,\"type\":\"game\"},{\"id\":1173800,\"type\":\"game\"},{\"id\":1173810,\"type\":\"game\"},{\"id\":1173820,\"type\":\"game\"},{\"id\":21478,\"type\":\"bundle\"},{\"id\":239120,\"type\":\"game\"},{\"id\":312750,\"type\":\"game\"},{\"id\":346830,\"type\":\"game\"},{\"id\":1680880,\"type\":\"game\"},{\"id\":1819222,\"type\":\"dlc\"},{\"id\":1818430,\"type\":\"dlc\"},{\"id\":43000,\"type\":\"game\"},{\"id\":23380,\"type\":\"game\"},{\"id\":1816300,\"type\":\"game\"},{\"id\":441830,\"type\":\"game\"},{\"id\":1895810,\"type\":\"game\"},{\"id\":2552430,\"type\":\"game\"},{\"id\":2552440,\"type\":\"game\"},{\"id\":2552450,\"type\":\"game\"},{\"id\":1000794,\"type\":\"sub\"},{\"id\":714370,\"type\":\"game\"},{\"id\":1175830,\"type\":\"game\"},{\"id\":2014380,\"type\":\"game\"},{\"id\":525240,\"type\":\"game\"},{\"id\":989550,\"type\":\"game\"},{\"id\":1647550,\"type\":\"game\"},{\"id\":524220,\"type\":\"game\"},{\"id\":1113560,\"type\":\"game\"},{\"id\":3014320,\"type\":\"game\"},{\"id\":921570,\"type\":\"game\"},{\"id\":1971650,\"type\":\"game\"},{\"id\":36119,\"type\":\"bundle\"},{\"id\":987720,\"type\":\"game\"},{\"id\":2701440,\"type\":\"game\"},{\"id\":2106840,\"type\":\"game\"},{\"id\":1358700,\"type\":\"game\"},{\"id\":2455640,\"type\":\"game\"},{\"id\":606370,\"type\":\"game\"},{\"id\":952540,\"type\":\"game\"},{\"id\":1793030,\"type\":\"game\"},{\"id\":2085000,\"type\":\"game\"},{\"id\":2452080,\"type\":\"game\"},{\"id\":1295270,\"type\":\"game\"},{\"id\":686720,\"type\":\"game\"},{\"id\":39110,\"type\":\"game\"},{\"id\":637670,\"type\":\"game\"},{\"id\":629860,\"type\":\"game\"},{\"id\":1776380,\"type\":\"game\"},{\"id\":2238900,\"type\":\"game\"},{\"id\":609150,\"type\":\"game\"},{\"id\":1451090,\"type\":\"game\"},{\"id\":692360,\"type\":\"game\"},{\"id\":3483510,\"type\":\"game\"},{\"id\":1612780,\"type\":\"game\"},{\"id\":1399080,\"type\":\"game\"},{\"id\":790540,\"type\":\"game\"},{\"id\":924980,\"type\":\"game\"},{\"id\":1850510,\"type\":\"game\"},{\"id\":1963210,\"type\":\"game\"},{\"id\":1897050,\"type\":\"game\"},{\"id\":2490990,\"type\":\"game\"},{\"id\":1113570,\"type\":\"game\"},{\"id\":1890740,\"type\":\"game\"},{\"id\":1748660,\"type\":\"game\"},{\"id\":552700,\"type\":\"game\"},{\"id\":896680,\"type\":\"dlc\"},{\"id\":23300,\"type\":\"game\"},{\"id\":308060,\"type\":\"game\"},{\"id\":436290,\"type\":\"game\"},{\"id\":546900,\"type\":\"game\"},{\"id\":1812370,\"type\":\"game\"},{\"id\":687260,\"type\":\"game\"},{\"id\":242940,\"type\":\"game\"},{\"id\":6870,\"type\":\"game\"},{\"id\":211780,\"type\":\"game\"},{\"id\":8100,\"type\":\"game\"},{\"id\":242980,\"type\":\"game\"},{\"id\":245010,\"type\":\"game\"},{\"id\":39190,\"type\":\"game\"},{\"id\":39200,\"type\":\"game\"},{\"id\":39160,\"type\":\"game\"},{\"id\":39270,\"type\":\"dlc\"},{\"id\":35070,\"type\":\"game\"},{\"id\":6880,\"type\":\"game\"},{\"id\":8190,\"type\":\"game\"},{\"id\":225540,\"type\":\"game\"},{\"id\":517630,\"type\":\"game\"},{\"id\":28000,\"type\":\"game\"},{\"id\":2624870,\"type\":\"game\"},{\"id\":1265920,\"type\":\"game\"},{\"id\":532210,\"type\":\"game\"},{\"id\":1874000,\"type\":\"game\"},{\"id\":936790,\"type\":\"game\"},{\"id\":35000,\"type\":\"game\"},{\"id\":233290,\"type\":\"game\"},{\"id\":243000,\"type\":\"game\"},{\"id\":34600,\"type\":\"game\"},{\"id\":680420,\"type\":\"game\"},{\"id\":1785250,\"type\":\"dlc\"},{\"id\":1228540,\"type\":\"dlc\"},{\"id\":243020,\"type\":\"game\"},{\"id\":7010,\"type\":\"game\"},{\"id\":200010,\"type\":\"game\"},{\"id\":202370,\"type\":\"game\"},{\"id\":307690,\"type\":\"game\"},{\"id\":9350,\"type\":\"game\"},{\"id\":40100,\"type\":\"game\"},{\"id\":9420,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_251\",\"section_type\":\"items\",\"unique_id\":29272,\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[7,6],\"background_gradient_top\":\"rgba(201, 182, 154, 1)\",\"background_gradient_bottom\":\"rgba(194, 180, 159, 1)\"}],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[\"37dda3cc6b48765cf1d4aaa4536468c4dd43a9c5.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[\"1176f22e5fbdfeeda0e219d165f93a7e686c48b9.png\",\"9db5ad610c20229c30a1d32be85eaed2a040e790.png\",\"ec1df675b5e4cc7be417f54a7ea5b0577542f0a5.png\",\"ae19fad637b7247d9e35dd66f428a62afd952b50.png\",\"6ca861ba0b30a0f94166dd9b3890b7fc1b5aeb51.png\",\"ff9fdf9f6814bb82207ec5ec7de5708238bff533.png\",\"585114ef3b8b353f1d72c172179f094162ecff01.png\",\"b5c347c0e33e9fec15c055517c54da4da8a02628.png\",null,null,\"4c525849963df2d6f234a860a5e69c861aa8ebab.png\",null,null,null,null,null,null,null,null,null,null,null,\"3775837c368520e816d00ba8f91d384f0999eebe.png\",null,null,null,null,\"d57e344137b40b2bf951ba330852ffeab4517b2c.png\",null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"rgba(0, 130, 142, 1)\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"creator_home_sale_landing\":true,\"sale_presenters\":[{\"unique_id\":68055,\"localized_presenter_name\":[\"Square Enix\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"url\":\"https:\\/\\/store.steampowered.com\\/publisher\\/squareenix\"}],\"sale_vanity_id\":\"squareenixwintersale26\",\"sale_carousel_arrow_style\":\"single\",\"sale_carousel_arrow_color\":\"rgba(159, 102, 76, 1)\"}",
+      "announcement_body": {
+        "gid": "702161471183781995",
+        "clanid": "1012195",
+        "posterid": "0",
+        "headline": "Square Enix Winter Sale 2026",
+        "posttime": 1797530646,
+        "updatetime": 1797531914,
+        "body": "[p]Score great deals on titles including:[/p][p]-FINAL FANTASY VII REMAKE INTERGRADE[/p][p]-FINAL FANTASY VII REBIRTH[/p][p]-FINAL FANTASY RESONANCE[/p][p]-KINGDOM HEARTS Collection \\[I～III][/p][p]-Romancing SaGa 2: Revenge of the Seven[/p][p]-Life is Strange: Double Exposure[/p]",
+        "commentcount": 1,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "743820496266658651",
+        "event_gid": "702161471183781994",
+        "voteupcount": 60,
+        "votedowncount": 0,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 1797530640,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "743820496266658651",
+      "rtime32_last_modified": 1798756425,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 1467330,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1796838196,
+      "votes_up": 60,
+      "votes_down": 0,
+      "comment_type": "ForumTopic",
+      "gidfeature": "1869497226794899856",
+      "gidfeature2": "743820496266658651",
+      "clan_steamid_original": "103582791430533603"
+    }
+  },
+  {
+    "index": 2,
+    "publisher": "Square Enix",
+    "publisher_slug": "square_enix",
+    "group_id": 1012195,
     "event_id": "701033125739758408",
     "app_id": "",
     "source_title": "Square Enix Black Friday Sale 2026",
@@ -54,8 +139,8 @@
         "hidden": 0,
         "forum_topic_id": "567051580345480496",
         "event_gid": "701033125739758408",
-        "voteupcount": 59,
-        "votedowncount": 0,
+        "voteupcount": 62,
+        "votedowncount": 1,
         "ban_check_result": 0,
         "banned": 0
       },
@@ -67,7 +152,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "567051580345480496",
-      "rtime32_last_modified": 1795935278,
+      "rtime32_last_modified": 1797356921,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -76,8 +161,8 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1794848268,
-      "votes_up": 59,
-      "votes_down": 0,
+      "votes_up": 62,
+      "votes_down": 1,
       "comment_type": "ForumTopic",
       "gidfeature": "1869497226794899856",
       "gidfeature2": "567051580345480496",
@@ -85,7 +170,7 @@
     }
   },
   {
-    "index": 2,
+    "index": 3,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -139,7 +224,7 @@
         "hidden": 0,
         "forum_topic_id": "567051580345480297",
         "event_gid": "714537487845819117",
-        "voteupcount": 65,
+        "voteupcount": 76,
         "votedowncount": 5,
         "ban_check_result": 0,
         "banned": 0
@@ -152,7 +237,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "567051580345480297",
-      "rtime32_last_modified": 1796100328,
+      "rtime32_last_modified": 1798668872,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1462745,
@@ -161,7 +246,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1788471038,
-      "votes_up": 65,
+      "votes_up": 76,
       "votes_down": 5,
       "comment_type": "ForumTopic",
       "gidfeature": "1869497226794899856",
@@ -170,7 +255,7 @@
     }
   },
   {
-    "index": 3,
+    "index": 4,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -224,7 +309,7 @@
         "hidden": 0,
         "forum_topic_id": "581683203528607400",
         "event_gid": "693140950130622585",
-        "voteupcount": 103,
+        "voteupcount": 111,
         "votedowncount": 5,
         "ban_check_result": 0,
         "banned": 0
@@ -237,7 +322,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "581683203528607400",
-      "rtime32_last_modified": 1796097791,
+      "rtime32_last_modified": 1798320592,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1446604,
@@ -246,7 +331,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1784139529,
-      "votes_up": 103,
+      "votes_up": 111,
       "votes_down": 5,
       "comment_type": "ForumTopic",
       "gidfeature": "1869497226794899856",
@@ -255,7 +340,7 @@
     }
   },
   {
-    "index": 4,
+    "index": 5,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -309,7 +394,7 @@
         "hidden": 0,
         "forum_topic_id": "569297738797328763",
         "event_gid": "714537487845819710",
-        "voteupcount": 79,
+        "voteupcount": 81,
         "votedowncount": 3,
         "ban_check_result": 0,
         "banned": 0
@@ -322,7 +407,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "569297738797328763",
-      "rtime32_last_modified": 1796006404,
+      "rtime32_last_modified": 1797247420,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -331,7 +416,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1788556533,
-      "votes_up": 79,
+      "votes_up": 81,
       "votes_down": 3,
       "comment_type": "ForumTopic",
       "gidfeature": "1869497226794899856",
@@ -340,7 +425,7 @@
     }
   },
   {
-    "index": 5,
+    "index": 6,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -425,7 +510,7 @@
     }
   },
   {
-    "index": 6,
+    "index": 7,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -510,7 +595,7 @@
     }
   },
   {
-    "index": 7,
+    "index": 8,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -595,7 +680,7 @@
     }
   },
   {
-    "index": 8,
+    "index": 9,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -680,7 +765,7 @@
     }
   },
   {
-    "index": 9,
+    "index": 10,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -765,7 +850,7 @@
     }
   },
   {
-    "index": 10,
+    "index": 11,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -850,7 +935,7 @@
     }
   },
   {
-    "index": 11,
+    "index": 12,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -937,7 +1022,7 @@
     }
   },
   {
-    "index": 12,
+    "index": 13,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1022,7 +1107,7 @@
     }
   },
   {
-    "index": 13,
+    "index": 14,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1107,7 +1192,7 @@
     }
   },
   {
-    "index": 14,
+    "index": 15,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1192,7 +1277,7 @@
     }
   },
   {
-    "index": 15,
+    "index": 16,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1277,7 +1362,7 @@
     }
   },
   {
-    "index": 16,
+    "index": 17,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1362,7 +1447,7 @@
     }
   },
   {
-    "index": 17,
+    "index": 18,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1447,7 +1532,7 @@
     }
   },
   {
-    "index": 18,
+    "index": 19,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1532,7 +1617,7 @@
     }
   },
   {
-    "index": 19,
+    "index": 20,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1617,7 +1702,7 @@
     }
   },
   {
-    "index": 20,
+    "index": 21,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1702,7 +1787,7 @@
     }
   },
   {
-    "index": 21,
+    "index": 22,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1787,7 +1872,7 @@
     }
   },
   {
-    "index": 22,
+    "index": 23,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1872,7 +1957,7 @@
     }
   },
   {
-    "index": 23,
+    "index": 24,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -1957,7 +2042,7 @@
     }
   },
   {
-    "index": 24,
+    "index": 25,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2044,7 +2129,7 @@
     }
   },
   {
-    "index": 25,
+    "index": 26,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2129,7 +2214,7 @@
     }
   },
   {
-    "index": 26,
+    "index": 27,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2214,7 +2299,7 @@
     }
   },
   {
-    "index": 27,
+    "index": 28,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2299,7 +2384,7 @@
     }
   },
   {
-    "index": 28,
+    "index": 29,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2384,7 +2469,7 @@
     }
   },
   {
-    "index": 29,
+    "index": 30,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2469,7 +2554,7 @@
     }
   },
   {
-    "index": 30,
+    "index": 31,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2554,7 +2639,7 @@
     }
   },
   {
-    "index": 31,
+    "index": 32,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2639,7 +2724,7 @@
     }
   },
   {
-    "index": 32,
+    "index": 33,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2724,7 +2809,7 @@
     }
   },
   {
-    "index": 33,
+    "index": 34,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2809,7 +2894,7 @@
     }
   },
   {
-    "index": 34,
+    "index": 35,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2894,7 +2979,7 @@
     }
   },
   {
-    "index": 35,
+    "index": 36,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -2979,7 +3064,7 @@
     }
   },
   {
-    "index": 36,
+    "index": 37,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3064,7 +3149,7 @@
     }
   },
   {
-    "index": 37,
+    "index": 38,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3149,7 +3234,7 @@
     }
   },
   {
-    "index": 38,
+    "index": 39,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3234,7 +3319,7 @@
     }
   },
   {
-    "index": 39,
+    "index": 40,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3319,7 +3404,7 @@
     }
   },
   {
-    "index": 40,
+    "index": 41,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3404,7 +3489,7 @@
     }
   },
   {
-    "index": 41,
+    "index": 42,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3489,7 +3574,7 @@
     }
   },
   {
-    "index": 42,
+    "index": 43,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3574,7 +3659,7 @@
     }
   },
   {
-    "index": 43,
+    "index": 44,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3659,7 +3744,7 @@
     }
   },
   {
-    "index": 44,
+    "index": 45,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3746,7 +3831,7 @@
     }
   },
   {
-    "index": 45,
+    "index": 46,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3831,7 +3916,7 @@
     }
   },
   {
-    "index": 46,
+    "index": 47,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -3916,7 +4001,7 @@
     }
   },
   {
-    "index": 47,
+    "index": 48,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4001,7 +4086,7 @@
     }
   },
   {
-    "index": 48,
+    "index": 49,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4086,7 +4171,7 @@
     }
   },
   {
-    "index": 49,
+    "index": 50,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4171,7 +4256,7 @@
     }
   },
   {
-    "index": 50,
+    "index": 51,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4256,7 +4341,7 @@
     }
   },
   {
-    "index": 51,
+    "index": 52,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4341,7 +4426,7 @@
     }
   },
   {
-    "index": 52,
+    "index": 53,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4426,7 +4511,7 @@
     }
   },
   {
-    "index": 53,
+    "index": 54,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4511,7 +4596,7 @@
     }
   },
   {
-    "index": 54,
+    "index": 55,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4596,7 +4681,7 @@
     }
   },
   {
-    "index": 55,
+    "index": 56,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4681,7 +4766,7 @@
     }
   },
   {
-    "index": 56,
+    "index": 57,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4766,7 +4851,7 @@
     }
   },
   {
-    "index": 57,
+    "index": 58,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4851,7 +4936,7 @@
     }
   },
   {
-    "index": 58,
+    "index": 59,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -4936,7 +5021,7 @@
     }
   },
   {
-    "index": 59,
+    "index": 60,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5021,7 +5106,7 @@
     }
   },
   {
-    "index": 60,
+    "index": 61,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5108,7 +5193,7 @@
     }
   },
   {
-    "index": 61,
+    "index": 62,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5193,7 +5278,7 @@
     }
   },
   {
-    "index": 62,
+    "index": 63,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5278,7 +5363,7 @@
     }
   },
   {
-    "index": 63,
+    "index": 64,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5359,7 +5444,7 @@
     }
   },
   {
-    "index": 64,
+    "index": 65,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5444,7 +5529,7 @@
     }
   },
   {
-    "index": 65,
+    "index": 66,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5525,7 +5610,7 @@
     }
   },
   {
-    "index": 66,
+    "index": 67,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5606,7 +5691,7 @@
     }
   },
   {
-    "index": 67,
+    "index": 68,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,
@@ -5687,7 +5772,7 @@
     }
   },
   {
-    "index": 68,
+    "index": 69,
     "publisher": "Square Enix",
     "publisher_slug": "square_enix",
     "group_id": 1012195,

@@ -4,6 +4,346 @@
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
+    "event_id": "485989418668132084",
+    "app_id": "",
+    "source_title": "Cast your vote in the Steam Awards 2026! 🏆",
+    "subtitle": "see announcement body",
+    "event_type": 28,
+    "event_type_name": "",
+    "start_time_raw": "1797948840",
+    "end_time_raw": "1797951900",
+    "start_time": "2026-12-22 14:14:00",
+    "end_time": "2026-12-22 15:05:00",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "posttime_raw": "1797948858",
+    "updatetime_raw": "1797948961",
+    "url": "https://store.steampowered.com/news/group/33042543/view/485989418668132084?l=english",
+    "body_text": "We're honored to have four of our games nominated for the Steam Awards!It's all thanks to your passion and dedication - and for that, we are immensely grateful. Cast your vote today!ELDEN RING - Hall of Fame ACE COMBAT 8: WINGS OF THIEVE - Best SoundtrackThe Blood of Dawnwalker - Outstanding Story-Rich GameLittle Nightmares VR: Altered Echoes - VR Game of the Year",
+    "body_raw": "[h2]We're honored to have [b]four of our games nominated for the Steam Awards[/b]![/h2][p][/p][h2]It's all thanks to your passion and dedication - and for that, [b]we are immensely grateful[/b]. [/h2][p][/p][h2][b][url=\"https://store.steampowered.com/steamawards/2026\"]Cast your vote today[/url]![/b][/h2][p][/p][h3][b]ELDEN RING[/b] - Hall of Fame [url=https://store.steampowered.com/app/1245620/ELDEN_RING/][img src=\"{STEAM_CLAN_IMAGE}/33042543/e2dda88cf6950116b35608f672b667ca2bf23884.png\"][/img][/url][/h3][p][/p][h3][b]ACE COMBAT 8: WINGS OF THIEVE[/b] - Best Soundtrack[/h3][p][url=https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/][img src=\"{STEAM_CLAN_IMAGE}/33042543/473d0f150fa15495ca99cc1b234b9a19a9548477.png\"][/img][/url][/p][p][/p][h3][b]The Blood of Dawnwalker[/b] - Outstanding Story-Rich Game[/h3][p][url=https://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/][img src=\"{STEAM_CLAN_IMAGE}/33042543/a73b3a1349e2b317b16710e11033f0bf56ab0483.jpg\"][/img][/url][/p][p][/p][h3][b]Little Nightmares VR: Altered Echoes[/b] - VR Game of the Year[url=https://store.steampowered.com/app/2482940/Little_Nightmares_VR_Altered_Echoes/][img src=\"{STEAM_CLAN_IMAGE}/33042543/69c631b10c59df6da391288af4632eda7f2a4462.png\"][/img][/url][/h3]",
+    "raw": {
+      "gid": "485989418668132084",
+      "clan_steamid": "103582791462563951",
+      "event_name": "Cast your vote in the Steam Awards 2026! 🏆",
+      "event_type": 28,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1797948840,
+      "rtime32_end_time": 1797951900,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"7fa947cde9a5e14f9cb92b2eb4d64b621b67405f.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"e9a44c55f56f0f12f73da9462ec9b95a3b951330.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"remove\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[]}",
+      "announcement_body": {
+        "gid": "485989418668132085",
+        "clanid": "33042543",
+        "posterid": "0",
+        "headline": "Cast your vote in the Steam Awards 2026! 🏆",
+        "posttime": 1797948858,
+        "updatetime": 1797948961,
+        "body": "[h2]We're honored to have [b]four of our games nominated for the Steam Awards[/b]![/h2][p][/p][h2]It's all thanks to your passion and dedication - and for that, [b]we are immensely grateful[/b]. [/h2][p][/p][h2][b][url=\"https://store.steampowered.com/steamawards/2026\"]Cast your vote today[/url]![/b][/h2][p][/p][h3][b]ELDEN RING[/b] - Hall of Fame [url=https://store.steampowered.com/app/1245620/ELDEN_RING/][img src=\"{STEAM_CLAN_IMAGE}/33042543/e2dda88cf6950116b35608f672b667ca2bf23884.png\"][/img][/url][/h3][p][/p][h3][b]ACE COMBAT 8: WINGS OF THIEVE[/b] - Best Soundtrack[/h3][p][url=https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/][img src=\"{STEAM_CLAN_IMAGE}/33042543/473d0f150fa15495ca99cc1b234b9a19a9548477.png\"][/img][/url][/p][p][/p][h3][b]The Blood of Dawnwalker[/b] - Outstanding Story-Rich Game[/h3][p][url=https://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/][img src=\"{STEAM_CLAN_IMAGE}/33042543/a73b3a1349e2b317b16710e11033f0bf56ab0483.jpg\"][/img][/url][/p][p][/p][h3][b]Little Nightmares VR: Altered Echoes[/b] - VR Game of the Year[url=https://store.steampowered.com/app/2482940/Little_Nightmares_VR_Altered_Echoes/][img src=\"{STEAM_CLAN_IMAGE}/33042543/69c631b10c59df6da391288af4632eda7f2a4462.png\"][/img][/url][/h3]",
+        "commentcount": 0,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "519766852450217348",
+        "event_gid": "485989418668132084",
+        "voteupcount": 29,
+        "votedowncount": 0,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 1797948840,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "519766852450217348",
+      "rtime32_last_modified": 1798351497,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 0,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1797947451,
+      "votes_up": 29,
+      "votes_down": 0,
+      "comment_type": "ForumTopic",
+      "gidfeature": "2518023667595816241",
+      "gidfeature2": "519766852450217348",
+      "clan_steamid_original": "103582791462563951"
+    }
+  },
+  {
+    "index": 2,
+    "publisher": "Bandai Namco",
+    "publisher_slug": "bandai_namco",
+    "group_id": 33042543,
+    "event_id": "485989418668130800",
+    "app_id": "",
+    "source_title": "The BANDAI NAMCO Winter Sale is live! ❄️",
+    "subtitle": "see announcement body",
+    "event_type": 28,
+    "event_type_name": "",
+    "start_time_raw": "1797589800",
+    "end_time_raw": "1797591960",
+    "start_time": "2026-12-18 10:30:00",
+    "end_time": "2026-12-18 11:06:00",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "posttime_raw": "1797589812",
+    "updatetime_raw": "1797589812",
+    "url": "https://store.steampowered.com/news/group/33042543/view/485989418668130800?l=english",
+    "body_text": "Winter has come and with it many great deals\nhttps://store.steampowered.com/app/1245620/ELDEN_RING/\nhttps://store.steampowered.com/app/2622380/ELDEN_RING_NIGHTREIGN/\nhttps://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/\nhttps://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/\nhttps://store.steampowered.com/app/1984270/Digimon_Story_Time_Stranger/",
+    "body_raw": "[h1]Winter has come and with it [i]many great deals[/i][/h1]\n\n[url=https://store.steampowered.com/developer/BANDAINAMCO/][img]{STEAM_CLAN_IMAGE}/33042543/3fa0d81f5111c4b338c11c16a366d010152de4a7.png[/img][/url]\n\nhttps://store.steampowered.com/app/1245620/ELDEN_RING/\nhttps://store.steampowered.com/app/2622380/ELDEN_RING_NIGHTREIGN/\nhttps://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/\nhttps://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/\nhttps://store.steampowered.com/app/1984270/Digimon_Story_Time_Stranger/",
+    "raw": {
+      "gid": "485989418668130800",
+      "clan_steamid": "103582791462563951",
+      "event_name": "The BANDAI NAMCO Winter Sale is live! ❄️",
+      "event_type": 28,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1797589800,
+      "rtime32_end_time": 1797591960,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[\"Pick up some of our biggest hits now in the BANDAI NAMCO Winter Sale!\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[\"Pick up some of our biggest hits now in the BANDAI NAMCO Winter Sale!\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"59a915e75ede58c98adcd395c47ce4eafdac4be4.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"3fa0d81f5111c4b338c11c16a366d010152de4a7.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"remove\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[]}",
+      "announcement_body": {
+        "gid": "485989418668130801",
+        "clanid": "33042543",
+        "posterid": "0",
+        "headline": "The BANDAI NAMCO Winter Sale is live! ❄️",
+        "posttime": 1797589812,
+        "updatetime": 1797589812,
+        "body": "[h1]Winter has come and with it [i]many great deals[/i][/h1]\n\n[url=https://store.steampowered.com/developer/BANDAINAMCO/][img]{STEAM_CLAN_IMAGE}/33042543/3fa0d81f5111c4b338c11c16a366d010152de4a7.png[/img][/url]\n\nhttps://store.steampowered.com/app/1245620/ELDEN_RING/\nhttps://store.steampowered.com/app/2622380/ELDEN_RING_NIGHTREIGN/\nhttps://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/\nhttps://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/\nhttps://store.steampowered.com/app/1984270/Digimon_Story_Time_Stranger/",
+        "commentcount": 0,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "519766412986844813",
+        "event_gid": "485989418668130800",
+        "voteupcount": 24,
+        "votedowncount": 0,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 0,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "519766412986844813",
+      "rtime32_last_modified": 1798398428,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 0,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1797588349,
+      "votes_up": 24,
+      "votes_down": 0,
+      "comment_type": "ForumTopic",
+      "gidfeature": "2518023667595816241",
+      "gidfeature2": "519766412986844813",
+      "clan_steamid_original": "103582791462563951"
+    }
+  },
+  {
+    "index": 3,
+    "publisher": "Bandai Namco",
+    "publisher_slug": "bandai_namco",
+    "group_id": 33042543,
+    "event_id": "675137336435015909",
+    "app_id": "",
+    "source_title": "BANDAI NAMCO Publisher Sale 2026 🎮",
+    "subtitle": "see announcement body",
+    "event_type": 20,
+    "event_type_name": "",
+    "start_time_raw": "1796957400",
+    "end_time_raw": "1797530400",
+    "start_time": "2026-12-11 02:50:00",
+    "end_time": "2026-12-17 18:00:00",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-17",
+    "posttime_raw": "1796957440",
+    "updatetime_raw": "1797010323",
+    "url": "https://store.steampowered.com/news/group/33042543/view/675137336435015909?l=english",
+    "body_text": "Pick up some of our biggest hits now in the BANDAI NAMCO Publisher Sale!",
+    "body_raw": "[h1]Pick up some of our biggest hits now in the [b]BANDAI NAMCO Publisher Sale[/b]![/h1][p][dynamiclink href=\"https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/\"][/dynamiclink][/p]",
+    "raw": {
+      "gid": "675137336435015909",
+      "clan_steamid": "103582791462563951",
+      "event_name": "BANDAI NAMCO Publisher Sale 2026 🎮",
+      "event_type": 20,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1796957400,
+      "rtime32_end_time": 1797530400,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,\"\\u5bfe\\u8c61\\u306e\\u30bf\\u30a4\\u30c8\\u30eb\\u304c\\u6700\\u592790%\\u30aa\\u30d5\\uff01\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[\"Pick up some of our biggest hits now in the BANDAI NAMCO Publisher Sale!\",null,null,null,\"\\uc9c0\\uae08 \\ubc14\\ub85c \\ubc18\\ub2e4\\uc774 \\ub0a8\\ucf54 \\ud37c\\ube14\\ub9ac\\uc154 \\uc138\\uc77c\\uc5d0\\uc11c \\uc6b0\\ub9ac\\uc758 \\ucd5c\\uace0 \\uc778\\uae30\\uc791\\ub4e4\\uc744 \\ub9cc\\ub098\\ubcf4\\uc138\\uc694!\",null,\"\\u7acb\\u5373\\u62a2\\u8d2d\\u4e07\\u4ee3\\u5357\\u68a6\\u5bab\\u53d1\\u884c\\u5546\\u7279\\u60e0\\u6d3b\\u52a8\\u4e2d\\u7684\\u70ed\\u95e8\\u4f5c\\u54c1\\uff01\",\"\\u7acb\\u5373\\u6436\\u8cfc\\u842c\\u4ee3\\u5357\\u5922\\u5bae\\u767c\\u884c\\u5546\\u7279\\u8ce3\\u6703\\u4e2d\\u7684\\u71b1\\u9580\\u4f5c\\u54c1\\uff01\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"0232218d52bcdf378deeb0bf44c6f45ebee18155.jpg\",\"5946633aa01d90addcbf6bb071279d0e084a56dd.jpg\",\"2b87e914436afd5f356c6b6c26c610cd163060b1.jpg\",\"3051c3c0f5c020f1e91a6bbe0d228aaa0316d05a.jpg\",\"4a52ce76e5b1b94da774b91a66e0037e973caa44.jpg\",\"35fec999d6ee240c357af77f4261d962b74de2fc.jpg\",\"e4f62c39105d95ce96da59cd45884196d3894a0d.jpg\",\"c01f9c4c9bc9a24676be09e759a480df21c91bf6.jpg\",\"71188855e6db375a7f4cbaeb8d62cce59ed9e5d2.jpg\",\"b1e50007962b200e0f75177d8d66b4f4824051ce.jpg\",\"fa5042eae3f0635618378085ed5c5121bc01f57a.jpg\",\"b910c7a16aad70d5ed564aa8ac05c349b14cf855.jpg\",\"65f80452e907178ee0e5d950e077e998273eda6e.jpg\",\"60d9ce6010c92422f8cf18f5d76373a7c94af9ae.jpg\",\"f06aa2adfa04f2d005d647032e6a922b251219d2.jpg\",\"3d5195f0fe109f22349a0be983acf526d26cbb78.jpg\",\"89c67a7eef76753b6b7cfe5c3c67737ccbecadc7.jpg\",\"7e6c493c2eea01e5a5c95fd7b545c42a7706e41d.jpg\",\"6572dee183928cab7a97a702e6f5f19222ca4b1c.jpg\",\"1f9d5d06ddefaca27c4b4d9c1d3ce7b02d2162fa.jpg\",\"d68cc77e6fcbdb6f69c3adb2db2cbcae3baac7ea.jpg\",\"dc4d90ae3dac0c976102ad680a7dad4b49d3ccdc.jpg\",\"8328197f40a7bc5bfac6df27ab2067d4f462df95.jpg\",\"7f3b77c33f5c02605d42980ff144a6eea9eb1a26.jpg\",\"68b83e796fcb97650f3a1559c35a1a796a610904.jpg\",null,\"e7aff5b4fd1888ee7f05301b8f90922635e1b1c2.jpg\",\"7442693263e33232e8b970ec4c822811f2a718c0.jpg\",\"ad75fc5b5a65144bedfce0836d61efc7799787c5.jpg\",null,\"d1d082546ff60b4e891756c34a14271bb3c49bb6.jpg\",null],\"localized_capsule_image\":[\"6972810b61940a0ba53756cc509e01c70099baaf.jpg\",\"570b888639ae85c8c6a39b08992a524a807bfd04.jpg\",\"234802ac46ae599e799da8804d03436f7329a245.jpg\",\"13db41605d6584ee38fe4bb5d4db7f3484187323.jpg\",\"82ce2f30aea16d7e07f67738233ebd4e9009cbd8.jpg\",\"e66c1067aa29caeecc921c8d50538e9bc97c7ca1.jpg\",\"ee4c5d4432cb6f8fb5c90cabcf1980705491f132.jpg\",\"9b4ba8568a31ee5c97bf35e112e0b7595700faa4.jpg\",\"87c92b91010c9e10e8c744d9489158197e6784a7.jpg\",\"3f91b989e4c6292f6e7095195c88867394e1e52d.jpg\",\"8c56cbfbda800feff81f364ef39a8e3244ca583a.jpg\",\"37a80694f63b18dd965708881762cb3febe7bd54.jpg\",\"21874de3d9b39697a08f39645409a54c3b62ceef.jpg\",\"572561fe391835c07e0f544818c0bb17a5758701.jpg\",\"be310f3dc8b5805d4833375365b67205f703d1f4.jpg\",\"299edb666855125c520b8cf2e383d08d5096abeb.jpg\",\"8bcbb400d27f6b3735e2d9231dbff3d994f54169.jpg\",\"f0dac49e022db015599d404efd5f90254a807c7e.jpg\",\"a9fb58eb53026d289450a95689cb8673ac15136d.jpg\",\"c92e2f92ee6e5b7b292f5ee1c979a787e7b11461.jpg\",\"ce01d37a9e2293437a294f87a07523b398aaea04.jpg\",\"426aa4a3860c62a433145ce06266fcb8d8f82679.jpg\",\"81bde003c7c40c65330fce8af8f80114fa6820e7.jpg\",\"4107e5cb4c59edd878def22fbff53a0a71e9ff0e.jpg\",\"bb18a836d227ad9fe1c69b6d82afa7aab02dbd6e.jpg\",null,\"2668f428b3cab7fef2ab91774740dc0d8362f7d2.jpg\",\"d5cb77cb0a373abcba369e3ac0d93ed858ff405c.jpg\",\"5803164f0c26aa59285e0ad1b97cfac623644e98.jpg\",null,\"743273bfe55f71b5cea6f5d1d70922af14bd3e93.jpg\",null],\"bSaleEnabled\":true,\"sale_show_creator\":true,\"sale_sections\":[{\"capsules\":[{\"id\":2288340,\"type\":\"game\"},{\"id\":3751260,\"type\":\"game\"},{\"id\":1984270,\"type\":\"game\"},{\"id\":1790600,\"type\":\"game\"},{\"id\":2362060,\"type\":\"game\"},{\"id\":1778820,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Current Specials\",null,null,null,\"\\ucd94\\ucc9c \\ud0c0\\uc774\\ud2c0\",null,\"\\u7279\\u4ef7\\u6e38\\u620f\\u7cbe\\u9009\",\"\\u7279\\u50f9\\u904a\\u6232\\u7cbe\\u9078\",null,null,\"\\u6ce8\\u76ee\\u30bf\\u30a4\\u30c8\\u30eb\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":20370,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":[\"tall\"],\"background_gradient_top\":\"rgba(70, 60, 154, 0.42)\",\"background_gradient_bottom\":\"rgba(70, 60, 154, 0.37)\",\"border_width\":1,\"border_color\":\"rgba(209, 203, 31, 1)\"},{\"capsules\":[{\"id\":3905010,\"type\":\"game\"},{\"id\":3470960,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"First Sale\",null,null,null,\"\\uccab \\ud560\\uc778\",null,\"\\u9996\\u6b21\\u6298\\u6263\",\"\\u9996\\u6b21\\u6298\\u6263\",null,null,\"\\u30d5\\u30a1\\u30fc\\u30b9\\u30c8\\u30bb\\u30fc\\u30eb\\u5b9f\\u65bd\\u4e2d\\uff01\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":19046,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":[\"tall\"],\"background_gradient_top\":\"rgba(244, 165, 64, 0.59)\"},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[\"Discounted Catalogue\",null,null,null,\"\\ud560\\uc778 \\uac8c\\uc784 \\ubaa8\\uc74c\",null,\"\\u4e3a\\u60a8\\u63a8\\u8350\",\"\\u70ba\\u60a8\\u63a8\\u85a6\",null,null,\"\\u30bb\\u30fc\\u30eb\\u5bfe\\u8c61\\u30bf\\u30a4\\u30c8\\u30eb\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":33284,\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":3,\"show_as_carousel\":true,\"smart_section\":true,\"smart_section_type\":\"popularpurchaseddiscounted\",\"sale_tag_filter\":null,\"store_filter\":null,\"smart_section_max_apps\":40,\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":678960,\"type\":\"game\"},{\"id\":899440,\"type\":\"game\"},{\"id\":54474,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Deep Discounts\",null,null,null,\"\\ub300\\ud3ed \\ud560\\uc778\",null,\"\\u5927\\u5e45\\u6298\\u6263\",\"\\u5927\\u5e45\\u512a\\u60e0\",null,null,\"\\u5927\\u5e45\\u5272\\u5f15\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":73544,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":2,\"show_as_carousel\":true,\"internal_section_title\":\"\",\"capsule_style_per_row_array\":[\"tall\"]},{\"capsules\":[{\"id\":1963680,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"PRE-ORDER NOW\",null,null,null,\"\\uc608\\uc57d \\uad6c\\ub9e4 \\uc9c4\\ud589 \\uc911\",null,\"\\u7acb\\u5373\\u9884\\u8ba2\",\"\\u7acb\\u5373\\u9810\\u8cfc\",null,null,\"\\u4e88\\u7d04\\u53d7\\u4ed8\\u4e2d\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":56234,\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true},{\"capsules\":[{\"id\":1857810,\"type\":\"game\"},{\"id\":4013150,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Wishlist Now\",null,null,null,\"\\uc704\\uc2dc\\ub9ac\\uc2a4\\ud2b8 \\ucd94\\uac00\",null,\"\\u52a0\\u5165\\u613f\\u671b\\u5355\",\"\\u52a0\\u5165\\u9858\\u671b\\u6e05\\u55ae\",null,null,\"\\u4eca\\u3059\\u3050\\u30a6\\u30a3\\u30c3\\u30b7\\u30e5\\u30ea\\u30b9\\u30c8\\u767b\\u9332\\uff01\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":50204,\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true}],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[\"2d1be9bfc0960a5b3e827356fa0130ddf6d03b38.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[\"afd23a035616e401c6e6ba41c7921829e278a51c.png\",\"701421d2b454da5b748fd22f766d31f8f2be7b6a.png\",\"504ba627d32f477c471e972347cf40b25ac6f791.png\",\"14ed372b4797236498e1d7fcd554bc375110f45a.png\",\"a93114b3d16f52515f474863822e2e715218dad1.png\",\"b7c13f06cd1d6fd73cb54365629705a8a1c60ee9.png\",\"279231022b88dc6af8195c6a2032871fb76064bf.png\",\"2a5414f4091246c5dd3dffa2b0aee9a475bba4a6.png\",\"058e4627c072de6446c6adb47afc19b68412de5f.png\",\"d7686f10e61b45ad6b283d666f7cb16e24da8923.png\",\"e99dd54f7c58361385cf175b4e9f17482fed02ce.png\",\"0013f6a8804acdd2cefe6157cf34229e9425d4ed.png\",\"1bf9be4c6adb102a6423f44ff71afbb518dc637f.png\",\"bc1398f48e85bd3e373da86d14f9fabf0e8fa5d4.png\",\"e12695191e9fea6e3932b63840ecebae983ac401.png\",\"a0e3a27381c26df72ae85676c83edf132ace4915.png\",\"f85902bb26df7026f0f0bb3f6bfde84bacc604de.png\",\"362934e3b7d2a7859ad2dd4f57b2a33185b419d7.png\",\"9df1c51d55987252a1f8c2e7bf96cc57e82d5753.png\",\"3eb87adabe192ff5783482ef204f32bf399c222a.png\",\"76f591ab307154d6a816e02b5a3ac0c8d4bdea84.png\",\"c33e87c492fae5616cde338f7aefca1ea79d4cf7.png\",\"64bc5f24e7fdf0650f4af7d6c869546c0b9fdce8.png\",\"8396c64b3728a20c70cb568a5dd898518c62ff3f.png\",\"ff6b0c383b9fbf272a74b90513794d6a120d7ce8.png\",null,\"249b435133e529bef61f0e91d7c2c1c968a48601.png\",\"a3bf87a9bd50d763e650d3fb00d94903c3536c7f.png\",\"6fd6616708817da68a68329696b98fe821a736b1.png\",null,\"60381fd41ce3e0ef7ca796094564151a02444383.png\",null],\"sale_font\":\"\",\"sale_background_color\":\"rgba(0, 0, 0, 1)\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"sale_vanity_id\":\"BandaiNamcoPublisherSale2026\",\"sale_presenters\":[{\"unique_id\":34393,\"localized_presenter_name\":[\"Bandai Namco Entertainment\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"url\":\"https:\\/\\/store.steampowered.com\\/publisher\\/BANDAINAMCO\"}],\"sale_background_img_groups\":{\"enabled\":false,\"groups\":[{\"background_id\":41315,\"localized_background_art\":[],\"num_sections\":1,\"scaling_setting\":\"cover\",\"gradient_setting\":\"top-to-bottom\"}],\"last_group_until_cover_section_until_end\":false},\"sale_vanity_id_valve_approved_for_sale_subpath\":true,\"sale_associated_advertising_appid\":976790}",
+      "announcement_body": {
+        "gid": "675137336435015910",
+        "clanid": "33042543",
+        "posterid": "0",
+        "headline": "BANDAI NAMCO Publisher Sale 2026 🎮",
+        "posttime": 1796957440,
+        "updatetime": 1797010323,
+        "body": "[h1]Pick up some of our biggest hits now in the [b]BANDAI NAMCO Publisher Sale[/b]![/h1][p][dynamiclink href=\"https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/\"][/dynamiclink][/p]",
+        "commentcount": 4,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "565927582465498788",
+        "event_gid": "675137336435015909",
+        "voteupcount": 48,
+        "votedowncount": 2,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 0,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "565927582465498788",
+      "rtime32_last_modified": 1798425752,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 1465525,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1794424842,
+      "votes_up": 48,
+      "votes_down": 2,
+      "comment_type": "ForumTopic",
+      "gidfeature": "2518023667595816241",
+      "gidfeature2": "565927582465498788",
+      "clan_steamid_original": "103582791462563951"
+    }
+  },
+  {
+    "index": 4,
+    "publisher": "Bandai Namco",
+    "publisher_slug": "bandai_namco",
+    "group_id": 33042543,
+    "event_id": "695405438183671919",
+    "app_id": "",
+    "source_title": "Game Awards 2026: last call to vote for our nominated games!",
+    "subtitle": "see announcement body",
+    "event_type": 28,
+    "event_type_name": "",
+    "start_time_raw": "1796657400",
+    "end_time_raw": "1796659200",
+    "start_time": "2026-12-07 15:30:00",
+    "end_time": "2026-12-07 16:00:00",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "posttime_raw": "1796657713",
+    "updatetime_raw": "1796657713",
+    "url": "https://store.steampowered.com/news/group/33042543/view/695405438183671919?l=english",
+    "body_text": "Voting is closing soon, and we’d love your support! Take a look at our nominations and cast your vote!\nYou have until December 9th 6PM PT / 9PM ET / December 10th 3AM CET to cast your vote. Make sure the right games win this year and thank you for playing with us!\n----------\nACE COMBAT 8: WINGS OF THEVE\nhttps://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/\nVote for ACE COMBAT 8: WINGS OF THEVE to win in the following three categories:\n- BEST ACTION GAME\n- BEST SCORE & MUSIC\n- BEST AUDIO DESIGN\n----------\nTHE BLOOD OF DAWNWALKER\nhttps://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/\nVote for The Blood of Dawnwalker to win in the following two categories:\n- BEST RPG\n- BEST NARRATIVE\n----------\nLittle Nightmares VR: Altered Echoes\nhttps://store.steampowered.com/app/2482940/Little_Nightmares_VR_Altered_Echoes/\nVote for Little Nightmares VR: Altered Echoes to win in the following category:\n- BEST VR/AR\n----------\nMy Hero Academia: All's Justice\nhttps://store.steampowered.com/app/2362050/MY_HERO_ACADEMIA_Alls_Justice/\nVote for My Hero Academia: All’s Justice to win in the following category:\n- BEST FIGHTING GAME",
+    "body_raw": "[h2]Voting is closing soon, and we’d love your support! Take a look at our nominations and cast your vote![/h2]\n\n[h3]You have until [i]December 9th 6PM PT / 9PM ET / December 10th 3AM CET[/i] to cast your vote. Make sure the right games win this year and thank you for playing with us![/h3]\n\n----------\n\n[h1]ACE COMBAT 8: WINGS OF THEVE[/h1]\n\nhttps://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/\n\n[h2]Vote for [b]ACE COMBAT 8: WINGS OF THEVE[/b] to win in the following three categories:\n\n[list][*] [url=https://thegameawards.com/categories/best-action]BEST ACTION GAME[/url]\n[*] [url=https://thegameawards.com/categories/best-score-and-music]BEST SCORE & MUSIC[/url]\n[*] [url=https://thegameawards.com/categories/best-audio-design]BEST AUDIO DESIGN[/url][/list][/h2]\n\n----------\n\n[h1]THE BLOOD OF DAWNWALKER[/h1]\n\nhttps://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/\n\n[h2]Vote for [b]The Blood of Dawnwalker[/b] to win in the following two categories:\n\n[list][*] [url=https://thegameawards.com/categories/best-role-playing]BEST RPG[/url]\n[*] [url=https://thegameawards.com/categories/best-narrative]BEST NARRATIVE[/url][/list][/h2]\n\n----------\n\n[h1]Little Nightmares VR: Altered Echoes[/h1]\n\nhttps://store.steampowered.com/app/2482940/Little_Nightmares_VR_Altered_Echoes/\n\n[h2]Vote for [b]Little Nightmares VR: Altered Echoes[/b] to win in the following category:\n\n[list][*] [url=https://thegameawards.com/categories/best-vr-ar]BEST VR/AR[/url][/list][/h2]\n\n----------\n\n[h1]My Hero Academia: All's Justice[/h1]\n\nhttps://store.steampowered.com/app/2362050/MY_HERO_ACADEMIA_Alls_Justice/\n\n[h2]Vote for [b]My Hero Academia: All’s Justice[/b] to win in the following category:\n\n[list][*] [url=https://thegameawards.com/categories/best-fighting]BEST FIGHTING GAME[/url][/list][/h2]",
+    "raw": {
+      "gid": "695405438183671919",
+      "clan_steamid": "103582791462563951",
+      "event_name": "Game Awards 2026: last call to vote for our nominated games!",
+      "event_type": 28,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1796657400,
+      "rtime32_end_time": 1796659200,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[\"Voting is closing soon, and we would love your support! Take a look at our nominations and cast your vote! \",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"99e70dd742daa072aca6924de713d4edabddb299.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":false,\"sale_show_creator\":false,\"sale_sections\":[],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"clone_from_event_gid\":\"695404169725478196\",\"clone_from_sale_enabled\":false}",
+      "announcement_body": {
+        "gid": "695405438183671920",
+        "clanid": "33042543",
+        "posterid": "0",
+        "headline": "Game Awards 2026: last call to vote for our nominated games!",
+        "posttime": 1796657713,
+        "updatetime": 1796657713,
+        "body": "[h2]Voting is closing soon, and we’d love your support! Take a look at our nominations and cast your vote![/h2]\n\n[h3]You have until [i]December 9th 6PM PT / 9PM ET / December 10th 3AM CET[/i] to cast your vote. Make sure the right games win this year and thank you for playing with us![/h3]\n\n----------\n\n[h1]ACE COMBAT 8: WINGS OF THEVE[/h1]\n\nhttps://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/\n\n[h2]Vote for [b]ACE COMBAT 8: WINGS OF THEVE[/b] to win in the following three categories:\n\n[list][*] [url=https://thegameawards.com/categories/best-action]BEST ACTION GAME[/url]\n[*] [url=https://thegameawards.com/categories/best-score-and-music]BEST SCORE & MUSIC[/url]\n[*] [url=https://thegameawards.com/categories/best-audio-design]BEST AUDIO DESIGN[/url][/list][/h2]\n\n----------\n\n[h1]THE BLOOD OF DAWNWALKER[/h1]\n\nhttps://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/\n\n[h2]Vote for [b]The Blood of Dawnwalker[/b] to win in the following two categories:\n\n[list][*] [url=https://thegameawards.com/categories/best-role-playing]BEST RPG[/url]\n[*] [url=https://thegameawards.com/categories/best-narrative]BEST NARRATIVE[/url][/list][/h2]\n\n----------\n\n[h1]Little Nightmares VR: Altered Echoes[/h1]\n\nhttps://store.steampowered.com/app/2482940/Little_Nightmares_VR_Altered_Echoes/\n\n[h2]Vote for [b]Little Nightmares VR: Altered Echoes[/b] to win in the following category:\n\n[list][*] [url=https://thegameawards.com/categories/best-vr-ar]BEST VR/AR[/url][/list][/h2]\n\n----------\n\n[h1]My Hero Academia: All's Justice[/h1]\n\nhttps://store.steampowered.com/app/2362050/MY_HERO_ACADEMIA_Alls_Justice/\n\n[h2]Vote for [b]My Hero Academia: All’s Justice[/b] to win in the following category:\n\n[list][*] [url=https://thegameawards.com/categories/best-fighting]BEST FIGHTING GAME[/url][/list][/h2]",
+        "commentcount": 1,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "574934467727296117",
+        "event_gid": "695405438183671919",
+        "voteupcount": 35,
+        "votedowncount": 1,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 1796657400,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "574934467727296117",
+      "rtime32_last_modified": 1797781674,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 0,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1796652476,
+      "votes_up": 35,
+      "votes_down": 1,
+      "comment_type": "ForumTopic",
+      "gidfeature": "2518023667595816241",
+      "gidfeature2": "574934467727296117",
+      "clan_steamid_original": "103582791462563951"
+    }
+  },
+  {
+    "index": 5,
+    "publisher": "Bandai Namco",
+    "publisher_slug": "bandai_namco",
+    "group_id": 33042543,
     "event_id": "695404169725478371",
     "app_id": "",
     "source_title": "The Black Friday Sale 2026 is ON!",
@@ -54,7 +394,7 @@
         "hidden": 0,
         "forum_topic_id": "574933432681948073",
         "event_gid": "695404169725478371",
-        "voteupcount": 16,
+        "voteupcount": 18,
         "votedowncount": 4,
         "ban_check_result": 0,
         "banned": 0
@@ -67,7 +407,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "574933432681948073",
-      "rtime32_last_modified": 1795955688,
+      "rtime32_last_modified": 1796844682,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -76,7 +416,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1795533788,
-      "votes_up": 16,
+      "votes_up": 18,
       "votes_down": 4,
       "comment_type": "ForumTopic",
       "gidfeature": "2518023667595816241",
@@ -85,7 +425,7 @@
     }
   },
   {
-    "index": 2,
+    "index": 6,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -139,7 +479,7 @@
         "hidden": 0,
         "forum_topic_id": "574933432681917579",
         "event_gid": "695404169725478196",
-        "voteupcount": 28,
+        "voteupcount": 29,
         "votedowncount": 3,
         "ban_check_result": 0,
         "banned": 0
@@ -152,7 +492,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "574933432681917579",
-      "rtime32_last_modified": 1795979947,
+      "rtime32_last_modified": 1796844683,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -161,7 +501,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1795511971,
-      "votes_up": 28,
+      "votes_up": 29,
       "votes_down": 3,
       "comment_type": "ForumTopic",
       "gidfeature": "2518023667595816241",
@@ -170,7 +510,7 @@
     }
   },
   {
-    "index": 3,
+    "index": 7,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -224,7 +564,7 @@
         "hidden": 0,
         "forum_topic_id": "583936001036290424",
         "event_gid": "676259427855108264",
-        "voteupcount": 46,
+        "voteupcount": 47,
         "votedowncount": 0,
         "ban_check_result": 0,
         "banned": 0
@@ -237,7 +577,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "583936001036290424",
-      "rtime32_last_modified": 1793707169,
+      "rtime32_last_modified": 1796844684,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -246,7 +586,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1791277345,
-      "votes_up": 46,
+      "votes_up": 47,
       "votes_down": 0,
       "comment_type": "ForumTopic",
       "gidfeature": "2518023667595816241",
@@ -255,7 +595,7 @@
     }
   },
   {
-    "index": 4,
+    "index": 8,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -309,7 +649,7 @@
         "hidden": 0,
         "forum_topic_id": "583935635494269236",
         "event_gid": "675132895796398421",
-        "voteupcount": 37,
+        "voteupcount": 38,
         "votedowncount": 0,
         "ban_check_result": 0,
         "banned": 0
@@ -322,7 +662,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "583935635494269236",
-      "rtime32_last_modified": 1793503493,
+      "rtime32_last_modified": 1796844685,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -331,7 +671,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1790687234,
-      "votes_up": 37,
+      "votes_up": 38,
       "votes_down": 0,
       "comment_type": "ForumTopic",
       "gidfeature": "2518023667595816241",
@@ -340,7 +680,7 @@
     }
   },
   {
-    "index": 5,
+    "index": 9,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -425,7 +765,7 @@
     }
   },
   {
-    "index": 6,
+    "index": 10,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -511,7 +851,7 @@
     }
   },
   {
-    "index": 7,
+    "index": 11,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -598,7 +938,7 @@
     }
   },
   {
-    "index": 8,
+    "index": 12,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -685,7 +1025,7 @@
     }
   },
   {
-    "index": 9,
+    "index": 13,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -770,7 +1110,7 @@
     }
   },
   {
-    "index": 10,
+    "index": 14,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -855,7 +1195,7 @@
     }
   },
   {
-    "index": 11,
+    "index": 15,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -940,7 +1280,7 @@
     }
   },
   {
-    "index": 12,
+    "index": 16,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1021,7 +1361,7 @@
     }
   },
   {
-    "index": 13,
+    "index": 17,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1107,7 +1447,7 @@
     }
   },
   {
-    "index": 14,
+    "index": 18,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1192,7 +1532,7 @@
     }
   },
   {
-    "index": 15,
+    "index": 19,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1277,7 +1617,7 @@
     }
   },
   {
-    "index": 16,
+    "index": 20,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1358,7 +1698,7 @@
     }
   },
   {
-    "index": 17,
+    "index": 21,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1443,7 +1783,7 @@
     }
   },
   {
-    "index": 18,
+    "index": 22,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1528,7 +1868,7 @@
     }
   },
   {
-    "index": 19,
+    "index": 23,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1613,7 +1953,7 @@
     }
   },
   {
-    "index": 20,
+    "index": 24,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1698,7 +2038,7 @@
     }
   },
   {
-    "index": 21,
+    "index": 25,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1783,7 +2123,7 @@
     }
   },
   {
-    "index": 22,
+    "index": 26,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1868,7 +2208,7 @@
     }
   },
   {
-    "index": 23,
+    "index": 27,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -1953,7 +2293,7 @@
     }
   },
   {
-    "index": 24,
+    "index": 28,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2038,7 +2378,7 @@
     }
   },
   {
-    "index": 25,
+    "index": 29,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2119,7 +2459,7 @@
     }
   },
   {
-    "index": 26,
+    "index": 30,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2204,7 +2544,7 @@
     }
   },
   {
-    "index": 27,
+    "index": 31,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2289,7 +2629,7 @@
     }
   },
   {
-    "index": 28,
+    "index": 32,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2374,7 +2714,7 @@
     }
   },
   {
-    "index": 29,
+    "index": 33,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2459,7 +2799,7 @@
     }
   },
   {
-    "index": 30,
+    "index": 34,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2544,7 +2884,7 @@
     }
   },
   {
-    "index": 31,
+    "index": 35,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2629,7 +2969,7 @@
     }
   },
   {
-    "index": 32,
+    "index": 36,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2714,7 +3054,7 @@
     }
   },
   {
-    "index": 33,
+    "index": 37,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2799,7 +3139,7 @@
     }
   },
   {
-    "index": 34,
+    "index": 38,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2884,7 +3224,7 @@
     }
   },
   {
-    "index": 35,
+    "index": 39,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -2969,7 +3309,7 @@
     }
   },
   {
-    "index": 36,
+    "index": 40,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3054,7 +3394,7 @@
     }
   },
   {
-    "index": 37,
+    "index": 41,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3139,7 +3479,7 @@
     }
   },
   {
-    "index": 38,
+    "index": 42,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3220,7 +3560,7 @@
     }
   },
   {
-    "index": 39,
+    "index": 43,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3305,7 +3645,7 @@
     }
   },
   {
-    "index": 40,
+    "index": 44,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3390,7 +3730,7 @@
     }
   },
   {
-    "index": 41,
+    "index": 45,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3471,7 +3811,7 @@
     }
   },
   {
-    "index": 42,
+    "index": 46,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3556,7 +3896,7 @@
     }
   },
   {
-    "index": 43,
+    "index": 47,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3637,7 +3977,7 @@
     }
   },
   {
-    "index": 44,
+    "index": 48,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3722,7 +4062,7 @@
     }
   },
   {
-    "index": 45,
+    "index": 49,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3807,7 +4147,7 @@
     }
   },
   {
-    "index": 46,
+    "index": 50,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3892,7 +4232,7 @@
     }
   },
   {
-    "index": 47,
+    "index": 51,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -3977,7 +4317,7 @@
     }
   },
   {
-    "index": 48,
+    "index": 52,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4062,7 +4402,7 @@
     }
   },
   {
-    "index": 49,
+    "index": 53,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4147,7 +4487,7 @@
     }
   },
   {
-    "index": 50,
+    "index": 54,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4232,7 +4572,7 @@
     }
   },
   {
-    "index": 51,
+    "index": 55,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4317,7 +4657,7 @@
     }
   },
   {
-    "index": 52,
+    "index": 56,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4402,7 +4742,7 @@
     }
   },
   {
-    "index": 53,
+    "index": 57,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4485,7 +4825,7 @@
     }
   },
   {
-    "index": 54,
+    "index": 58,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4570,7 +4910,7 @@
     }
   },
   {
-    "index": 55,
+    "index": 59,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4655,7 +4995,7 @@
     }
   },
   {
-    "index": 56,
+    "index": 60,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4740,7 +5080,7 @@
     }
   },
   {
-    "index": 57,
+    "index": 61,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4825,7 +5165,7 @@
     }
   },
   {
-    "index": 58,
+    "index": 62,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4910,7 +5250,7 @@
     }
   },
   {
-    "index": 59,
+    "index": 63,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -4995,7 +5335,7 @@
     }
   },
   {
-    "index": 60,
+    "index": 64,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5082,7 +5422,7 @@
     }
   },
   {
-    "index": 61,
+    "index": 65,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5167,7 +5507,7 @@
     }
   },
   {
-    "index": 62,
+    "index": 66,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5252,7 +5592,7 @@
     }
   },
   {
-    "index": 63,
+    "index": 67,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5337,7 +5677,7 @@
     }
   },
   {
-    "index": 64,
+    "index": 68,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5422,7 +5762,7 @@
     }
   },
   {
-    "index": 65,
+    "index": 69,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5507,7 +5847,7 @@
     }
   },
   {
-    "index": 66,
+    "index": 70,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5592,7 +5932,7 @@
     }
   },
   {
-    "index": 67,
+    "index": 71,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5677,7 +6017,7 @@
     }
   },
   {
-    "index": 68,
+    "index": 72,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5760,7 +6100,7 @@
     }
   },
   {
-    "index": 69,
+    "index": 73,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5845,7 +6185,7 @@
     }
   },
   {
-    "index": 70,
+    "index": 74,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -5930,7 +6270,7 @@
     }
   },
   {
-    "index": 71,
+    "index": 75,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6015,7 +6355,7 @@
     }
   },
   {
-    "index": 72,
+    "index": 76,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6100,7 +6440,7 @@
     }
   },
   {
-    "index": 73,
+    "index": 77,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6185,7 +6525,7 @@
     }
   },
   {
-    "index": 74,
+    "index": 78,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6270,7 +6610,7 @@
     }
   },
   {
-    "index": 75,
+    "index": 79,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6355,7 +6695,7 @@
     }
   },
   {
-    "index": 76,
+    "index": 80,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6440,7 +6780,7 @@
     }
   },
   {
-    "index": 77,
+    "index": 81,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6523,7 +6863,7 @@
     }
   },
   {
-    "index": 78,
+    "index": 82,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6606,7 +6946,7 @@
     }
   },
   {
-    "index": 79,
+    "index": 83,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6692,7 +7032,7 @@
     }
   },
   {
-    "index": 80,
+    "index": 84,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6775,7 +7115,7 @@
     }
   },
   {
-    "index": 81,
+    "index": 85,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6860,7 +7200,7 @@
     }
   },
   {
-    "index": 82,
+    "index": 86,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -6945,7 +7285,7 @@
     }
   },
   {
-    "index": 83,
+    "index": 87,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7030,7 +7370,7 @@
     }
   },
   {
-    "index": 84,
+    "index": 88,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7116,7 +7456,7 @@
     }
   },
   {
-    "index": 85,
+    "index": 89,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7199,7 +7539,7 @@
     }
   },
   {
-    "index": 86,
+    "index": 90,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7282,7 +7622,7 @@
     }
   },
   {
-    "index": 87,
+    "index": 91,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7367,7 +7707,7 @@
     }
   },
   {
-    "index": 88,
+    "index": 92,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7452,7 +7792,7 @@
     }
   },
   {
-    "index": 89,
+    "index": 93,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7537,7 +7877,7 @@
     }
   },
   {
-    "index": 90,
+    "index": 94,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7622,7 +7962,7 @@
     }
   },
   {
-    "index": 91,
+    "index": 95,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7707,7 +8047,7 @@
     }
   },
   {
-    "index": 92,
+    "index": 96,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7792,7 +8132,7 @@
     }
   },
   {
-    "index": 93,
+    "index": 97,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7877,7 +8217,7 @@
     }
   },
   {
-    "index": 94,
+    "index": 98,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,
@@ -7962,7 +8302,7 @@
     }
   },
   {
-    "index": 95,
+    "index": 99,
     "publisher": "Bandai Namco",
     "publisher_slug": "bandai_namco",
     "group_id": 33042543,

@@ -4,6 +4,176 @@
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
+    "event_id": "686398872497422484",
+    "app_id": "",
+    "source_title": "Capcom Holiday Deals",
+    "subtitle": "see announcement body",
+    "event_type": 20,
+    "event_type_name": "",
+    "start_time_raw": "1797531120",
+    "end_time_raw": "1799085600",
+    "start_time": "2026-12-17 18:12:00",
+    "end_time": "2027-01-04 18:00:00",
+    "start_date": "2026-12-17",
+    "end_date": "2027-01-04",
+    "posttime_raw": "1797530738",
+    "updatetime_raw": "1797558198",
+    "url": "https://store.steampowered.com/news/group/33273264/view/686398872497422484?l=english",
+    "body_text": "Save up to 87% on select CAPCOM games from December 17th through January 4th during Capcom Holiday Deals!",
+    "body_raw": "Save up to 87% on select CAPCOM games from December 17th through January 4th during Capcom Holiday Deals!",
+    "raw": {
+      "gid": "686398872497422484",
+      "clan_steamid": "103582791462794672",
+      "event_name": "Capcom Holiday Deals",
+      "event_type": 20,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1797531120,
+      "rtime32_end_time": 1799085600,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"dbab342e48b2eb8ca53b8cd0a714156afdee2332.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":true,\"sale_show_creator\":false,\"sale_sections\":[{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"tabs\",\"unique_id\":61768,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(27, 108, 199, 1)\",\"internal_section_data\":null,\"tabs\":[{\"unique_id\":1,\"default_label\":\"\",\"localized_label\":[\"All\"],\"capsules\":[]},{\"unique_id\":3,\"default_label\":\"\",\"localized_label\":[\"Featured\"],\"capsules\":[]},{\"unique_id\":4,\"default_label\":\"\",\"localized_label\":[\"Pre-purchase\"],\"capsules\":[]},{\"unique_id\":5,\"default_label\":\"\",\"localized_label\":[\"Demos\"],\"capsules\":[]},{\"unique_id\":16,\"default_label\":\"\",\"localized_label\":[\"News\"],\"capsules\":[]},{\"unique_id\":6,\"default_label\":\"\",\"localized_label\":[\"Coming Soon\"],\"capsules\":[]},{\"unique_id\":7,\"default_label\":\"\",\"localized_label\":[\"RE\"],\"capsules\":[]},{\"unique_id\":8,\"default_label\":\"\",\"localized_label\":[\"MH\"],\"capsules\":[]},{\"unique_id\":9,\"default_label\":\"\",\"localized_label\":[\"MM\"],\"capsules\":[]},{\"unique_id\":10,\"default_label\":\"\",\"localized_label\":[\"Fighting\"],\"capsules\":[]},{\"unique_id\":11,\"default_label\":\"\",\"localized_label\":[\"DMC\"],\"capsules\":[]},{\"unique_id\":12,\"default_label\":\"\",\"localized_label\":[\"AA\"],\"capsules\":[]},{\"unique_id\":13,\"default_label\":\"\",\"localized_label\":[\"DR\"],\"capsules\":[]},{\"unique_id\":14,\"default_label\":\"\",\"localized_label\":[\"CAS\"],\"capsules\":[]},{\"unique_id\":15,\"default_label\":\"\",\"localized_label\":[\"Other\"],\"capsules\":[]}],\"disable_background\":false},{\"capsules\":[{\"id\":3764200,\"type\":\"game\"},{\"id\":3357650,\"type\":\"game\"},{\"id\":2638890,\"type\":\"game\"},{\"id\":2852190,\"type\":\"game\"},{\"id\":742300,\"type\":\"game\"},{\"id\":787480,\"type\":\"game\"},{\"id\":2527390,\"type\":\"game\"},{\"id\":1686532,\"type\":\"sub\"},{\"id\":2593290,\"type\":\"game\"},{\"id\":1364780,\"type\":\"game\"},{\"id\":2050650,\"type\":\"game\"},{\"id\":2246340,\"type\":\"game\"},{\"id\":78134,\"type\":\"bundle\"},{\"id\":101072,\"type\":\"bundle\"},{\"id\":78132,\"type\":\"bundle\"},{\"id\":78133,\"type\":\"bundle\"},{\"id\":68126,\"type\":\"bundle\"},{\"id\":68127,\"type\":\"bundle\"},{\"id\":52975,\"type\":\"bundle\"},{\"id\":30036,\"type\":\"bundle\"},{\"id\":86420,\"type\":\"bundle\"},{\"id\":68125,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Featured\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":11958,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(226, 194, 26, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3,2,3],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\",\"grid\",\"grid\"],\"show_on_tabs\":[1,3]},{\"capsules\":[{\"id\":4223290,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Pre-purchase Now\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":99760,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(224, 40, 48, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,4]},{\"capsules\":[{\"id\":3974650,\"type\":\"game\"},{\"id\":4459100,\"type\":\"game\"},{\"id\":3470630,\"type\":\"game\"},{\"id\":4003800,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Demo Available\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":58792,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(121, 199, 27, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,5]},{\"capsules\":[],\"events\":[{\"announcement_gid\":\"692028372031636405\",\"clan_steamid\":\"103582791472475502\",\"event_gid\":\"692028372031636404\"},{\"announcement_gid\":\"739316257306706517\",\"clan_steamid\":\"103582791475171075\",\"event_gid\":\"739316257306706516\"},{\"announcement_gid\":\"711168758665708227\",\"clan_steamid\":\"103582791475674362\",\"event_gid\":\"711168758665708226\"},{\"announcement_gid\":\"685272972590580489\",\"clan_steamid\":\"103582791476374616\",\"event_gid\":\"685272972590580488\"},{\"announcement_gid\":\"672888073616360484\",\"clan_steamid\":\"103582791476374844\",\"event_gid\":\"672888073616360483\"},{\"announcement_gid\":\"684147707010351690\",\"clan_steamid\":\"103582791475417422\",\"event_gid\":\"684147707010351689\"}],\"links\":[],\"localized_label\":[\"News\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"events\",\"unique_id\":50948,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(226, 194, 26, 1)\",\"internal_section_data\":null,\"show_on_tabs\":[1,16],\"capsules_per_row_array\":[3],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":4824610,\"type\":\"game\"},{\"id\":4829700,\"type\":\"game\"},{\"id\":4270810,\"type\":\"game\"},{\"id\":5785190,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Coming Soon\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":79158,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(27, 108, 199, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,6]},{\"capsules\":[{\"id\":3764200,\"type\":\"game\"},{\"id\":2050650,\"type\":\"game\"},{\"id\":1142889,\"type\":\"sub\"},{\"id\":1142890,\"type\":\"sub\"},{\"id\":4249100,\"type\":\"game\"},{\"id\":4249110,\"type\":\"game\"},{\"id\":4249120,\"type\":\"game\"},{\"id\":1246744,\"type\":\"sub\"},{\"id\":1252652,\"type\":\"sub\"},{\"id\":1246746,\"type\":\"sub\"},{\"id\":1246729,\"type\":\"sub\"},{\"id\":1252640,\"type\":\"sub\"},{\"id\":1252695,\"type\":\"sub\"},{\"id\":1252696,\"type\":\"sub\"},{\"id\":1246733,\"type\":\"sub\"},{\"id\":18463,\"type\":\"bundle\"},{\"id\":18462,\"type\":\"bundle\"},{\"id\":4920,\"type\":\"bundle\"},{\"id\":418370,\"type\":\"game\"},{\"id\":530940,\"type\":\"game\"},{\"id\":952060,\"type\":\"game\"},{\"id\":1100830,\"type\":\"game\"},{\"id\":281610,\"type\":\"sub\"},{\"id\":281611,\"type\":\"sub\"},{\"id\":288774,\"type\":\"sub\"},{\"id\":280800,\"type\":\"sub\"},{\"id\":281609,\"type\":\"sub\"},{\"id\":287492,\"type\":\"sub\"},{\"id\":254700,\"type\":\"game\"},{\"id\":62118,\"type\":\"sub\"},{\"id\":32962,\"type\":\"sub\"},{\"id\":50980,\"type\":\"sub\"},{\"id\":69436,\"type\":\"sub\"},{\"id\":304240,\"type\":\"game\"},{\"id\":339340,\"type\":\"game\"},{\"id\":107140,\"type\":\"sub\"},{\"id\":107141,\"type\":\"sub\"},{\"id\":107527,\"type\":\"sub\"},{\"id\":107528,\"type\":\"sub\"},{\"id\":87601,\"type\":\"sub\"},{\"id\":50854,\"type\":\"sub\"},{\"id\":222480,\"type\":\"game\"},{\"id\":84647,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Resident Evil Games\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":47977,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(224, 40, 48, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":3,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,7]},{\"capsules\":[{\"id\":3990820,\"type\":\"game\"},{\"id\":31394,\"type\":\"bundle\"},{\"id\":764681,\"type\":\"sub\"},{\"id\":764685,\"type\":\"sub\"},{\"id\":764686,\"type\":\"sub\"},{\"id\":570405,\"type\":\"sub\"},{\"id\":512699,\"type\":\"sub\"},{\"id\":512714,\"type\":\"sub\"},{\"id\":512702,\"type\":\"sub\"},{\"id\":512717,\"type\":\"sub\"},{\"id\":619998,\"type\":\"sub\"},{\"id\":620013,\"type\":\"sub\"},{\"id\":540340,\"type\":\"game\"},{\"id\":529930,\"type\":\"dlc\"},{\"id\":530610,\"type\":\"dlc\"},{\"id\":296975,\"type\":\"sub\"},{\"id\":127865,\"type\":\"sub\"},{\"id\":49630,\"type\":\"sub\"},{\"id\":49825,\"type\":\"sub\"},{\"id\":49827,\"type\":\"sub\"},{\"id\":49831,\"type\":\"sub\"},{\"id\":49829,\"type\":\"sub\"},{\"id\":9575,\"type\":\"bundle\"},{\"id\":296972,\"type\":\"sub\"},{\"id\":296969,\"type\":\"sub\"},{\"id\":296993,\"type\":\"sub\"},{\"id\":296987,\"type\":\"sub\"},{\"id\":296990,\"type\":\"sub\"},{\"id\":297005,\"type\":\"sub\"},{\"id\":297011,\"type\":\"sub\"},{\"id\":297008,\"type\":\"sub\"},{\"id\":296981,\"type\":\"sub\"},{\"id\":296984,\"type\":\"sub\"},{\"id\":297002,\"type\":\"sub\"},{\"id\":471479,\"type\":\"sub\"},{\"id\":471482,\"type\":\"sub\"},{\"id\":451878,\"type\":\"sub\"},{\"id\":374595,\"type\":\"sub\"},{\"id\":71467,\"type\":\"sub\"},{\"id\":71469,\"type\":\"sub\"},{\"id\":71471,\"type\":\"sub\"},{\"id\":71473,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Resident Evil DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":54875,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(224, 40, 48, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,7]},{\"capsules\":[{\"id\":2246340,\"type\":\"game\"},{\"id\":626191,\"type\":\"sub\"},{\"id\":22752,\"type\":\"bundle\"},{\"id\":692569,\"type\":\"sub\"},{\"id\":692570,\"type\":\"sub\"},{\"id\":2852190,\"type\":\"game\"},{\"id\":2356560,\"type\":\"game\"},{\"id\":1277400,\"type\":\"game\"},{\"id\":1120457,\"type\":\"sub\"},{\"id\":1044762,\"type\":\"sub\"},{\"id\":1044764,\"type\":\"sub\"},{\"id\":281619,\"type\":\"sub\"},{\"id\":13009,\"type\":\"bundle\"},{\"id\":13014,\"type\":\"bundle\"},{\"id\":13013,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Monster Hunter Games\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":56411,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(67, 81, 143, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,8]},{\"capsules\":[{\"id\":1194316,\"type\":\"sub\"},{\"id\":1194319,\"type\":\"sub\"},{\"id\":1194317,\"type\":\"sub\"},{\"id\":1194320,\"type\":\"sub\"},{\"id\":1194318,\"type\":\"sub\"},{\"id\":1194321,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Monster Hunter DLC Collections\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":57739,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(67, 81, 143, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[1,8],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":1211319,\"type\":\"sub\"},{\"id\":1269866,\"type\":\"sub\"},{\"id\":1339476,\"type\":\"sub\"},{\"id\":1269872,\"type\":\"sub\"},{\"id\":1118010,\"type\":\"game\"},{\"id\":1880360,\"type\":\"game\"},{\"id\":24918,\"type\":\"bundle\"},{\"id\":1913711,\"type\":\"game\"},{\"id\":1748411,\"type\":\"game\"},{\"id\":514730,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Monster Hunter DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":49372,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(67, 81, 143, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,8]},{\"capsules\":[{\"id\":3500390,\"type\":\"game\"},{\"id\":1610889,\"type\":\"sub\"},{\"id\":742300,\"type\":\"game\"},{\"id\":363440,\"type\":\"game\"},{\"id\":495050,\"type\":\"game\"},{\"id\":38408,\"type\":\"bundle\"},{\"id\":2183650,\"type\":\"game\"},{\"id\":821963,\"type\":\"sub\"},{\"id\":645734,\"type\":\"sub\"},{\"id\":645746,\"type\":\"sub\"},{\"id\":743900,\"type\":\"game\"},{\"id\":743890,\"type\":\"game\"},{\"id\":330017,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Mega Man\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":21133,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(121, 199, 27, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,9]},{\"capsules\":[{\"id\":1364780,\"type\":\"game\"},{\"id\":1313468,\"type\":\"sub\"},{\"id\":586200,\"type\":\"game\"},{\"id\":2634890,\"type\":\"game\"},{\"id\":2400430,\"type\":\"game\"},{\"id\":1351683,\"type\":\"sub\"},{\"id\":1685750,\"type\":\"game\"},{\"id\":50773,\"type\":\"sub\"},{\"id\":63263,\"type\":\"sub\"},{\"id\":196384,\"type\":\"sub\"},{\"id\":112284,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Fighting Games\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":89731,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(255, 114, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,10]},{\"capsules\":[{\"id\":2224460,\"type\":\"game\"},{\"id\":2224461,\"type\":\"game\"},{\"id\":2825190,\"type\":\"game\"},{\"id\":2825200,\"type\":\"game\"},{\"id\":3410460,\"type\":\"game\"},{\"id\":3410470,\"type\":\"game\"},{\"id\":17203,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Street Fighter DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":97769,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(255, 114, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":true,\"show_on_tabs\":[1,10]},{\"capsules\":[{\"id\":613144,\"type\":\"sub\"},{\"id\":613145,\"type\":\"sub\"},{\"id\":329050,\"type\":\"game\"},{\"id\":631510,\"type\":\"game\"},{\"id\":220440,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Devil May Cry Games\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":34644,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(40, 224, 214, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,11]},{\"capsules\":[{\"id\":503376,\"type\":\"sub\"},{\"id\":10380,\"type\":\"bundle\"},{\"id\":10318,\"type\":\"bundle\"},{\"id\":503382,\"type\":\"sub\"},{\"id\":503379,\"type\":\"sub\"},{\"id\":503385,\"type\":\"sub\"},{\"id\":305995,\"type\":\"sub\"},{\"id\":305998,\"type\":\"sub\"},{\"id\":306004,\"type\":\"sub\"},{\"id\":306007,\"type\":\"sub\"},{\"id\":306010,\"type\":\"sub\"},{\"id\":306013,\"type\":\"sub\"},{\"id\":305391,\"type\":\"sub\"},{\"id\":305394,\"type\":\"sub\"},{\"id\":305980,\"type\":\"sub\"},{\"id\":305983,\"type\":\"sub\"},{\"id\":305986,\"type\":\"sub\"},{\"id\":64050,\"type\":\"sub\"},{\"id\":64060,\"type\":\"sub\"},{\"id\":64048,\"type\":\"sub\"},{\"id\":64058,\"type\":\"sub\"},{\"id\":64062,\"type\":\"sub\"},{\"id\":26046,\"type\":\"sub\"},{\"id\":50845,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Devil May Cry DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":61484,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(40, 224, 214, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":true,\"show_on_tabs\":[1,11]},{\"capsules\":[{\"id\":2401970,\"type\":\"game\"},{\"id\":1045545,\"type\":\"sub\"},{\"id\":783039,\"type\":\"sub\"},{\"id\":237900,\"type\":\"sub\"},{\"id\":421071,\"type\":\"sub\"},{\"id\":395289,\"type\":\"sub\"},{\"id\":10232,\"type\":\"bundle\"},{\"id\":466581,\"type\":\"sub\"},{\"id\":466584,\"type\":\"sub\"},{\"id\":466578,\"type\":\"sub\"},{\"id\":343586,\"type\":\"sub\"},{\"id\":344420,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Ace Attorney\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":19976,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(27, 108, 199, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,12]},{\"capsules\":[{\"id\":2527390,\"type\":\"game\"},{\"id\":6007,\"type\":\"sub\"},{\"id\":45770,\"type\":\"game\"},{\"id\":265550,\"type\":\"game\"},{\"id\":543460,\"type\":\"game\"},{\"id\":5487,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Dead Rising Games\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":17898,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(255, 114, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,13]},{\"capsules\":[{\"id\":1257696,\"type\":\"sub\"},{\"id\":676581,\"type\":\"sub\"},{\"id\":663121,\"type\":\"sub\"},{\"id\":663118,\"type\":\"sub\"},{\"id\":663115,\"type\":\"sub\"},{\"id\":663112,\"type\":\"sub\"},{\"id\":663109,\"type\":\"sub\"},{\"id\":663106,\"type\":\"sub\"},{\"id\":663103,\"type\":\"sub\"},{\"id\":663100,\"type\":\"sub\"},{\"id\":663097,\"type\":\"sub\"},{\"id\":663094,\"type\":\"sub\"},{\"id\":663091,\"type\":\"sub\"},{\"id\":663088,\"type\":\"sub\"},{\"id\":663085,\"type\":\"sub\"},{\"id\":663082,\"type\":\"sub\"},{\"id\":663079,\"type\":\"sub\"},{\"id\":663076,\"type\":\"sub\"},{\"id\":663073,\"type\":\"sub\"},{\"id\":663070,\"type\":\"sub\"},{\"id\":663067,\"type\":\"sub\"},{\"id\":663064,\"type\":\"sub\"},{\"id\":663061,\"type\":\"sub\"},{\"id\":663058,\"type\":\"sub\"},{\"id\":663055,\"type\":\"sub\"},{\"id\":663052,\"type\":\"sub\"},{\"id\":663049,\"type\":\"sub\"},{\"id\":663043,\"type\":\"sub\"},{\"id\":663040,\"type\":\"sub\"},{\"id\":663037,\"type\":\"sub\"},{\"id\":663034,\"type\":\"sub\"},{\"id\":663046,\"type\":\"sub\"},{\"id\":1556729,\"type\":\"game\"},{\"id\":1556728,\"type\":\"game\"},{\"id\":1556727,\"type\":\"game\"},{\"id\":1556726,\"type\":\"game\"},{\"id\":1556725,\"type\":\"game\"},{\"id\":1556724,\"type\":\"game\"},{\"id\":1556723,\"type\":\"game\"},{\"id\":1556722,\"type\":\"game\"},{\"id\":1556721,\"type\":\"game\"},{\"id\":1556720,\"type\":\"game\"},{\"id\":1556719,\"type\":\"game\"},{\"id\":1556718,\"type\":\"game\"},{\"id\":1556717,\"type\":\"game\"},{\"id\":1556716,\"type\":\"game\"},{\"id\":1556715,\"type\":\"game\"},{\"id\":1556714,\"type\":\"game\"},{\"id\":1556713,\"type\":\"game\"},{\"id\":1556712,\"type\":\"game\"},{\"id\":1556711,\"type\":\"game\"},{\"id\":1556710,\"type\":\"game\"},{\"id\":1556709,\"type\":\"game\"},{\"id\":1556708,\"type\":\"game\"},{\"id\":1556707,\"type\":\"game\"},{\"id\":1556706,\"type\":\"game\"},{\"id\":1556705,\"type\":\"game\"},{\"id\":1556704,\"type\":\"game\"},{\"id\":1556703,\"type\":\"game\"},{\"id\":1556702,\"type\":\"game\"},{\"id\":1556701,\"type\":\"game\"},{\"id\":1556700,\"type\":\"game\"},{\"id\":1556690,\"type\":\"game\"},{\"id\":21064,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Capcom Arcade Stadium\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":68580,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(255, 125, 169, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":3,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,14]},{\"capsules\":[{\"id\":4249130,\"type\":\"game\"},{\"id\":4249140,\"type\":\"game\"},{\"id\":227415,\"type\":\"sub\"},{\"id\":2510710,\"type\":\"game\"},{\"id\":1186207,\"type\":\"sub\"},{\"id\":367500,\"type\":\"game\"},{\"id\":761600,\"type\":\"game\"},{\"id\":3046600,\"type\":\"game\"},{\"id\":1212169,\"type\":\"sub\"},{\"id\":4249150,\"type\":\"game\"},{\"id\":1967430,\"type\":\"game\"},{\"id\":281354,\"type\":\"sub\"},{\"id\":227416,\"type\":\"sub\"},{\"id\":1897,\"type\":\"sub\"},{\"id\":482420,\"type\":\"sub\"},{\"id\":27234,\"type\":\"sub\"},{\"id\":125287,\"type\":\"sub\"},{\"id\":29738,\"type\":\"sub\"},{\"id\":28459,\"type\":\"sub\"},{\"id\":27235,\"type\":\"sub\"},{\"id\":38650,\"type\":\"sub\"},{\"id\":47202,\"type\":\"sub\"},{\"id\":2795,\"type\":\"sub\"},{\"id\":377,\"type\":\"sub\"},{\"id\":4146,\"type\":\"sub\"},{\"id\":375,\"type\":\"sub\"},{\"id\":377,\"type\":\"sub\"},{\"id\":449,\"type\":\"sub\"},{\"id\":30631,\"type\":\"sub\"},{\"id\":30633,\"type\":\"sub\"},{\"id\":61211,\"type\":\"sub\"},{\"id\":1867,\"type\":\"sub\"},{\"id\":1896,\"type\":\"sub\"},{\"id\":1503,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Other Games & DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":86416,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(226, 194, 26, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,2],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,15]}],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[\"0925fbac6967d2d4add7eded5618e43a3df2e34e.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"rgba(0, 0, 0, 1)\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"creator_home_sale_landing\":true,\"sale_presenters\":[{\"unique_id\":58891,\"localized_presenter_name\":[\"Capcom\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"url\":\"https:\\/\\/store.steampowered.com\\/publisher\\/capcom\"}],\"clone_from_sale_enabled\":true,\"sale_vanity_id\":\"holiday\"}",
+      "announcement_body": {
+        "gid": "686398872497422485",
+        "clanid": "33273264",
+        "posterid": "0",
+        "headline": "Capcom Holiday Deals",
+        "posttime": 1797530738,
+        "updatetime": 1797558198,
+        "body": "Save up to 87% on select CAPCOM games from December 17th through January 4th during Capcom Holiday Deals!",
+        "commentcount": 1,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "358762728126481806",
+        "event_gid": "686398872497422484",
+        "voteupcount": 40,
+        "votedowncount": 1,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 1797530700,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "358762728126481806",
+      "rtime32_last_modified": 1798754863,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 1467357,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1796853298,
+      "votes_up": 40,
+      "votes_down": 1,
+      "comment_type": "ForumTopic",
+      "gidfeature": "2287213008794582442",
+      "gidfeature2": "358762728126481806",
+      "clan_steamid_original": "103582791462794672"
+    }
+  },
+  {
+    "index": 2,
+    "publisher": "Capcom",
+    "publisher_slug": "capcom",
+    "group_id": 33273264,
+    "event_id": "686398872497422470",
+    "app_id": "",
+    "source_title": "Capcom TGA Deals",
+    "subtitle": "see announcement body",
+    "event_type": 20,
+    "event_type_name": "",
+    "start_time_raw": "1796962380",
+    "end_time_raw": "1797530400",
+    "start_time": "2026-12-11 04:13:00",
+    "end_time": "2026-12-17 18:00:00",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-17",
+    "posttime_raw": "1796962360",
+    "updatetime_raw": "1797466175",
+    "url": "https://store.steampowered.com/news/group/33273264/view/686398872497422470?l=english",
+    "body_text": "Save up to 85% on select CAPCOM games from December 3rd through December 17th during Capcom TGA Deals!",
+    "body_raw": "Save up to 85% on select CAPCOM games from December 3rd through December 17th during Capcom TGA Deals!",
+    "raw": {
+      "gid": "686398872497422470",
+      "clan_steamid": "103582791462794672",
+      "event_name": "Capcom TGA Deals",
+      "event_type": 20,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1796962380,
+      "rtime32_end_time": 1797530400,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"bda05d59fc6fe79de8fc4c40dc8eb7d9108d63ec.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":true,\"sale_show_creator\":false,\"sale_sections\":[{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"tabs\",\"unique_id\":61768,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(27, 108, 199, 1)\",\"internal_section_data\":null,\"tabs\":[{\"unique_id\":1,\"default_label\":\"\",\"localized_label\":[\"All\"],\"capsules\":[]},{\"unique_id\":2,\"default_label\":\"\",\"localized_label\":[\"TGA Nominated\"],\"capsules\":[]},{\"unique_id\":3,\"default_label\":\"\",\"localized_label\":[\"Featured\"],\"capsules\":[]},{\"unique_id\":5,\"default_label\":\"\",\"localized_label\":[\"Demos\"],\"capsules\":[]},{\"unique_id\":6,\"default_label\":\"\",\"localized_label\":[\"Coming Soon\"],\"capsules\":[]},{\"unique_id\":7,\"default_label\":\"\",\"localized_label\":[\"RE\"],\"capsules\":[]},{\"unique_id\":8,\"default_label\":\"\",\"localized_label\":[\"MH\"],\"capsules\":[]},{\"unique_id\":9,\"default_label\":\"\",\"localized_label\":[\"MM\"],\"capsules\":[]},{\"unique_id\":10,\"default_label\":\"\",\"localized_label\":[\"Fighting\"],\"capsules\":[]},{\"unique_id\":12,\"default_label\":\"\",\"localized_label\":[\"AA\"],\"capsules\":[]},{\"unique_id\":13,\"default_label\":\"\",\"localized_label\":[\"DR\"],\"capsules\":[]},{\"unique_id\":14,\"default_label\":\"\",\"localized_label\":[\"CAS\"],\"capsules\":[]},{\"unique_id\":15,\"default_label\":\"\",\"localized_label\":[\"Other\"],\"capsules\":[]}],\"disable_background\":false},{\"capsules\":[{\"id\":3764200,\"type\":\"game\"},{\"id\":3357650,\"type\":\"game\"},{\"id\":2638890,\"type\":\"game\"},{\"id\":2852190,\"type\":\"game\"},{\"id\":4824610,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"The Game Awards 2026 Nominated Titles\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":62346,\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":2,\"show_as_carousel\":false,\"background_gradient_top\":\"rgba(0, 61, 79, 1)\",\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1,2],\"default_subtitle\":\"\",\"localized_subtitle\":[null]},{\"capsules\":[{\"id\":742300,\"type\":\"game\"},{\"id\":787480,\"type\":\"game\"},{\"id\":2527390,\"type\":\"game\"},{\"id\":1686532,\"type\":\"sub\"},{\"id\":2593290,\"type\":\"game\"},{\"id\":1364780,\"type\":\"game\"},{\"id\":2050650,\"type\":\"game\"},{\"id\":2246340,\"type\":\"game\"},{\"id\":78134,\"type\":\"bundle\"},{\"id\":78132,\"type\":\"bundle\"},{\"id\":78133,\"type\":\"bundle\"},{\"id\":68126,\"type\":\"bundle\"},{\"id\":68127,\"type\":\"bundle\"},{\"id\":52975,\"type\":\"bundle\"},{\"id\":86420,\"type\":\"bundle\"},{\"id\":68125,\"type\":\"bundle\"},{\"id\":101072,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Featured\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":3,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(226, 194, 26, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3,2,3],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\",\"grid\",\"grid\"],\"show_on_tabs\":[1,3]},{\"capsules\":[{\"id\":4459100,\"type\":\"game\"},{\"id\":4003800,\"type\":\"game\"},{\"id\":3974650,\"type\":\"game\"},{\"id\":3470630,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Demo Available\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":58792,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(121, 199, 27, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1,5]},{\"capsules\":[],\"events\":[{\"announcement_gid\":\"692028372031636405\",\"clan_steamid\":\"103582791472475502\",\"event_gid\":\"692028372031636404\"},{\"announcement_gid\":\"739316257306706517\",\"clan_steamid\":\"103582791475171075\",\"event_gid\":\"739316257306706516\"},{\"announcement_gid\":\"711168758665708227\",\"clan_steamid\":\"103582791475674362\",\"event_gid\":\"711168758665708226\"},{\"announcement_gid\":\"685272972590580489\",\"clan_steamid\":\"103582791476374616\",\"event_gid\":\"685272972590580488\"},{\"announcement_gid\":\"672888073616360484\",\"clan_steamid\":\"103582791476374844\",\"event_gid\":\"672888073616360483\"},{\"announcement_gid\":\"684147707010351690\",\"clan_steamid\":\"103582791475417422\",\"event_gid\":\"684147707010351689\"}],\"links\":[],\"localized_label\":[\"NEWS\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"events\",\"unique_id\":47846,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(226, 194, 26, 1)\",\"internal_section_data\":null,\"internal_section_title\":\"\",\"show_as_carousel\":false,\"capsules_per_row_array\":[3],\"carousel_rows\":3,\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":4223290,\"type\":\"game\"},{\"id\":4824610,\"type\":\"game\"},{\"id\":4829700,\"type\":\"game\"},{\"id\":4270810,\"type\":\"game\"},{\"id\":5785190,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Coming Soon\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":79158,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(27, 108, 199, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,6],\"single_item_style\":\"compactlist\"},{\"capsules\":[{\"id\":3764200,\"type\":\"game\"},{\"id\":2050650,\"type\":\"game\"},{\"id\":1142889,\"type\":\"sub\"},{\"id\":1142890,\"type\":\"sub\"},{\"id\":4249100,\"type\":\"game\"},{\"id\":4249110,\"type\":\"game\"},{\"id\":4249120,\"type\":\"game\"},{\"id\":1246744,\"type\":\"sub\"},{\"id\":1252652,\"type\":\"sub\"},{\"id\":1246746,\"type\":\"sub\"},{\"id\":1246729,\"type\":\"sub\"},{\"id\":1252640,\"type\":\"sub\"},{\"id\":1252695,\"type\":\"sub\"},{\"id\":1252696,\"type\":\"sub\"},{\"id\":1246733,\"type\":\"sub\"},{\"id\":18463,\"type\":\"bundle\"},{\"id\":18462,\"type\":\"bundle\"},{\"id\":4920,\"type\":\"bundle\"},{\"id\":418370,\"type\":\"game\"},{\"id\":530940,\"type\":\"game\"},{\"id\":952060,\"type\":\"game\"},{\"id\":1100830,\"type\":\"game\"},{\"id\":281610,\"type\":\"sub\"},{\"id\":281611,\"type\":\"sub\"},{\"id\":288774,\"type\":\"sub\"},{\"id\":280800,\"type\":\"sub\"},{\"id\":281609,\"type\":\"sub\"},{\"id\":287492,\"type\":\"sub\"},{\"id\":254700,\"type\":\"game\"},{\"id\":62118,\"type\":\"sub\"},{\"id\":32962,\"type\":\"sub\"},{\"id\":50980,\"type\":\"sub\"},{\"id\":69436,\"type\":\"sub\"},{\"id\":304240,\"type\":\"game\"},{\"id\":339340,\"type\":\"game\"},{\"id\":107140,\"type\":\"sub\"},{\"id\":107141,\"type\":\"sub\"},{\"id\":107527,\"type\":\"sub\"},{\"id\":107528,\"type\":\"sub\"},{\"id\":87601,\"type\":\"sub\"},{\"id\":50854,\"type\":\"sub\"},{\"id\":222480,\"type\":\"game\"},{\"id\":84647,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Resident Evil Games\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":47977,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(224, 40, 48, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":3,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,7]},{\"capsules\":[{\"id\":3990820,\"type\":\"game\"},{\"id\":31394,\"type\":\"bundle\"},{\"id\":764681,\"type\":\"sub\"},{\"id\":764685,\"type\":\"sub\"},{\"id\":764686,\"type\":\"sub\"},{\"id\":570405,\"type\":\"sub\"},{\"id\":512699,\"type\":\"sub\"},{\"id\":512714,\"type\":\"sub\"},{\"id\":512702,\"type\":\"sub\"},{\"id\":512717,\"type\":\"sub\"},{\"id\":619998,\"type\":\"sub\"},{\"id\":620013,\"type\":\"sub\"},{\"id\":540340,\"type\":\"game\"},{\"id\":529930,\"type\":\"dlc\"},{\"id\":530610,\"type\":\"dlc\"},{\"id\":296975,\"type\":\"sub\"},{\"id\":127865,\"type\":\"sub\"},{\"id\":49630,\"type\":\"sub\"},{\"id\":49825,\"type\":\"sub\"},{\"id\":49827,\"type\":\"sub\"},{\"id\":49831,\"type\":\"sub\"},{\"id\":49829,\"type\":\"sub\"},{\"id\":9575,\"type\":\"bundle\"},{\"id\":296972,\"type\":\"sub\"},{\"id\":296969,\"type\":\"sub\"},{\"id\":296993,\"type\":\"sub\"},{\"id\":296987,\"type\":\"sub\"},{\"id\":296990,\"type\":\"sub\"},{\"id\":297005,\"type\":\"sub\"},{\"id\":297011,\"type\":\"sub\"},{\"id\":297008,\"type\":\"sub\"},{\"id\":296981,\"type\":\"sub\"},{\"id\":296984,\"type\":\"sub\"},{\"id\":297002,\"type\":\"sub\"},{\"id\":471479,\"type\":\"sub\"},{\"id\":471482,\"type\":\"sub\"},{\"id\":451878,\"type\":\"sub\"},{\"id\":374595,\"type\":\"sub\"},{\"id\":71467,\"type\":\"sub\"},{\"id\":71469,\"type\":\"sub\"},{\"id\":71471,\"type\":\"sub\"},{\"id\":71473,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Resident Evil DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":54875,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(224, 40, 48, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,7]},{\"capsules\":[{\"id\":2246340,\"type\":\"game\"},{\"id\":626191,\"type\":\"sub\"},{\"id\":22752,\"type\":\"bundle\"},{\"id\":692569,\"type\":\"sub\"},{\"id\":692570,\"type\":\"sub\"},{\"id\":2852190,\"type\":\"game\"},{\"id\":2356560,\"type\":\"game\"},{\"id\":1277400,\"type\":\"game\"},{\"id\":1120457,\"type\":\"sub\"},{\"id\":1044762,\"type\":\"sub\"},{\"id\":1044764,\"type\":\"sub\"},{\"id\":281619,\"type\":\"sub\"},{\"id\":13009,\"type\":\"bundle\"},{\"id\":13014,\"type\":\"bundle\"},{\"id\":13013,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Monster Hunter Games\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":56411,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(67, 81, 143, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,8]},{\"capsules\":[{\"id\":1194316,\"type\":\"sub\"},{\"id\":1194319,\"type\":\"sub\"},{\"id\":1194317,\"type\":\"sub\"},{\"id\":1194320,\"type\":\"sub\"},{\"id\":1194318,\"type\":\"sub\"},{\"id\":1194321,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Monster Hunter DLC Collections\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":57739,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(67, 81, 143, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[1,8],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":1211319,\"type\":\"sub\"},{\"id\":1269866,\"type\":\"sub\"},{\"id\":1339476,\"type\":\"sub\"},{\"id\":1269872,\"type\":\"sub\"},{\"id\":1118010,\"type\":\"game\"},{\"id\":1880360,\"type\":\"game\"},{\"id\":24918,\"type\":\"bundle\"},{\"id\":1913711,\"type\":\"game\"},{\"id\":1748411,\"type\":\"game\"},{\"id\":514730,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Monster Hunter DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":49372,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(67, 81, 143, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,8]},{\"capsules\":[{\"id\":3500390,\"type\":\"game\"},{\"id\":1610889,\"type\":\"sub\"},{\"id\":742300,\"type\":\"game\"},{\"id\":363440,\"type\":\"game\"},{\"id\":495050,\"type\":\"game\"},{\"id\":38408,\"type\":\"bundle\"},{\"id\":2183650,\"type\":\"game\"},{\"id\":821963,\"type\":\"sub\"},{\"id\":645734,\"type\":\"sub\"},{\"id\":645746,\"type\":\"sub\"},{\"id\":743900,\"type\":\"game\"},{\"id\":743890,\"type\":\"game\"},{\"id\":330017,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Mega Man\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":21133,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(121, 199, 27, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,9]},{\"capsules\":[{\"id\":1364780,\"type\":\"game\"},{\"id\":1313468,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Street Fighter 6\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":89731,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(255, 114, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,10]},{\"capsules\":[{\"id\":2224460,\"type\":\"game\"},{\"id\":2224461,\"type\":\"game\"},{\"id\":2825190,\"type\":\"game\"},{\"id\":2825200,\"type\":\"game\"},{\"id\":3410460,\"type\":\"game\"},{\"id\":3410470,\"type\":\"game\"},{\"id\":4412680,\"type\":\"game\"},{\"id\":4412690,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Street Fighter 6 DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":97769,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(255, 114, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":3,\"show_as_carousel\":true,\"show_on_tabs\":[1,10],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":2401970,\"type\":\"game\"},{\"id\":1045545,\"type\":\"sub\"},{\"id\":783039,\"type\":\"sub\"},{\"id\":237900,\"type\":\"sub\"},{\"id\":421071,\"type\":\"sub\"},{\"id\":395289,\"type\":\"sub\"},{\"id\":10232,\"type\":\"bundle\"},{\"id\":466581,\"type\":\"sub\"},{\"id\":466584,\"type\":\"sub\"},{\"id\":466578,\"type\":\"sub\"},{\"id\":343586,\"type\":\"sub\"},{\"id\":344420,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Ace Attorney\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":19976,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(27, 108, 199, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,12]},{\"capsules\":[{\"id\":2527390,\"type\":\"game\"},{\"id\":6007,\"type\":\"sub\"},{\"id\":45770,\"type\":\"game\"},{\"id\":265550,\"type\":\"game\"},{\"id\":543460,\"type\":\"game\"},{\"id\":5487,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Dead Rising Games\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":17898,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(255, 114, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,13]},{\"capsules\":[{\"id\":1257696,\"type\":\"sub\"},{\"id\":676581,\"type\":\"sub\"},{\"id\":663121,\"type\":\"sub\"},{\"id\":663118,\"type\":\"sub\"},{\"id\":663115,\"type\":\"sub\"},{\"id\":663112,\"type\":\"sub\"},{\"id\":663109,\"type\":\"sub\"},{\"id\":663106,\"type\":\"sub\"},{\"id\":663103,\"type\":\"sub\"},{\"id\":663100,\"type\":\"sub\"},{\"id\":663097,\"type\":\"sub\"},{\"id\":663094,\"type\":\"sub\"},{\"id\":663091,\"type\":\"sub\"},{\"id\":663088,\"type\":\"sub\"},{\"id\":663085,\"type\":\"sub\"},{\"id\":663082,\"type\":\"sub\"},{\"id\":663079,\"type\":\"sub\"},{\"id\":663076,\"type\":\"sub\"},{\"id\":663073,\"type\":\"sub\"},{\"id\":663070,\"type\":\"sub\"},{\"id\":663067,\"type\":\"sub\"},{\"id\":663064,\"type\":\"sub\"},{\"id\":663061,\"type\":\"sub\"},{\"id\":663058,\"type\":\"sub\"},{\"id\":663055,\"type\":\"sub\"},{\"id\":663052,\"type\":\"sub\"},{\"id\":663049,\"type\":\"sub\"},{\"id\":663043,\"type\":\"sub\"},{\"id\":663040,\"type\":\"sub\"},{\"id\":663037,\"type\":\"sub\"},{\"id\":663034,\"type\":\"sub\"},{\"id\":663046,\"type\":\"sub\"},{\"id\":1556729,\"type\":\"game\"},{\"id\":1556728,\"type\":\"game\"},{\"id\":1556727,\"type\":\"game\"},{\"id\":1556726,\"type\":\"game\"},{\"id\":1556725,\"type\":\"game\"},{\"id\":1556724,\"type\":\"game\"},{\"id\":1556723,\"type\":\"game\"},{\"id\":1556722,\"type\":\"game\"},{\"id\":1556721,\"type\":\"game\"},{\"id\":1556720,\"type\":\"game\"},{\"id\":1556719,\"type\":\"game\"},{\"id\":1556718,\"type\":\"game\"},{\"id\":1556717,\"type\":\"game\"},{\"id\":1556716,\"type\":\"game\"},{\"id\":1556715,\"type\":\"game\"},{\"id\":1556714,\"type\":\"game\"},{\"id\":1556713,\"type\":\"game\"},{\"id\":1556712,\"type\":\"game\"},{\"id\":1556711,\"type\":\"game\"},{\"id\":1556710,\"type\":\"game\"},{\"id\":1556709,\"type\":\"game\"},{\"id\":1556708,\"type\":\"game\"},{\"id\":1556707,\"type\":\"game\"},{\"id\":1556706,\"type\":\"game\"},{\"id\":1556705,\"type\":\"game\"},{\"id\":1556704,\"type\":\"game\"},{\"id\":1556703,\"type\":\"game\"},{\"id\":1556702,\"type\":\"game\"},{\"id\":1556701,\"type\":\"game\"},{\"id\":1556700,\"type\":\"game\"},{\"id\":1556690,\"type\":\"game\"},{\"id\":21064,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Capcom Arcade Stadium\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":68580,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_top\":\"rgba(255, 125, 169, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":3,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,14]},{\"capsules\":[{\"id\":2054970,\"type\":\"game\"},{\"id\":1686532,\"type\":\"sub\"},{\"id\":2593290,\"type\":\"game\"},{\"id\":367500,\"type\":\"game\"},{\"id\":4249150,\"type\":\"game\"},{\"id\":4249130,\"type\":\"game\"},{\"id\":4249140,\"type\":\"game\"},{\"id\":227415,\"type\":\"sub\"},{\"id\":2510710,\"type\":\"game\"},{\"id\":1186207,\"type\":\"sub\"},{\"id\":761600,\"type\":\"game\"},{\"id\":3046600,\"type\":\"game\"},{\"id\":1212169,\"type\":\"sub\"},{\"id\":1967430,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Other Games & DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":86416,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(226, 194, 26, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,2],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,15]}],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[\"bf8e5fb8004e0391a941e68d26cbc9aa9100aa85.jpg\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"rgba(7, 27, 33, 1)\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"hide\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"creator_home_sale_landing\":true,\"sale_vanity_id\":\"tga\",\"sale_presenters\":[{\"unique_id\":58891,\"localized_presenter_name\":[\"Capcom\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"url\":\"https:\\/\\/store.steampowered.com\\/publisher\\/capcom\"}]}",
+      "announcement_body": {
+        "gid": "686398872497422471",
+        "clanid": "33273264",
+        "posterid": "0",
+        "headline": "Capcom TGA Deals",
+        "posttime": 1796962360,
+        "updatetime": 1797466175,
+        "body": "Save up to 85% on select CAPCOM games from December 3rd through December 17th during Capcom TGA Deals!",
+        "commentcount": 1,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "568179382279140351",
+        "event_gid": "686398872497422470",
+        "voteupcount": 57,
+        "votedowncount": 1,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 0,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "568179382279140351",
+      "rtime32_last_modified": 1797781646,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 1467333,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1796845896,
+      "votes_up": 57,
+      "votes_down": 1,
+      "comment_type": "ForumTopic",
+      "gidfeature": "2287213008794582442",
+      "gidfeature2": "568179382279140351",
+      "clan_steamid_original": "103582791462794672"
+    }
+  },
+  {
+    "index": 3,
+    "publisher": "Capcom",
+    "publisher_slug": "capcom",
+    "group_id": 33273264,
     "event_id": "675130991105278915",
     "app_id": "",
     "source_title": "Onimusha Way of the Sword out now!",
@@ -44,7 +214,7 @@
         "posttime": 1788515499,
         "updatetime": 1788515499,
         "body": "[p]An Oni Gauntlet-wielding samurai makes a stand in Kyoto against the encroaching Genma menace. Through gritty, blood-soaked brawls, he searches for his reason to fight. What fate awaits at the end of his path?\n[/p][previewyoutube=\"Gbmd6YFm5oU;full\"][/previewyoutube][p]\n[/p][hr][/hr][p][dynamiclink href=\"https://store.steampowered.com/app/2638890/_Way_of_the_Sword/\"][/dynamiclink][/p]",
-        "commentcount": 3,
+        "commentcount": 4,
         "tags": [
           "curator",
           "curator_public",
@@ -54,7 +224,7 @@
         "hidden": 0,
         "forum_topic_id": "589562598193862179",
         "event_gid": "675130991105278915",
-        "voteupcount": 57,
+        "voteupcount": 61,
         "votedowncount": 1,
         "ban_check_result": 0,
         "banned": 0
@@ -67,7 +237,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "589562598193862179",
-      "rtime32_last_modified": 1795533573,
+      "rtime32_last_modified": 1797132507,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -76,7 +246,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1788515483,
-      "votes_up": 57,
+      "votes_up": 61,
       "votes_down": 1,
       "comment_type": "ForumTopic",
       "gidfeature": "2287213008794582442",
@@ -85,7 +255,7 @@
     }
   },
   {
-    "index": 2,
+    "index": 4,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -129,7 +299,7 @@
         "posttime": 1782406859,
         "updatetime": 1782941316,
         "body": "[img]{STEAM_CLAN_IMAGE}/33273264/e7b9cb196eb3c05993e223b3aa21f16fcf6bd491.jpg[/img][p]Save up to 90% on select CAPCOM games from June 25th through July 9th during the Capcom Summer Sale![/p][p][u]Featured Products[/u]\n[/p]\n",
-        "commentcount": 3,
+        "commentcount": 4,
         "tags": [
           "curator",
           "curator_public",
@@ -139,7 +309,7 @@
         "hidden": 0,
         "forum_topic_id": "567038259400699420",
         "event_gid": "702144344758420803",
-        "voteupcount": 62,
+        "voteupcount": 64,
         "votedowncount": 2,
         "ban_check_result": 0,
         "banned": 0
@@ -152,7 +322,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "567038259400699420",
-      "rtime32_last_modified": 1795533574,
+      "rtime32_last_modified": 1797681187,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1440056,
@@ -161,7 +331,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1780946321,
-      "votes_up": 62,
+      "votes_up": 64,
       "votes_down": 2,
       "comment_type": "ForumTopic",
       "gidfeature": "2287213008794582442",
@@ -170,7 +340,7 @@
     }
   },
   {
-    "index": 3,
+    "index": 5,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -224,7 +394,7 @@
         "hidden": 0,
         "forum_topic_id": "573791755377558479",
         "event_gid": "501730356423034330",
-        "voteupcount": 174,
+        "voteupcount": 175,
         "votedowncount": 5,
         "ban_check_result": 0,
         "banned": 0
@@ -237,7 +407,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "573791755377558479",
-      "rtime32_last_modified": 1795533576,
+      "rtime32_last_modified": 1797057827,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 1433745,
@@ -246,7 +416,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1777413142,
-      "votes_up": 174,
+      "votes_up": 175,
       "votes_down": 5,
       "comment_type": "ForumTopic",
       "gidfeature": "2287213008794582442",
@@ -255,7 +425,7 @@
     }
   },
   {
-    "index": 4,
+    "index": 6,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -340,7 +510,7 @@
     }
   },
   {
-    "index": 5,
+    "index": 7,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -425,7 +595,7 @@
     }
   },
   {
-    "index": 6,
+    "index": 8,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -506,7 +676,7 @@
     }
   },
   {
-    "index": 7,
+    "index": 9,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -591,7 +761,7 @@
     }
   },
   {
-    "index": 8,
+    "index": 10,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -676,7 +846,7 @@
     }
   },
   {
-    "index": 9,
+    "index": 11,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -761,7 +931,7 @@
     }
   },
   {
-    "index": 10,
+    "index": 12,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -846,7 +1016,7 @@
     }
   },
   {
-    "index": 11,
+    "index": 13,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -931,7 +1101,7 @@
     }
   },
   {
-    "index": 12,
+    "index": 14,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1016,7 +1186,7 @@
     }
   },
   {
-    "index": 13,
+    "index": 15,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1101,7 +1271,7 @@
     }
   },
   {
-    "index": 14,
+    "index": 16,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1186,7 +1356,7 @@
     }
   },
   {
-    "index": 15,
+    "index": 17,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1271,7 +1441,7 @@
     }
   },
   {
-    "index": 16,
+    "index": 18,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1356,7 +1526,7 @@
     }
   },
   {
-    "index": 17,
+    "index": 19,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1441,7 +1611,7 @@
     }
   },
   {
-    "index": 18,
+    "index": 20,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1526,7 +1696,7 @@
     }
   },
   {
-    "index": 19,
+    "index": 21,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1611,7 +1781,7 @@
     }
   },
   {
-    "index": 20,
+    "index": 22,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1696,7 +1866,7 @@
     }
   },
   {
-    "index": 21,
+    "index": 23,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1781,7 +1951,7 @@
     }
   },
   {
-    "index": 22,
+    "index": 24,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1866,7 +2036,7 @@
     }
   },
   {
-    "index": 23,
+    "index": 25,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -1953,7 +2123,7 @@
     }
   },
   {
-    "index": 24,
+    "index": 26,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2038,7 +2208,7 @@
     }
   },
   {
-    "index": 25,
+    "index": 27,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2123,7 +2293,7 @@
     }
   },
   {
-    "index": 26,
+    "index": 28,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2208,7 +2378,7 @@
     }
   },
   {
-    "index": 27,
+    "index": 29,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2293,7 +2463,7 @@
     }
   },
   {
-    "index": 28,
+    "index": 30,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2380,7 +2550,7 @@
     }
   },
   {
-    "index": 29,
+    "index": 31,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2461,7 +2631,7 @@
     }
   },
   {
-    "index": 30,
+    "index": 32,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2546,7 +2716,7 @@
     }
   },
   {
-    "index": 31,
+    "index": 33,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2632,7 +2802,7 @@
     }
   },
   {
-    "index": 32,
+    "index": 34,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2717,7 +2887,7 @@
     }
   },
   {
-    "index": 33,
+    "index": 35,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2802,7 +2972,7 @@
     }
   },
   {
-    "index": 34,
+    "index": 36,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2889,7 +3059,7 @@
     }
   },
   {
-    "index": 35,
+    "index": 37,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -2974,7 +3144,7 @@
     }
   },
   {
-    "index": 36,
+    "index": 38,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3061,7 +3231,7 @@
     }
   },
   {
-    "index": 37,
+    "index": 39,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3146,7 +3316,7 @@
     }
   },
   {
-    "index": 38,
+    "index": 40,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3231,7 +3401,7 @@
     }
   },
   {
-    "index": 39,
+    "index": 41,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3318,7 +3488,7 @@
     }
   },
   {
-    "index": 40,
+    "index": 42,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3403,7 +3573,7 @@
     }
   },
   {
-    "index": 41,
+    "index": 43,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3488,7 +3658,7 @@
     }
   },
   {
-    "index": 42,
+    "index": 44,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3573,7 +3743,7 @@
     }
   },
   {
-    "index": 43,
+    "index": 45,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3658,7 +3828,7 @@
     }
   },
   {
-    "index": 44,
+    "index": 46,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3743,7 +3913,7 @@
     }
   },
   {
-    "index": 45,
+    "index": 47,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3828,7 +3998,7 @@
     }
   },
   {
-    "index": 46,
+    "index": 48,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3913,7 +4083,7 @@
     }
   },
   {
-    "index": 47,
+    "index": 49,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -3998,7 +4168,7 @@
     }
   },
   {
-    "index": 48,
+    "index": 50,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4083,7 +4253,7 @@
     }
   },
   {
-    "index": 49,
+    "index": 51,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4170,7 +4340,7 @@
     }
   },
   {
-    "index": 50,
+    "index": 52,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4255,7 +4425,7 @@
     }
   },
   {
-    "index": 51,
+    "index": 53,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4340,7 +4510,7 @@
     }
   },
   {
-    "index": 52,
+    "index": 54,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4425,7 +4595,7 @@
     }
   },
   {
-    "index": 53,
+    "index": 55,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4510,7 +4680,7 @@
     }
   },
   {
-    "index": 54,
+    "index": 56,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4595,7 +4765,7 @@
     }
   },
   {
-    "index": 55,
+    "index": 57,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4680,7 +4850,7 @@
     }
   },
   {
-    "index": 56,
+    "index": 58,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4765,7 +4935,7 @@
     }
   },
   {
-    "index": 57,
+    "index": 59,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4850,7 +5020,7 @@
     }
   },
   {
-    "index": 58,
+    "index": 60,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -4935,7 +5105,7 @@
     }
   },
   {
-    "index": 59,
+    "index": 61,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5020,7 +5190,7 @@
     }
   },
   {
-    "index": 60,
+    "index": 62,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5105,7 +5275,7 @@
     }
   },
   {
-    "index": 61,
+    "index": 63,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5190,7 +5360,7 @@
     }
   },
   {
-    "index": 62,
+    "index": 64,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5275,7 +5445,7 @@
     }
   },
   {
-    "index": 63,
+    "index": 65,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5360,7 +5530,7 @@
     }
   },
   {
-    "index": 64,
+    "index": 66,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5445,7 +5615,7 @@
     }
   },
   {
-    "index": 65,
+    "index": 67,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5530,7 +5700,7 @@
     }
   },
   {
-    "index": 66,
+    "index": 68,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5613,7 +5783,7 @@
     }
   },
   {
-    "index": 67,
+    "index": 69,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5699,7 +5869,7 @@
     }
   },
   {
-    "index": 68,
+    "index": 70,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5782,7 +5952,7 @@
     }
   },
   {
-    "index": 69,
+    "index": 71,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5867,7 +6037,7 @@
     }
   },
   {
-    "index": 70,
+    "index": 72,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -5948,7 +6118,7 @@
     }
   },
   {
-    "index": 71,
+    "index": 73,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6031,7 +6201,7 @@
     }
   },
   {
-    "index": 72,
+    "index": 74,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6116,7 +6286,7 @@
     }
   },
   {
-    "index": 73,
+    "index": 75,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6201,7 +6371,7 @@
     }
   },
   {
-    "index": 74,
+    "index": 76,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6286,7 +6456,7 @@
     }
   },
   {
-    "index": 75,
+    "index": 77,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6371,7 +6541,7 @@
     }
   },
   {
-    "index": 76,
+    "index": 78,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6456,7 +6626,7 @@
     }
   },
   {
-    "index": 77,
+    "index": 79,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6541,7 +6711,7 @@
     }
   },
   {
-    "index": 78,
+    "index": 80,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6626,7 +6796,7 @@
     }
   },
   {
-    "index": 79,
+    "index": 81,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6711,7 +6881,7 @@
     }
   },
   {
-    "index": 80,
+    "index": 82,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6796,7 +6966,7 @@
     }
   },
   {
-    "index": 81,
+    "index": 83,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6879,7 +7049,7 @@
     }
   },
   {
-    "index": 82,
+    "index": 84,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -6964,7 +7134,7 @@
     }
   },
   {
-    "index": 83,
+    "index": 85,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7049,7 +7219,7 @@
     }
   },
   {
-    "index": 84,
+    "index": 86,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7132,7 +7302,7 @@
     }
   },
   {
-    "index": 85,
+    "index": 87,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7218,7 +7388,7 @@
     }
   },
   {
-    "index": 86,
+    "index": 88,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7303,7 +7473,7 @@
     }
   },
   {
-    "index": 87,
+    "index": 89,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7386,7 +7556,7 @@
     }
   },
   {
-    "index": 88,
+    "index": 90,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7471,7 +7641,7 @@
     }
   },
   {
-    "index": 89,
+    "index": 91,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7556,7 +7726,7 @@
     }
   },
   {
-    "index": 90,
+    "index": 92,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7639,7 +7809,7 @@
     }
   },
   {
-    "index": 91,
+    "index": 93,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7724,7 +7894,7 @@
     }
   },
   {
-    "index": 92,
+    "index": 94,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7809,7 +7979,7 @@
     }
   },
   {
-    "index": 93,
+    "index": 95,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7894,7 +8064,7 @@
     }
   },
   {
-    "index": 94,
+    "index": 96,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -7979,7 +8149,7 @@
     }
   },
   {
-    "index": 95,
+    "index": 97,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8065,7 +8235,7 @@
     }
   },
   {
-    "index": 96,
+    "index": 98,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8150,7 +8320,7 @@
     }
   },
   {
-    "index": 97,
+    "index": 99,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8235,7 +8405,7 @@
     }
   },
   {
-    "index": 98,
+    "index": 100,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8320,7 +8490,7 @@
     }
   },
   {
-    "index": 99,
+    "index": 101,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8405,7 +8575,7 @@
     }
   },
   {
-    "index": 100,
+    "index": 102,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8491,7 +8661,7 @@
     }
   },
   {
-    "index": 101,
+    "index": 103,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8574,7 +8744,7 @@
     }
   },
   {
-    "index": 102,
+    "index": 104,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8657,7 +8827,7 @@
     }
   },
   {
-    "index": 103,
+    "index": 105,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8742,7 +8912,7 @@
     }
   },
   {
-    "index": 104,
+    "index": 106,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8827,7 +8997,7 @@
     }
   },
   {
-    "index": 105,
+    "index": 107,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8913,7 +9083,7 @@
     }
   },
   {
-    "index": 106,
+    "index": 108,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -8998,7 +9168,7 @@
     }
   },
   {
-    "index": 107,
+    "index": 109,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9081,7 +9251,7 @@
     }
   },
   {
-    "index": 108,
+    "index": 110,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9166,7 +9336,7 @@
     }
   },
   {
-    "index": 109,
+    "index": 111,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9251,7 +9421,7 @@
     }
   },
   {
-    "index": 110,
+    "index": 112,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9334,7 +9504,7 @@
     }
   },
   {
-    "index": 111,
+    "index": 113,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9415,7 +9585,7 @@
     }
   },
   {
-    "index": 112,
+    "index": 114,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9500,7 +9670,7 @@
     }
   },
   {
-    "index": 113,
+    "index": 115,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9581,7 +9751,7 @@
     }
   },
   {
-    "index": 114,
+    "index": 116,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9666,7 +9836,7 @@
     }
   },
   {
-    "index": 115,
+    "index": 117,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9751,7 +9921,7 @@
     }
   },
   {
-    "index": 116,
+    "index": 118,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9832,7 +10002,7 @@
     }
   },
   {
-    "index": 117,
+    "index": 119,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9917,7 +10087,7 @@
     }
   },
   {
-    "index": 118,
+    "index": 120,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -9998,7 +10168,7 @@
     }
   },
   {
-    "index": 119,
+    "index": 121,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -10083,7 +10253,7 @@
     }
   },
   {
-    "index": 120,
+    "index": 122,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -10168,7 +10338,7 @@
     }
   },
   {
-    "index": 121,
+    "index": 123,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -10253,7 +10423,7 @@
     }
   },
   {
-    "index": 122,
+    "index": 124,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -10338,7 +10508,7 @@
     }
   },
   {
-    "index": 123,
+    "index": 125,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -10423,7 +10593,7 @@
     }
   },
   {
-    "index": 124,
+    "index": 126,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,
@@ -10504,7 +10674,7 @@
     }
   },
   {
-    "index": 125,
+    "index": 127,
     "publisher": "Capcom",
     "publisher_slug": "capcom",
     "group_id": 33273264,

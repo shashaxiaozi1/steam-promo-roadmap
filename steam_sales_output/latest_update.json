@@ -1,40 +1,64 @@
 {
-  "updated_at": "2026-12-01 23:04:16 JST",
+  "updated_at": "2027-01-01 14:13:39 JST",
   "min_end_date": "2023-12-01",
-  "total_sales": 262,
-  "new_sales_count": 4,
+  "total_sales": 269,
+  "new_sales_count": 7,
   "new_sales": [
     {
       "publisher": "Bandai Namco",
-      "sale_name": "The Black Friday Sale 2026 is ON!",
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-24",
-      "event_id": "695404169725478371",
-      "source_url": "https://store.steampowered.com/news/group/33042543/view/695404169725478371?l=english"
+      "sale_name": "BANDAI NAMCO Publisher Sale 2026 🎮",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-17",
+      "event_id": "675137336435015909",
+      "source_url": "https://store.steampowered.com/news/group/33042543/view/675137336435015909?l=english"
+    },
+    {
+      "publisher": "Bandai Namco",
+      "sale_name": "The BANDAI NAMCO Winter Sale is live! ❄️",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "event_id": "485989418668130800",
+      "source_url": "https://store.steampowered.com/news/group/33042543/view/485989418668130800?l=english"
+    },
+    {
+      "publisher": "Capcom",
+      "sale_name": "Capcom TGA Deals",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-17",
+      "event_id": "686398872497422470",
+      "source_url": "https://store.steampowered.com/news/group/33273264/view/686398872497422470?l=english"
+    },
+    {
+      "publisher": "Capcom",
+      "sale_name": "Capcom Holiday Deals",
+      "start_date": "2026-12-17",
+      "end_date": "2027-01-04",
+      "event_id": "686398872497422484",
+      "source_url": "https://store.steampowered.com/news/group/33273264/view/686398872497422484?l=english"
     },
     {
       "publisher": "Konami",
-      "sale_name": "KONAMI Publisher Sale 2026",
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-09",
-      "event_id": "692024563197807278",
-      "source_url": "https://store.steampowered.com/news/group/39026134/view/692024563197807278?l=english"
+      "sale_name": "KONAMI Holiday Sale 2026 is now on!",
+      "start_date": "2026-12-17",
+      "end_date": "2027-01-04",
+      "event_id": "716798261583675470",
+      "source_url": "https://store.steampowered.com/news/group/39026134/view/716798261583675470?l=english"
+    },
+    {
+      "publisher": "SEGA",
+      "sale_name": "Winter Sale Page 2026",
+      "start_date": "2026-12-17",
+      "end_date": "2027-01-04",
+      "event_id": "703288005436113452",
+      "source_url": "https://store.steampowered.com/news/group/32528477/view/703288005436113452?l=english"
     },
     {
       "publisher": "Square Enix",
-      "sale_name": "Life is Strange Franchise Sale",
-      "start_date": "2026-11-18",
-      "end_date": "2026-12-02",
-      "event_id": "714537487845819117",
-      "source_url": "https://store.steampowered.com/news/group/1012195/view/714537487845819117?l=english"
-    },
-    {
-      "publisher": "Square Enix",
-      "sale_name": "Square Enix Black Friday Sale 2026",
-      "start_date": "2026-11-18",
-      "end_date": "2026-12-02",
-      "event_id": "701033125739758408",
-      "source_url": "https://store.steampowered.com/news/group/1012195/view/701033125739758408?l=english"
+      "sale_name": "Square Enix Winter Sale 2026",
+      "start_date": "2026-12-17",
+      "end_date": "2027-01-04",
+      "event_id": "702161471183781994",
+      "source_url": "https://store.steampowered.com/news/group/1012195/view/702161471183781994?l=english"
     }
   ]
 }

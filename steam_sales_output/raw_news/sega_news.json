@@ -4,6 +4,91 @@
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
+    "event_id": "703288005436113452",
+    "app_id": "",
+    "source_title": "Winter Sale Page 2026",
+    "subtitle": "see announcement body",
+    "event_type": 20,
+    "event_type_name": "",
+    "start_time_raw": "1797530400",
+    "end_time_raw": "1799085600",
+    "start_time": "2026-12-17 18:00:00",
+    "end_time": "2027-01-04 18:00:00",
+    "start_date": "2026-12-17",
+    "end_date": "2027-01-04",
+    "posttime_raw": "1797530440",
+    "updatetime_raw": "1798012033",
+    "url": "https://store.steampowered.com/news/group/32528477/view/703288005436113452?l=english",
+    "body_text": "On Promotion!\nhttps://store.steampowered.com/app/3717330/%E9%BE%8D%E3%81%8C%E5%A6%82%E3%81%8F_%E6%A5%B5/\nPre-order Now!Wishlist Now!",
+    "body_raw": "[p][/p][p][img src=\"{STEAM_CLAN_IMAGE}/32528477/6a8e5afd8f7337f6a77c85e48f9d05ab1f42f8dd.png\"][/img][/p][p][/p][p][b]On Promotion![/b][/p]\n\nhttps://store.steampowered.com/app/3717330/%E9%BE%8D%E3%81%8C%E5%A6%82%E3%81%8F_%E6%A5%B5/\n[dynamiclink href=\"https://store.steampowered.com/app/1687950/Persona_5_Royal/\"][/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/4530370/Football_Manager_27/\"][/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/3717340/Yakuza_Kiwami_2/\"][/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/2486820/Sonic_Racing_CrossWorlds/\"]\n[/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/2185060/Two_Point_Museum/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/3937550/Yakuza_Kiwami_3_Dark_Ties/\"][/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/2161700/Persona_3_Reload/\"][/dynamiclink][/h3][p][b]Pre-order Now![/b][/p][p][dynamiclink href=\"https://store.steampowered.com/app/4260840/STRANGER_THAN_HEAVEN/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/2963950/Persona_4_Revival/\"][/dynamiclink][/p][p][b]Wishlist Now![/b][/p][p][dynamiclink href=\"https://store.steampowered.com/app/2924540/Crazy_Taxi_World_Tour/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/4199910/Total_War_WARHAMMER_40000/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/4665290/Alien_Isolation_2/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/2649560/Persona_6/\"][/dynamiclink][/p]",
+    "raw": {
+      "gid": "703288005436113452",
+      "clan_steamid": "103582791462049885",
+      "event_name": "Winter Sale Page 2026",
+      "event_type": 20,
+      "appid": 0,
+      "server_address": null,
+      "server_password": null,
+      "rtime32_start_time": 1797530400,
+      "rtime32_end_time": 1799085600,
+      "comment_count": 0,
+      "creator_steamid": "0",
+      "last_update_steamid": "0",
+      "event_notes": "see announcement body",
+      "jsondata": "{\"localized_subtitle\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_summary\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_title_image\":[\"7c8005c32312cb80e7d605e201d72a565eb7b6f9.png\",null,null,null,\"b249aeb157b77e143f65ce6df1c3b3ea08c95b38.png\",null,\"b249aeb157b77e143f65ce6df1c3b3ea08c95b38.png\",\"b249aeb157b77e143f65ce6df1c3b3ea08c95b38.png\",null,null,\"b249aeb157b77e143f65ce6df1c3b3ea08c95b38.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_capsule_image\":[\"6a8e5afd8f7337f6a77c85e48f9d05ab1f42f8dd.png\",null,null,null,\"d23426659d839169b174d69f05d6aad3c71c5da1.png\",null,\"d23426659d839169b174d69f05d6aad3c71c5da1.png\",\"d23426659d839169b174d69f05d6aad3c71c5da1.png\",null,null,\"d23426659d839169b174d69f05d6aad3c71c5da1.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"bSaleEnabled\":true,\"sale_show_creator\":false,\"sale_sections\":[{\"capsules\":[{\"id\":4260840,\"type\":\"game\"},{\"id\":2963950,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"items\",\"unique_id\":1,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_bottom\":\"rgba(177, 219, 238, 0.51)\",\"background_gradient_top\":\"rgba(216, 164, 203, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":true,\"single_item_style\":\"library\",\"capsule_style_per_row_array\":null,\"background_gradient_angle\":270,\"carousel_auto_advance\":true},{\"capsules\":[{\"id\":3717330,\"type\":\"game\"},{\"id\":1142710,\"type\":\"game\"},{\"id\":4530370,\"type\":\"game\"},{\"id\":2988580,\"type\":\"game\"},{\"id\":2161700,\"type\":\"game\"},{\"id\":2185060,\"type\":\"game\"},{\"id\":3717340,\"type\":\"game\"},{\"id\":1687950,\"type\":\"game\"},{\"id\":535930,\"type\":\"game\"},{\"id\":3937550,\"type\":\"game\"},{\"id\":2679460,\"type\":\"game\"},{\"id\":2486820,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_267\",\"section_type\":\"items\",\"unique_id\":2,\"background_gradient_bottom\":\"rgba(177, 224, 242, 0)\",\"background_gradient_top\":\"rgba(235, 178, 209, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":[\"tall\"],\"use_random_order\":true,\"random_order_top_x\":3,\"carousel_auto_advance\":true,\"label_color\":\"rgba(77, 77, 77, 1)\",\"background_gradient_angle\":270},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"tabs\",\"unique_id\":3,\"background_gradient_bottom\":\"rgba(249, 133, 195, 1)\",\"background_gradient_top\":\"rgba(67, 199, 254, 1)\",\"internal_section_data\":null,\"tabs\":[{\"unique_id\":1,\"default_label\":\"#Sale_default_label_143\",\"localized_label\":null,\"capsules\":[]},{\"unique_id\":10,\"default_label\":\"\",\"localized_label\":[\"Save up to 85%\"],\"capsules\":[]},{\"unique_id\":2,\"default_label\":\"\",\"localized_label\":[\"UPCOMING\"],\"capsules\":[]},{\"unique_id\":4,\"default_label\":\"\",\"localized_label\":[\"ATLUS\"],\"capsules\":[]},{\"unique_id\":5,\"default_label\":\"\",\"localized_label\":[\"RGG STUDIO\"],\"capsules\":[]},{\"unique_id\":6,\"default_label\":\"\",\"localized_label\":[\"TOTAL WAR\"],\"capsules\":[]},{\"unique_id\":7,\"default_label\":\"\",\"localized_label\":[\"TWO POINT\"],\"capsules\":[]},{\"unique_id\":8,\"default_label\":\"\",\"localized_label\":[\"SONIC\"],\"capsules\":[]}],\"disable_background\":false,\"tab_highlight_label_color\":\"rgba(77, 77, 77, 1)\",\"background_gradient_angle\":270,\"label_color\":\"rgba(77, 77, 77, 1)\"},{\"capsules\":[{\"id\":4260840,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Pre-order the all new action-adventure saga from RGG studio\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":4,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(208, 79, 0, 1)\",\"background_gradient_top\":\"rgba(208, 79, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"show_on_tabs\":[5]},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_2\",\"section_type\":\"items\",\"unique_id\":5,\"background_gradient_bottom\":\"rgba(150, 205, 238, 0)\",\"background_gradient_top\":\"rgba(62, 98, 241, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":2,\"show_as_carousel\":true,\"smart_section\":true,\"smart_section_type\":\"popularpurchased\",\"sale_tag_filter\":null,\"smart_section_max_apps\":20,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1],\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_angle\":270},{\"capsules\":[{\"id\":4530370,\"type\":\"game\"},{\"id\":1680345,\"type\":\"sub\"},{\"id\":80339,\"type\":\"bundle\"},{\"id\":4511680,\"type\":\"game\"},{\"id\":3937550,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"2026 Releases\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":6,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(164, 209, 246, 0)\",\"background_gradient_top\":\"rgba(193, 181, 217, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"smart_section\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1],\"background_gradient_angle\":270},{\"capsules\":[{\"id\":3717330,\"type\":\"game\"},{\"id\":3717340,\"type\":\"game\"},{\"id\":535930,\"type\":\"game\"},{\"id\":1142710,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"MASSIVE SAVINGS\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":7,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(79, 26, 108, 0)\",\"background_gradient_top\":\"rgba(190, 180, 217, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":2,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"background_gradient_angle\":270,\"show_on_tabs\":[1]},{\"capsules\":[{\"id\":2988580,\"type\":\"game\"},{\"id\":1237320,\"type\":\"game\"},{\"id\":2185060,\"type\":\"game\"},{\"id\":2072450,\"type\":\"game\"},{\"id\":2513280,\"type\":\"game\"},{\"id\":2288350,\"type\":\"game\"},{\"id\":1680345,\"type\":\"sub\"},{\"id\":80339,\"type\":\"bundle\"},{\"id\":2058190,\"type\":\"game\"},{\"id\":2375550,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"DEEPEST DISCOUNTS\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":8,\"background_gradient_bottom\":\"rgba(1, 57, 166, 1)\",\"background_gradient_top\":\"rgba(2, 23, 104, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[10,1],\"capsule_style_per_row_array\":[\"tall\"],\"carousel_auto_advance\":false,\"label_color\":\"rgba(255, 255, 255, 1)\",\"use_random_order\":true,\"random_order_top_x\":8},{\"capsules\":[{\"id\":4199910,\"type\":\"game\"},{\"id\":2963950,\"type\":\"game\"},{\"id\":4260840,\"type\":\"game\"},{\"id\":4665290,\"type\":\"game\"},{\"id\":2924540,\"type\":\"game\"},{\"id\":2649560,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_211\",\"section_type\":\"trailercarousel\",\"unique_id\":9,\"background_gradient_bottom\":\"rgba(45, 125, 160, 1)\",\"background_gradient_top\":\"rgba(192, 239, 255, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":false,\"smart_section\":false,\"sale_tag_filter\":null,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[2],\"label_color\":\"rgba(6, 17, 251, 1)\"},{\"capsules\":[{\"id\":2963950,\"type\":\"game\"},{\"id\":4260840,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"PRE-PURCHASE NOW\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":10,\"background_gradient_bottom\":\"rgba(45, 125, 160, 1)\",\"background_gradient_top\":\"rgba(192, 239, 255, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"collapse_header_space\":false,\"smart_section\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[2],\"carousel_auto_advance\":true,\"label_color\":\"rgba(6, 17, 251, 1)\"},{\"capsules\":[{\"id\":4260840,\"type\":\"game\"},{\"id\":2988580,\"type\":\"game\"},{\"id\":2072450,\"type\":\"game\"},{\"id\":1235140,\"type\":\"game\"},{\"id\":3937550,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Best of RGG Studio\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,\"\",\"\",\"\",null,\"\",null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":12,\"background_gradient_bottom\":\"rgba(186, 67, 0, 1)\",\"background_gradient_top\":\"rgba(188, 66, 1, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1],\"collapse_header_space\":false},{\"capsules\":[{\"id\":2649560,\"type\":\"game\"},{\"id\":1687950,\"type\":\"game\"},{\"id\":2161700,\"type\":\"game\"},{\"id\":2679460,\"type\":\"game\"},{\"id\":1875830,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Best of ATLUS\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,\"\",\"\",\"\",null,\"\",null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":13,\"background_gradient_bottom\":\"rgba(248, 238, 0, 1)\",\"background_gradient_top\":\"rgba(254, 184, 2, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1],\"collapse_header_space\":false},{\"capsules\":[{\"id\":80339,\"type\":\"bundle\"},{\"id\":3589650,\"type\":\"game\"},{\"id\":3589680,\"type\":\"game\"},{\"id\":3589670,\"type\":\"game\"},{\"id\":3589660,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Lords of the End Times\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":14,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(227, 130, 47, 1)\",\"background_gradient_top\":\"rgba(34, 27, 8, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[1],\"capsule_style_per_row_array\":[\"tall\"],\"default_subtitle\":\"\",\"localized_subtitle\":[null]},{\"capsules\":[{\"id\":2185060,\"type\":\"game\"},{\"id\":4511680,\"type\":\"dlc\"},{\"id\":4114070,\"type\":\"dlc\"},{\"id\":535930,\"type\":\"game\"},{\"id\":1649080,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Best of Two Point\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,\"\",\"\",\"\",null,\"\",null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":15,\"background_gradient_bottom\":\"rgba(50, 88, 1, 1)\",\"background_gradient_top\":\"rgba(19, 47, 5, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1]},{\"capsules\":[{\"id\":2486820,\"type\":\"game\"},{\"id\":2513280,\"type\":\"game\"},{\"id\":1237320,\"type\":\"game\"},{\"id\":2022670,\"type\":\"game\"},{\"id\":584400,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Best of Sonic   \",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,\"\",\"\",\"\",null,\"\",null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":16,\"background_gradient_bottom\":\"rgba(13, 118, 180, 1)\",\"background_gradient_top\":\"rgba(13, 118, 180, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1]},{\"capsules\":[{\"id\":4199910,\"type\":\"game\"},{\"id\":1142710,\"type\":\"game\"},{\"id\":779340,\"type\":\"game\"},{\"id\":214950,\"type\":\"game\"},{\"id\":594570,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Best of Total War\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,\"\",\"\",\"\",null,\"\",null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":17,\"background_gradient_bottom\":\"rgba(245, 248, 177, 1)\",\"background_gradient_top\":\"rgba(150, 102, 2, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1]},{\"capsules\":[{\"id\":4199910,\"type\":\"game\"},{\"id\":4665290,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"gamescom Awards 2026 Winners\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":18,\"background_gradient_bottom\":\"rgba(159, 27, 243, 1)\",\"background_gradient_top\":\"rgba(141, 30, 238, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[1,2]},{\"capsules\":[{\"id\":2924540,\"type\":\"game\"},{\"id\":4530370,\"type\":\"game\"},{\"id\":2928600,\"type\":\"game\"},{\"id\":2361770,\"type\":\"game\"},{\"id\":214490,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_77\",\"section_type\":\"items\",\"unique_id\":19,\"background_gradient_bottom\":\"rgba(23, 170, 227, 1)\",\"background_gradient_top\":\"rgba(46, 23, 238, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[1]},{\"capsules\":[{\"id\":2679460,\"type\":\"game\"},{\"id\":2486820,\"type\":\"game\"},{\"id\":1680345,\"type\":\"sub\"},{\"id\":213610,\"type\":\"game\"},{\"id\":71250,\"type\":\"game\"},{\"id\":2185060,\"type\":\"game\"},{\"id\":4511680,\"type\":\"dlc\"},{\"id\":4114070,\"type\":\"dlc\"},{\"id\":3804850,\"type\":\"dlc\"},{\"id\":2928600,\"type\":\"game\"},{\"id\":1490890,\"type\":\"game\"},{\"id\":1809700,\"type\":\"game\"},{\"id\":1113000,\"type\":\"game\"},{\"id\":2288350,\"type\":\"game\"},{\"id\":1887030,\"type\":\"dlc\"},{\"id\":1105500,\"type\":\"game\"},{\"id\":1105510,\"type\":\"game\"},{\"id\":1388590,\"type\":\"game\"},{\"id\":3112260,\"type\":\"game\"},{\"id\":1259790,\"type\":\"game\"},{\"id\":546050,\"type\":\"game\"},{\"id\":3381240,\"type\":\"dlc\"},{\"id\":80339,\"type\":\"bundle\"},{\"id\":34190,\"type\":\"game\"},{\"id\":203650,\"type\":\"game\"},{\"id\":202530,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Up to 50% off\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":20,\"background_gradient_bottom\":\"rgba(164, 209, 246, 1)\",\"background_gradient_top\":\"rgba(37, 80, 235, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[10],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":2988580,\"type\":\"game\"},{\"id\":3937550,\"type\":\"game\"},{\"id\":2161700,\"type\":\"game\"},{\"id\":1687950,\"type\":\"game\"},{\"id\":2361770,\"type\":\"game\"},{\"id\":1235140,\"type\":\"game\"},{\"id\":460790,\"type\":\"game\"},{\"id\":1875830,\"type\":\"game\"},{\"id\":1761390,\"type\":\"game\"},{\"id\":779340,\"type\":\"game\"},{\"id\":1937780,\"type\":\"game\"},{\"id\":1099410,\"type\":\"game\"},{\"id\":325610,\"type\":\"game\"},{\"id\":712100,\"type\":\"game\"},{\"id\":1868180,\"type\":\"game\"},{\"id\":1868170,\"type\":\"game\"},{\"id\":1810820,\"type\":\"game\"},{\"id\":2424110,\"type\":\"game\"},{\"id\":460810,\"type\":\"game\"},{\"id\":1602010,\"type\":\"game\"},{\"id\":1382330,\"type\":\"game\"},{\"id\":2254740,\"type\":\"game\"},{\"id\":1413480,\"type\":\"game\"},{\"id\":2055290,\"type\":\"game\"},{\"id\":1794960,\"type\":\"game\"},{\"id\":2022670,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Up to 70% off\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":21,\"background_gradient_bottom\":\"rgba(164, 209, 246, 1)\",\"background_gradient_top\":\"rgba(37, 80, 235, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":2,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[10]},{\"capsules\":[{\"id\":2513280,\"type\":\"game\"},{\"id\":1237320,\"type\":\"game\"},{\"id\":584400,\"type\":\"game\"},{\"id\":212480,\"type\":\"game\"},{\"id\":3061810,\"type\":\"game\"},{\"id\":1805480,\"type\":\"game\"},{\"id\":2375550,\"type\":\"game\"},{\"id\":2072450,\"type\":\"game\"},{\"id\":1142710,\"type\":\"game\"},{\"id\":594570,\"type\":\"game\"},{\"id\":364360,\"type\":\"game\"},{\"id\":214950,\"type\":\"game\"},{\"id\":10500,\"type\":\"game\"},{\"id\":4700,\"type\":\"game\"},{\"id\":34030,\"type\":\"game\"},{\"id\":885970,\"type\":\"game\"},{\"id\":2058180,\"type\":\"game\"},{\"id\":2058190,\"type\":\"game\"},{\"id\":893180,\"type\":\"game\"},{\"id\":3169520,\"type\":\"game\"},{\"id\":535930,\"type\":\"game\"},{\"id\":1649080,\"type\":\"game\"},{\"id\":1061730,\"type\":\"game\"},{\"id\":1316910,\"type\":\"game\"},{\"id\":227600,\"type\":\"game\"},{\"id\":329440,\"type\":\"game\"},{\"id\":785260,\"type\":\"game\"},{\"id\":637100,\"type\":\"game\"},{\"id\":341870,\"type\":\"game\"},{\"id\":758330,\"type\":\"game\"},{\"id\":809890,\"type\":\"game\"},{\"id\":1777620,\"type\":\"game\"},{\"id\":294860,\"type\":\"game\"},{\"id\":790820,\"type\":\"game\"},{\"id\":203750,\"type\":\"game\"},{\"id\":99300,\"type\":\"game\"},{\"id\":301120,\"type\":\"game\"},{\"id\":10680,\"type\":\"game\"},{\"id\":49540,\"type\":\"game\"},{\"id\":205230,\"type\":\"game\"},{\"id\":345240,\"type\":\"game\"},{\"id\":345260,\"type\":\"game\"},{\"id\":34010,\"type\":\"game\"},{\"id\":246580,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"up to 85% off\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":22,\"background_gradient_bottom\":\"rgba(164, 209, 246, 1)\",\"background_gradient_top\":\"rgba(37, 80, 235, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[10],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":2963950,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_23\",\"section_type\":\"items\",\"unique_id\":23,\"background_gradient_bottom\":\"rgba(253, 181, 1, 1)\",\"background_gradient_top\":\"rgba(51, 140, 244, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"show_on_tabs\":[4],\"single_item_style\":\"library\",\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":2649560,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"WISHLIST NOW\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":24,\"background_gradient_bottom\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(74, 99, 60, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"show_on_tabs\":[4]},{\"capsules\":[{\"id\":2161700,\"type\":\"game\"},{\"id\":2288350,\"type\":\"game\"},{\"id\":1687950,\"type\":\"game\"},{\"id\":1875830,\"type\":\"game\"},{\"id\":2679460,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_30\",\"section_type\":\"items\",\"unique_id\":25,\"background_gradient_bottom\":\"rgba(45, 173, 244, 1)\",\"background_gradient_top\":\"rgba(0, 0, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"show_on_tabs\":[4],\"single_item_style\":\"library\",\"capsule_style_per_row_array\":[\"tall\"]},{\"capsules\":[],\"events\":[],\"links\":[{\"url\":\"https:\\/\\/store.steampowered.com\\/app\\/1602010\\/Persona_4_Arena_Ultimax\\/\",\"localized_link_capsule\":[\"a1d4c033ba226a254481ddaa9c02edb694a3adc2.png\",\"c9d0f07e797d19960cab265283d5e1a0faa8926e.jpg\",\"9c8671ce1b5d302a7ad5184b5bd4a964dd8d89bf.jpg\",\"1aed0e980f21d6da8d20f44c24949f5c7c5a8b43.jpg\",\"f2fba433fdf494d79997b667fe264dd8bd62eaf1.jpg\",\"17bc2b5b539348948a11220986b932e42c3e1f9f.jpg\",\"fe18deac57e601086ae9bceb4674fb8c5eaec772.jpg\",\"b5ff75615fef998b1c1a24b00dd0c62259e34dd0.jpg\",null,null,\"18625726e27fcae429f6e3ee42a0a94d5b1bf1ce.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"e56dd55b326bfec888321332c08fa9523802ddd6.jpg\",null,null,null,null,\"1a0349b72c6b6b5c8fa034c05528db7a81590a73.jpg\",null,null,null,null]},{\"url\":\"https:\\/\\/store.steampowered.com\\/app\\/1382330\\/Persona_5_Strikers\\/\",\"localized_link_capsule\":[\"49142eb103247ec9dc6ecba31dea166bcf735f29.png\",\"6a1a378ac3168326f5636858cbee20ec9c364470.jpg\",\"ec6535b1edb8643d3153852c47ea87bca6b7c506.jpg\",\"107cc52a253a49a4be85ac0ffde8deb446308e93.jpg\",\"b8b7bec955e0d1aaec8c4240b9f825803224b0ee.jpg\",\"5d61f8509eb85ed4e0e1dacf2b8c153189396b8a.jpg\",\"0ddf5286943332dbf7942e45650b21bff18c15b5.jpg\",\"38878c77b36064a64d55c4d328d65bc2cb938856.jpg\",null,null,\"a47b6e67de2d3e79a307270da067771a6dd1611f.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"b38b42d3fb408c46531ecb5883d4e177abbf6d71.jpg\",null,null,null,null,\"154484e88b8455c22fd1eb6d14d3ad69e0f55ff8.jpg\",null,null,null,null]},{\"url\":\"https:\\/\\/store.steampowered.com\\/app\\/3061570\\/Persona5_The_Phantom_X\\/?curator_clanid=37895402\",\"localized_link_capsule\":[\"7635300386fba57c81cc38bd005832b1a0875fd5.png\",\"35d5d1cfcb3212258e96bd5da754fcecfa39c811.jpg\",\"90d0806bd1ee0da82b4e82c657b90a854bab01ce.jpg\",\"fbe73eb4b819751b282abf851aef6a7d924c082c.jpg\",\"e7d64d4c5611414796c45a6f25b632073182337c.jpg\",\"0d412b429efb91b6beed116fe0c526fbac2d30ea.jpg\",\"5266f8ff030a76cc6bd5bd00fa7d2a567407de45.jpg\",\"41cc0ac0f019c8174c3d2a31f50b9f871cc6ef5f.jpg\",null,null,\"61384a0687f0d46af7d05b973e9d2aecd632e0f3.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"2ddbe583e3f28b3493d3b67771d3dc2338439d86.jpg\",null,null,null,null,\"e85b81d94a007da585c3bfd090d99f3b46a3018d.jpg\",null,null,null,null]},{\"url\":\"https:\\/\\/store.steampowered.com\\/app\\/2254740\\/Persona_5_Tactica\\/?curator_clanid=37895402\",\"localized_link_capsule\":[\"24c0eadd1348b5844d5b86dd286bddfada4f5e7a.png\",\"2aa8d54a904f74b52603e6ac923eb45148565a98.png\",\"fdbae99f8bbd5dad6b165163986926a61d5710ab.png\",\"edae6577cc65c033772e98d32c9605bbe6f6fa0c.png\",\"ea45bf7c510899afdab19e43ca647de7d55729eb.jpg\",\"6080eeda94203bb5515e1996c7c12d81266b7664.png\",\"9f932cbbd6d1dc97f13d1355ae531f704cb2c068.jpg\",\"49a62709f322f633800775387e829366e213f0fb.jpg\",null,null,\"051678fa509b6c2155e194c0e00ba93fe4bac094.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"0af29f5de36a60c43d04dd9a66dbc5b1f49a6a6f.png\",null,null,null,null,\"41a4cfb5c3f79452331f512b9b940d593560f7c7.png\",null,null,null,null]}],\"localized_label\":[\"Experience the world of Persona in various genres!\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",null,null,null,null,null,null,null,null,null,null,null,\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"links\",\"unique_id\":26,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(0, 0, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":true,\"internal_section_title\":\"\",\"carousel_auto_advance\":true,\"use_random_order\":true,\"random_order_top_x\":4,\"show_on_tabs\":[4]},{\"capsules\":[{\"id\":2988580,\"type\":\"game\"},{\"id\":3717330,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Start your Yakuza journey: discover the beloved series\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":27,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_bottom\":\"rgba(247, 226, 147, 1)\",\"background_gradient_top\":\"rgba(247, 226, 147, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":1,\"show_as_carousel\":false,\"default_subtitle\":\"\",\"localized_subtitle\":[\"Play the prequel story or the game that started it all\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\"],\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":1687950,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"New to Persona? Discover why Persona 5 Royal is one of the most celebrated JRPGs of all time.\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",null,null,null,null,null,null,null,null,null,null,null,\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":28,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"background_gradient_top\":\"rgba(154, 28, 21, 1)\",\"background_gradient_bottom\":\"rgba(0, 0, 0, 1)\",\"show_on_tabs\":[4]},{\"capsules\":[{\"id\":2161700,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Discover the meaning of life with Persona 3 Reload\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",null,null,null,null,null,null,null,null,null,null,null,\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":29,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"background_gradient_top\":\"rgba(42, 125, 159, 1)\",\"background_gradient_bottom\":\"rgba(0, 0, 0, 1)\",\"show_on_tabs\":[4]},{\"capsules\":[{\"id\":2963950,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"WANT TO BE THE FIRST TO PLAY THE NEXT BIG ATLUS TITLE? PRE-ORDER PERSONA 4 REVIVAL!\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",null,null,null,null,null,null,null,null,null,null,null,\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":30,\"background_gradient_bottom\":\"rgba(218, 156, 55, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"background_gradient_top\":\"rgba(245, 207, 118, 1)\",\"label_color\":\"rgba(0, 0, 11, 1)\",\"show_on_tabs\":[4]},{\"capsules\":[],\"events\":[],\"links\":[{\"url\":\"https:\\/\\/store.steampowered.com\\/app\\/1687950\\/Persona_5_Royal\\/\",\"localized_link_capsule\":[\"e8ca5083bce46fd49d40f6ca16ff465de75cb22d.jpg\",\"60098275389f6ad1133b4762151f1e3a7c46fa68.png\",\"e8ae38c9952279d0f4491fc29a35ab989d582ebe.png\",\"b7fcc2dd65e1bf7b468944e54342f99ac5513b84.png\",\"979635025d28dfff747bb4d42ad14a47fa98bb2f.jpg\",\"5367ae860cc47d381dc17b316207fe878bfcbf4b.png\",\"6ee67585af04ca316a41e9a19f62ebabee1791dc.jpg\",\"947c51377142ce0e36e0b2f825d46e45f1051cb7.jpg\",null,null,\"4125620488f12819312a4d1adc7df91a3b530d2e.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"515e02c8e298cf22be47d6305b226b2aabae83f5.png\",null,null,null,null,\"de78ce8786e5a71b62d447951b2e8b93365820a5.png\",null,null,null,null]},{\"url\":\"https:\\/\\/store.steampowered.com\\/app\\/2161700\\/Persona_3_Reload\\/\",\"localized_link_capsule\":[\"1523cdc7308991dd0096b6c9047defeb0b3894ba.jpg\",\"bce1b3a5f14e7075d55986c02fe7f32c737be725.png\",\"9f99a420621219b734b2bef5168c9054bd5811f1.png\",\"f5aadf6a1ab9eb90f9b911563cea759dd063c053.png\",\"774b27ef707e0e85a14ca5312a2469c194e17a69.jpg\",\"38c53a8e3dace73f468ffdfca4dd08a9e5be47e3.png\",\"8ab4beeb33f80f2766c3f726a30f180eb3492531.jpg\",\"15dfec16f57808b20e1fee5bafd20aa2f7c22d46.jpg\",null,null,\"b3258eda6df3df3b440cebc3a277b72de26df737.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"b1ca9a73c9c48f54ee618a3cd35718e9ae3569e3.png\",null,null,null,null,\"0439bd26072f850a4d18e2e5d1eed943e51bf854.png\",null,null,null,null]},{\"url\":\"https:\\/\\/store.steampowered.com\\/app\\/1113000\\/Persona_4_Golden\\/\",\"localized_link_capsule\":[\"9e8612c9fd7749b85aa8055b4e579e7ebfb7f5db.jpg\",\"1331673c51851c82b0cbb0bec062f425bcdd464b.png\",\"7084b22da13b4f22df18edc23957df992f1c8389.png\",\"92865828fd5693b1cad4cfc32a695678a77bc0a5.png\",\"baeab75f748d06e17b176101323b689cf96613f3.jpg\",\"2d587878d6c79181d848d3a25e2d75cb8d76dd89.png\",\"4de8695e45b8bf4e0c79eec1a54139decd3429fb.jpg\",\"c80a2f11284bf2082c5767df0b9e51d23f7e217c.jpg\",null,null,\"3087de08e8a6e083300894363c96ef196771d8e4.jpg\",null,null,null,null,null,null,null,null,null,null,null,\"e07138159034cea27a9ccdd2b4541a807155bb9f.png\",null,null,null,null,\"912413cb34a76e30c3f1335e03898d086e228d36.png\",null,null,null,null]}],\"localized_label\":[\"What's your vibe? Each Persona Game is a standalone experience.\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",null,null,null,null,null,null,null,null,null,null,null,\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"links\",\"unique_id\":31,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(0, 0, 0, 1)\",\"background_gradient_top\":\"rgba(0, 0, 0, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":true,\"internal_section_title\":\"\",\"carousel_auto_advance\":true,\"show_on_tabs\":[4]},{\"capsules\":[{\"id\":2072450,\"type\":\"game\"},{\"id\":2988580,\"type\":\"game\"},{\"id\":2058190,\"type\":\"game\"},{\"id\":2375550,\"type\":\"game\"},{\"id\":3937550,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_30\",\"section_type\":\"items\",\"unique_id\":32,\"label_color\":\"rgba(5, 5, 5, 1)\",\"background_gradient_bottom\":\"rgba(247, 226, 147, 1)\",\"background_gradient_top\":\"rgba(247, 226, 147, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":3112260,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Jump into 1-on-1 martial arts against the world's best\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":33,\"label_color\":\"rgba(0, 0, 0, 1)\",\"background_gradient_bottom\":\"rgba(217, 217, 217, 1)\",\"background_gradient_top\":\"rgba(217, 217, 217, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":1235140,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Best-in-class JRPGs\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":34,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(159, 17, 17, 1)\",\"background_gradient_top\":\"rgba(159, 17, 17, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"default_subtitle\":\"\",\"localized_subtitle\":[\"Start with the fan-favourite story of a yakuza grunt rising to the top\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\"],\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":2072450,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Or continue the JRPG Journey across Japan and Hawaii\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":35,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(159, 17, 17, 1)\",\"background_gradient_top\":\"rgba(159, 17, 17, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"single_item_style\":\"library\",\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":2375550,\"type\":\"game\"},{\"id\":3061810,\"type\":\"game\"},{\"id\":1805480,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Be a secret agent, pirate, or samurai\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":36,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(116, 116, 116, 1)\",\"background_gradient_top\":\"rgba(116, 116, 116, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"default_subtitle\":\"\",\"localized_subtitle\":[\"Action-adventure spin-offs from RGG Studio\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\"],\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":2058180,\"type\":\"game\"},{\"id\":2058190,\"type\":\"game\"},{\"id\":2060280,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Or crack some cases and some skulls in these detective thrillers\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":37,\"label_color\":\"rgba(255, 255, 255, 1)\",\"background_gradient_bottom\":\"rgba(116, 116, 116, 1)\",\"background_gradient_top\":\"rgba(116, 116, 116, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":63576,\"type\":\"bundle\"},{\"id\":42073,\"type\":\"bundle\"},{\"id\":26688,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Bundle up and save more\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":38,\"label_color\":\"rgba(5, 5, 5, 1)\",\"background_gradient_bottom\":\"rgba(247, 226, 147, 1)\",\"background_gradient_top\":\"rgba(247, 226, 147, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":2988580,\"type\":\"game\"},{\"id\":3717330,\"type\":\"game\"},{\"id\":3717340,\"type\":\"game\"},{\"id\":3937550,\"type\":\"game\"},{\"id\":1105500,\"type\":\"game\"},{\"id\":1105510,\"type\":\"game\"},{\"id\":1388590,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Continue where you left off\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\",null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":39,\"label_color\":\"rgba(5, 5, 5, 1)\",\"background_gradient_bottom\":\"rgba(247, 226, 147, 1)\",\"background_gradient_top\":\"rgba(247, 226, 147, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,2],\"carousel_rows\":2,\"show_as_carousel\":false,\"default_subtitle\":\"\",\"localized_subtitle\":[\"In the iconic crime drama franchise fueled by your fists\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",null,null,\"\",\"\",\"\",null,null,null,null,null,null,\"\",null,\"\",\"\",null,null,null,null,\"\"],\"capsule_style_per_row_array\":null,\"show_on_tabs\":[5]},{\"capsules\":[{\"id\":2486820,\"type\":\"game\"},{\"id\":2513280,\"type\":\"game\"},{\"id\":1237320,\"type\":\"game\"},{\"id\":584400,\"type\":\"game\"},{\"id\":2022670,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"GOTTA GO FAST!!!!\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":40,\"background_gradient_top\":\"rgba(87, 181, 60, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5,3,2],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\",\"grid\",\"grid\"],\"show_on_tabs\":[8]},{\"capsules\":[{\"id\":1237320,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"NEW TO SONIC? START YOUR ADVENTURE HERE!\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":41,\"internal_section_data\":null,\"capsules_per_row_array\":[1],\"carousel_rows\":1,\"show_as_carousel\":true,\"single_item_style\":\"library\",\"capsule_style_per_row_array\":null,\"background_gradient_top\":\"rgba(87, 181, 60, 1)\",\"show_on_tabs\":[8]},{\"capsules\":[{\"id\":2486820,\"type\":\"game\"},{\"id\":584400,\"type\":\"game\"},{\"id\":2513280,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"DON'T MISS THESE FAN FAVORITES\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":42,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":[\"tall\"],\"background_gradient_top\":\"rgba(87, 181, 60, 1)\",\"show_on_tabs\":[8]},{\"capsules\":[{\"id\":1237320,\"type\":\"game\"},{\"id\":2513280,\"type\":\"game\"},{\"id\":2055290,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"LOOKING FOR 3D ADVENTURE?\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":43,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"single_item_style\":\"library\",\"capsule_style_per_row_array\":[\"tall\"],\"background_gradient_top\":\"rgba(87, 181, 60, 1)\",\"show_on_tabs\":[8]},{\"capsules\":[{\"id\":584400,\"type\":\"game\"},{\"id\":1794960,\"type\":\"game\"},{\"id\":2022670,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"LOVE 2D PLATFORMERS?\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":44,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"background_gradient_top\":\"rgba(87, 181, 60, 1)\",\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[8]},{\"capsules\":[{\"id\":2486820,\"type\":\"game\"},{\"id\":2022670,\"type\":\"game\"},{\"id\":2951690,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"PLAY WITH FRIENDS IN THESE MULTIPLAYER GAMES!\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":45,\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"background_gradient_top\":\"rgba(87, 181, 60, 1)\",\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[8]},{\"capsules\":[{\"id\":1142710,\"type\":\"game\"},{\"id\":779340,\"type\":\"game\"},{\"id\":3858050,\"type\":\"game\"},{\"id\":34898,\"type\":\"bundle\"},{\"id\":80339,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_30\",\"section_type\":\"items\",\"unique_id\":46,\"background_gradient_bottom\":\"rgba(71, 45, 9, 1)\",\"background_gradient_top\":\"rgba(219, 188, 61, 1)\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[6],\"collapse_header_space\":true},{\"capsules\":[],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label\",\"section_type\":\"text_section\",\"unique_id\":47,\"background_gradient_bottom\":\"rgba(219, 188, 61, 0.98)\",\"background_gradient_top\":\"rgba(219, 188, 61, 0.98)\",\"internal_section_data\":null,\"text_section_contents\":[\"[h1]Play who you buy. Fight everyone.[\\/h1]\\n[h3]If you own any game in the Total War: WARHAMMER franchise you can play on Total War's biggest mega map for free, and buy any DLC from any of the games to play in the Immortal Empires campaign map.[\\/h3]\"],\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":1142710,\"type\":\"game\"},{\"id\":594570,\"type\":\"game\"},{\"id\":364360,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"What is IMMORTAL EMPIRES?\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"text_section\",\"unique_id\":48,\"background_gradient_bottom\":\"rgba(219, 188, 61, 1)\",\"background_gradient_top\":\"rgba(219, 188, 61, 0.98)\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":2,\"show_as_carousel\":false,\"show_on_tabs\":[6],\"text_section_contents\":[\"[previewyoutube=3GVxnHV4NXA;full][\\/previewyoutube]\"],\"default_subtitle\":\"\",\"localized_subtitle\":[null],\"collapse_header_space\":true},{\"capsules\":[{\"id\":1142710,\"type\":\"game\"},{\"id\":34898,\"type\":\"bundle\"},{\"id\":33257,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"WARHAMMER III\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":49,\"internal_section_title\":\"WARHAMMER III\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(219, 120, 9, 1)\",\"background_gradient_bottom\":\"rgba(225, 198, 42, 1)\",\"show_on_tabs\":[6],\"capsule_style_per_row_array\":[\"tall\"]},{\"capsules\":[{\"id\":80339,\"type\":\"bundle\"},{\"id\":3589650,\"type\":\"dlc\"},{\"id\":3589660,\"type\":\"dlc\"},{\"id\":3589670,\"type\":\"dlc\"},{\"id\":3589680,\"type\":\"dlc\"},{\"id\":3450960,\"type\":\"dlc\"},{\"id\":3450970,\"type\":\"dlc\"},{\"id\":3450980,\"type\":\"dlc\"},{\"id\":1824060,\"type\":\"dlc\"},{\"id\":2059190,\"type\":\"dlc\"},{\"id\":2325832,\"type\":\"dlc\"},{\"id\":1670540,\"type\":\"dlc\"},{\"id\":2574900,\"type\":\"dlc\"},{\"id\":2891700,\"type\":\"dlc\"},{\"id\":2891710,\"type\":\"dlc\"},{\"id\":3130740,\"type\":\"dlc\"},{\"id\":3130750,\"type\":\"dlc\"},{\"id\":3301110,\"type\":\"dlc\"},{\"id\":3301120,\"type\":\"dlc\"},{\"id\":3301130,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\"WARHAMMER III DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":50,\"internal_section_title\":\"WARHAMMER III DLC\",\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":3,\"show_as_carousel\":false,\"hide_section\":false,\"background_gradient_top\":\"rgba(219, 120, 9, 1)\",\"background_gradient_bottom\":\"rgba(225, 198, 42, 1)\",\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":779340,\"type\":\"game\"},{\"id\":21160,\"type\":\"bundle\"},{\"id\":22528,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"THREE KINGDOMS\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":51,\"internal_section_title\":\"THREE KINGDOMS\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(178, 148, 104, 1)\",\"background_gradient_bottom\":\"rgba(230, 218, 201, 1)\",\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":1209110,\"type\":\"dlc\"},{\"id\":1299591,\"type\":\"dlc\"},{\"id\":1154760,\"type\":\"dlc\"},{\"id\":1102310,\"type\":\"dlc\"},{\"id\":853360,\"type\":\"dlc\"},{\"id\":1493250,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\"THREE KINGDOMS DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":52,\"internal_section_title\":\"THREE KINGDOMS DLC\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":2,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(179, 156, 133, 1)\",\"background_gradient_bottom\":\"rgba(218, 202, 177, 1)\",\"capsule_style_per_row_array\":null,\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":33761,\"type\":\"bundle\"},{\"id\":214950,\"type\":\"game\"},{\"id\":885970,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"ROME & ROME II\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":53,\"internal_section_title\":\"ROME II\",\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"background_gradient_top\":\"rgba(156, 36, 0, 1)\",\"background_gradient_bottom\":\"rgba(127, 44, 0, 1)\",\"label_color\":\"rgba(180, 156, 80, 1)\",\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":31281,\"type\":\"sub\"},{\"id\":32372,\"type\":\"sub\"},{\"id\":33535,\"type\":\"sub\"},{\"id\":35216,\"type\":\"sub\"},{\"id\":36877,\"type\":\"sub\"},{\"id\":43174,\"type\":\"sub\"},{\"id\":43176,\"type\":\"sub\"},{\"id\":52472,\"type\":\"sub\"},{\"id\":199508,\"type\":\"sub\"},{\"id\":239984,\"type\":\"sub\"},{\"id\":266533,\"type\":\"sub\"}],\"events\":[],\"links\":[],\"localized_label\":[\"ROME II DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":54,\"internal_section_title\":\"ROME II DLC\",\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":2,\"show_as_carousel\":true,\"background_gradient_top\":\"rgba(156, 36, 0, 1)\",\"background_gradient_bottom\":\"rgba(127, 44, 0, 1)\",\"label_color\":\"rgba(180, 156, 80, 1)\",\"capsule_style_per_row_array\":null,\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":1937780,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"PHARAOH\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":55,\"internal_section_title\":\"PHARAOH\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(238, 177, 52, 1)\",\"background_gradient_bottom\":\"rgba(217, 138, 23, 1)\",\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":1099410,\"type\":\"game\"},{\"id\":23490,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"TROY\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":56,\"internal_section_title\":\"TROY\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(125, 36, 18, 1)\",\"background_gradient_bottom\":\"rgba(141, 41, 11, 1)\",\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":1553061,\"type\":\"dlc\"},{\"id\":1553060,\"type\":\"dlc\"},{\"id\":1486710,\"type\":\"dlc\"},{\"id\":1188790,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\"TROY DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":57,\"internal_section_title\":\"TROY DLC\",\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(98, 50, 20, 1)\",\"background_gradient_bottom\":\"rgba(125, 71, 33, 1)\",\"capsule_style_per_row_array\":null,\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":594570,\"type\":\"game\"},{\"id\":27892,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"WARHAMMER II\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":58,\"internal_section_title\":\"WARHAMMER II\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(219, 120, 9, 1)\",\"background_gradient_bottom\":\"rgba(225, 198, 42, 1)\",\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":617870,\"type\":\"dlc\"},{\"id\":779880,\"type\":\"dlc\"},{\"id\":835670,\"type\":\"dlc\"},{\"id\":965220,\"type\":\"dlc\"},{\"id\":1074320,\"type\":\"dlc\"},{\"id\":1158180,\"type\":\"dlc\"},{\"id\":1209120,\"type\":\"dlc\"},{\"id\":1315750,\"type\":\"dlc\"},{\"id\":1556110,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\"WARHAMMER II DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":59,\"internal_section_title\":\"WARHAMMER II DLC\",\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(219, 120, 9, 1)\",\"background_gradient_bottom\":\"rgba(225, 198, 42, 1)\",\"show_on_tabs\":[6],\"capsule_style_per_row_array\":null},{\"capsules\":[{\"id\":364360,\"type\":\"game\"},{\"id\":22721,\"type\":\"bundle\"}],\"events\":[],\"links\":[],\"localized_label\":[\"WARHAMMER\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":60,\"internal_section_title\":\"WARHAMMER\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(219, 120, 9, 1)\",\"background_gradient_bottom\":\"rgba(225, 198, 42, 1)\",\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":404010,\"type\":\"dlc\"},{\"id\":404012,\"type\":\"dlc\"},{\"id\":404013,\"type\":\"dlc\"},{\"id\":404014,\"type\":\"dlc\"},{\"id\":455040,\"type\":\"dlc\"},{\"id\":534331,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\"WARHAMMER DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":61,\"internal_section_title\":\"WARHAMMER DLC\",\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(219, 120, 9, 1)\",\"background_gradient_bottom\":\"rgba(225, 198, 42, 1)\",\"capsule_style_per_row_array\":null,\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":40814,\"type\":\"bundle\"},{\"id\":325610,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"ATTILA\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":62,\"internal_section_title\":\"ATTILA\",\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":1,\"show_as_carousel\":false,\"background_gradient_top\":\"rgba(15, 16, 20, 1)\",\"background_gradient_bottom\":\"rgba(7, 5, 6, 1)\",\"capsule_style_per_row_array\":null,\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":343462,\"type\":\"dlc\"},{\"id\":343464,\"type\":\"dlc\"},{\"id\":343463,\"type\":\"dlc\"},{\"id\":343461,\"type\":\"dlc\"},{\"id\":428730,\"type\":\"dlc\"},{\"id\":343460,\"type\":\"dlc\"},{\"id\":335020,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\"ATTILA DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":63,\"internal_section_title\":\"ATTILA DLC\",\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"background_gradient_top\":\"rgba(15, 16, 20, 1)\",\"background_gradient_bottom\":\"rgba(7, 5, 6, 1)\",\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":34030,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"NAPOLEON\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":64,\"internal_section_title\":\"NAPOLEON\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(102, 141, 155, 1)\",\"background_gradient_bottom\":\"rgba(30, 79, 115, 1)\",\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":10500,\"type\":\"game\"},{\"id\":712100,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"EMPIRE & Thrones of Britannia\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":65,\"internal_section_title\":\"EMPIRE\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true,\"default_subtitle\":\"\",\"hide_section\":false,\"background_gradient_top\":\"rgba(75, 17, 7, 1)\",\"background_gradient_bottom\":\"rgba(112, 41, 36, 1)\",\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":345260,\"type\":\"game\"},{\"id\":4700,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"MEDIEVAL\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":66,\"internal_section_title\":\"MEDIEVAL & MEDIEVAL II\",\"internal_section_data\":null,\"capsules_per_row_array\":[2,3,4,3],\"carousel_rows\":1,\"show_as_carousel\":true,\"hide_section\":false,\"background_gradient_top\":\"rgba(48, 26, 63, 1)\",\"background_gradient_bottom\":\"rgba(74, 52, 90, 1)\",\"show_on_tabs\":[6]},{\"capsules\":[{\"id\":2185060,\"type\":\"game\"},{\"id\":4511680,\"type\":\"dlc\"},{\"id\":3804850,\"type\":\"dlc\"},{\"id\":535930,\"type\":\"game\"},{\"id\":1649080,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"#Sale_default_label_30\",\"section_type\":\"items\",\"unique_id\":67,\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"single_item_style\":\"library\",\"background_gradient_bottom\":\"rgba(7, 53, 0, 1)\",\"label_color\":\"rgba(249, 242, 163, 1)\",\"show_on_tabs\":[7],\"background_gradient_top\":\"rgba(7, 53, 0, 1)\"},{\"capsules\":[{\"id\":67812,\"type\":\"bundle\"},{\"id\":1067228,\"type\":\"sub\"},{\"id\":2185060,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Two Point Museum\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":68,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"background_gradient_bottom\":\"rgba(13, 61, 3, 1)\",\"label_color\":\"rgba(249, 242, 163, 1)\",\"background_gradient_top\":\"rgba(13, 61, 3, 1)\",\"collapse_header_space\":false,\"show_on_tabs\":[7]},{\"capsules\":[{\"id\":4511680,\"type\":\"game\"},{\"id\":4114070,\"type\":\"dlc\"},{\"id\":3804850,\"type\":\"dlc\"},{\"id\":3592600,\"type\":\"game\"},{\"id\":2999850,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\" Two Point Museum DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":69,\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":[\"tall\"],\"background_gradient_bottom\":\"rgba(141, 45, 154, 1)\",\"label_color\":\"rgba(249, 242, 163, 1)\",\"background_gradient_top\":\"rgba(141, 45, 154, 1)\",\"collapse_header_space\":false,\"disable_background\":false,\"show_on_tabs\":[7]},{\"capsules\":[{\"id\":22708,\"type\":\"bundle\"},{\"id\":535930,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Two Point Hospital\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":70,\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"background_gradient_bottom\":\"rgba(52, 177, 158, 1)\",\"label_color\":\"rgba(249, 242, 163, 1)\",\"hide_section\":false,\"collapse_header_space\":false,\"background_gradient_top\":\"rgba(52, 177, 158, 1)\",\"show_on_tabs\":[7]},{\"capsules\":[{\"id\":1901750,\"type\":\"game\"},{\"id\":1003310,\"type\":\"game\"},{\"id\":1096580,\"type\":\"game\"},{\"id\":1498090,\"type\":\"game\"},{\"id\":1196150,\"type\":\"game\"},{\"id\":1377080,\"type\":\"game\"},{\"id\":966690,\"type\":\"game\"},{\"id\":1035020,\"type\":\"game\"},{\"id\":1144500,\"type\":\"game\"},{\"id\":1376920,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Two point hospital DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":71,\"internal_section_data\":null,\"capsules_per_row_array\":[4],\"carousel_rows\":1,\"show_as_carousel\":true,\"capsule_style_per_row_array\":null,\"background_gradient_bottom\":\"rgba(52, 177, 158, 1)\",\"label_color\":\"rgba(249, 242, 163, 1)\",\"hide_section\":false,\"collapse_header_space\":false,\"background_gradient_top\":\"rgba(52, 177, 158, 1)\",\"show_on_tabs\":[7]},{\"capsules\":[{\"id\":33357,\"type\":\"bundle\"},{\"id\":1649080,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Two Point Campus\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":72,\"internal_section_data\":null,\"capsules_per_row_array\":[2],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"background_gradient_bottom\":\"rgba(79, 26, 108, 1)\",\"label_color\":\"rgba(249, 242, 163, 1)\",\"hide_section\":false,\"collapse_header_space\":false,\"background_gradient_top\":\"rgba(79, 26, 108, 1)\",\"show_on_tabs\":[7]},{\"capsules\":[{\"id\":1884560,\"type\":\"dlc\"},{\"id\":2195430,\"type\":\"dlc\"},{\"id\":1907450,\"type\":\"dlc\"}],\"events\":[],\"links\":[],\"localized_label\":[\"Two Point Campus DLC\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":73,\"internal_section_data\":null,\"capsules_per_row_array\":[3],\"carousel_rows\":1,\"show_as_carousel\":false,\"capsule_style_per_row_array\":null,\"background_gradient_bottom\":\"rgba(79, 26, 108, 1)\",\"label_color\":\"rgba(249, 242, 163, 1)\",\"hide_section\":false,\"collapse_header_space\":false,\"background_gradient_top\":\"rgba(79, 26, 108, 1)\",\"show_on_tabs\":[7]},{\"capsules\":[{\"id\":4304060,\"type\":\"game\"}],\"events\":[],\"links\":[],\"localized_label\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_label_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"default_label\":\"\",\"section_type\":\"items\",\"unique_id\":75,\"internal_section_data\":null,\"capsules_per_row_array\":[5],\"carousel_rows\":1,\"show_as_carousel\":false,\"background_gradient_top\":\"rgba(87, 181, 60, 1)\",\"capsule_style_per_row_array\":[\"tall\"],\"show_on_tabs\":[8]}],\"sale_browsemore_text\":\"\",\"sale_browsemore_url\":\"\",\"sale_browsemore_color\":\"\",\"sale_browsemore_bgcolor\":\"\",\"localized_sale_header\":[\"fb58ffe23a57c5a3f8d7121b79e4ec0ea8d2f117.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_overlay\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_product_mobile_banner\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_sale_logo\":[\"36d1be088cb512fd3f72062b09fa4fc78afadd0e.png\",null,null,null,\"0c4c58b54c9025a4718408987a832810b7a59aa6.png\",null,\"0c4c58b54c9025a4718408987a832810b7a59aa6.png\",\"0c4c58b54c9025a4718408987a832810b7a59aa6.png\",null,null,\"0c4c58b54c9025a4718408987a832810b7a59aa6.png\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"sale_font\":\"\",\"sale_background_color\":\"rgba(247, 237, 232, 1)\",\"sale_header_offset\":530,\"referenced_appids\":[],\"bBroadcastEnabled\":false,\"broadcastChatSetting\":\"remove\",\"default_broadcast_title\":\"#Broadcast_default_title_dev\",\"localized_broadcast_title\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_left_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"localized_broadcast_right_image\":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"broadcast_whitelist\":[],\"bScheduleEnabled\":false,\"scheduleEntries\":[],\"creator_home_sale_landing\":true,\"sale_presenters\":[{\"unique_id\":6538,\"localized_presenter_name\":[\"SEGA\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],\"url\":\"https:\\/\\/store.steampowered.com\\/publisher\\/Sega\"}],\"sale_vanity_id\":\"Winter\",\"creator_home_header_image\":\"1d1471c06aace777b4b4424c79ff9446.avif\",\"creator_home_header_color\":\"rgba(255, 255, 255, 0)\",\"sale_background_repeat\":\"repeat-y\",\"sale_carousel_arrow_color\":\"rgba(253, 216, 53, 1)\",\"sale_carousel_breadcrumb_color\":\"rgba(253, 216, 53, 1)\"}",
+      "announcement_body": {
+        "gid": "703288005436113453",
+        "clanid": "32528477",
+        "posterid": "0",
+        "headline": "Winter Sale Page 2026",
+        "posttime": 1797530440,
+        "updatetime": 1798012033,
+        "body": "[p][/p][p][img src=\"{STEAM_CLAN_IMAGE}/32528477/6a8e5afd8f7337f6a77c85e48f9d05ab1f42f8dd.png\"][/img][/p][p][/p][p][b]On Promotion![/b][/p]\n\nhttps://store.steampowered.com/app/3717330/%E9%BE%8D%E3%81%8C%E5%A6%82%E3%81%8F_%E6%A5%B5/\n[dynamiclink href=\"https://store.steampowered.com/app/1687950/Persona_5_Royal/\"][/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/4530370/Football_Manager_27/\"][/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/3717340/Yakuza_Kiwami_2/\"][/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/2486820/Sonic_Racing_CrossWorlds/\"]\n[/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/2185060/Two_Point_Museum/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/3937550/Yakuza_Kiwami_3_Dark_Ties/\"][/dynamiclink]\n[dynamiclink href=\"https://store.steampowered.com/app/2161700/Persona_3_Reload/\"][/dynamiclink][/h3][p][b]Pre-order Now![/b][/p][p][dynamiclink href=\"https://store.steampowered.com/app/4260840/STRANGER_THAN_HEAVEN/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/2963950/Persona_4_Revival/\"][/dynamiclink][/p][p][b]Wishlist Now![/b][/p][p][dynamiclink href=\"https://store.steampowered.com/app/2924540/Crazy_Taxi_World_Tour/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/4199910/Total_War_WARHAMMER_40000/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/4665290/Alien_Isolation_2/\"][/dynamiclink][dynamiclink href=\"https://store.steampowered.com/app/2649560/Persona_6/\"][/dynamiclink][/p]",
+        "commentcount": 2,
+        "tags": [
+          "curator",
+          "curator_public",
+          "audience_followers"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "415057721650423927",
+        "event_gid": "703288005436113452",
+        "voteupcount": 38,
+        "votedowncount": 0,
+        "ban_check_result": 0,
+        "banned": 0
+      },
+      "published": 1,
+      "hidden": 0,
+      "rtime32_visibility_start": 0,
+      "rtime32_visibility_end": 0,
+      "broadcaster_accountid": 0,
+      "follower_count": 0,
+      "ignore_count": 0,
+      "forum_topic_id": "415057721650423927",
+      "rtime32_last_modified": 1798500133,
+      "news_post_gid": "0",
+      "rtime_mod_reviewed": 0,
+      "featured_app_tagid": 1468577,
+      "referenced_appids": [],
+      "build_id": 0,
+      "build_branch": "",
+      "unlisted": 0,
+      "rtime_created": 1797457316,
+      "votes_up": 38,
+      "votes_down": 0,
+      "comment_type": "ForumTopic",
+      "gidfeature": "3820784351273759933",
+      "gidfeature2": "415057721650423927",
+      "clan_steamid_original": "103582791462049885"
+    }
+  },
+  {
+    "index": 2,
+    "publisher": "SEGA",
+    "publisher_slug": "sega",
+    "group_id": 32528477,
     "event_id": "681884487904135294",
     "app_id": "",
     "source_title": "Two Point Franchise Sale 2026",
@@ -85,7 +170,7 @@
     }
   },
   {
-    "index": 2,
+    "index": 3,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -139,7 +224,7 @@
         "hidden": 0,
         "forum_topic_id": "587313335212799072",
         "event_gid": "683014827293017053",
-        "voteupcount": 51,
+        "voteupcount": 52,
         "votedowncount": 0,
         "ban_check_result": 0,
         "banned": 0
@@ -152,7 +237,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "587313335212799072",
-      "rtime32_last_modified": 1795567010,
+      "rtime32_last_modified": 1796814338,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -161,7 +246,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1790929878,
-      "votes_up": 51,
+      "votes_up": 52,
       "votes_down": 0,
       "comment_type": "ForumTopic",
       "gidfeature": "3820784351273759933",
@@ -170,7 +255,7 @@
     }
   },
   {
-    "index": 3,
+    "index": 4,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -255,7 +340,7 @@
     }
   },
   {
-    "index": 4,
+    "index": 5,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -340,7 +425,7 @@
     }
   },
   {
-    "index": 5,
+    "index": 6,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -425,7 +510,7 @@
     }
   },
   {
-    "index": 6,
+    "index": 7,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -510,7 +595,7 @@
     }
   },
   {
-    "index": 7,
+    "index": 8,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -595,7 +680,7 @@
     }
   },
   {
-    "index": 8,
+    "index": 9,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -680,7 +765,7 @@
     }
   },
   {
-    "index": 9,
+    "index": 10,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -734,7 +819,7 @@
         "hidden": 0,
         "forum_topic_id": "562534659773410098",
         "event_gid": "671746950739002087",
-        "voteupcount": 38,
+        "voteupcount": 39,
         "votedowncount": 2,
         "ban_check_result": 0,
         "banned": 0
@@ -747,7 +832,7 @@
       "follower_count": 0,
       "ignore_count": 0,
       "forum_topic_id": "562534659773410098",
-      "rtime32_last_modified": 1787196222,
+      "rtime32_last_modified": 1798397772,
       "news_post_gid": "0",
       "rtime_mod_reviewed": 0,
       "featured_app_tagid": 0,
@@ -756,7 +841,7 @@
       "build_branch": "",
       "unlisted": 0,
       "rtime_created": 1782464314,
-      "votes_up": 38,
+      "votes_up": 39,
       "votes_down": 2,
       "comment_type": "ForumTopic",
       "gidfeature": "3820784351273759933",
@@ -765,7 +850,7 @@
     }
   },
   {
-    "index": 10,
+    "index": 11,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -850,7 +935,7 @@
     }
   },
   {
-    "index": 11,
+    "index": 12,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -935,7 +1020,7 @@
     }
   },
   {
-    "index": 12,
+    "index": 13,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1020,7 +1105,7 @@
     }
   },
   {
-    "index": 13,
+    "index": 14,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1105,7 +1190,7 @@
     }
   },
   {
-    "index": 14,
+    "index": 15,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1191,7 +1276,7 @@
     }
   },
   {
-    "index": 15,
+    "index": 16,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1276,7 +1361,7 @@
     }
   },
   {
-    "index": 16,
+    "index": 17,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1361,7 +1446,7 @@
     }
   },
   {
-    "index": 17,
+    "index": 18,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1446,7 +1531,7 @@
     }
   },
   {
-    "index": 18,
+    "index": 19,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1531,7 +1616,7 @@
     }
   },
   {
-    "index": 19,
+    "index": 20,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1616,7 +1701,7 @@
     }
   },
   {
-    "index": 20,
+    "index": 21,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1701,7 +1786,7 @@
     }
   },
   {
-    "index": 21,
+    "index": 22,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1786,7 +1871,7 @@
     }
   },
   {
-    "index": 22,
+    "index": 23,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1871,7 +1956,7 @@
     }
   },
   {
-    "index": 23,
+    "index": 24,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -1956,7 +2041,7 @@
     }
   },
   {
-    "index": 24,
+    "index": 25,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2041,7 +2126,7 @@
     }
   },
   {
-    "index": 25,
+    "index": 26,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2126,7 +2211,7 @@
     }
   },
   {
-    "index": 26,
+    "index": 27,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2211,7 +2296,7 @@
     }
   },
   {
-    "index": 27,
+    "index": 28,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2296,7 +2381,7 @@
     }
   },
   {
-    "index": 28,
+    "index": 29,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2381,7 +2466,7 @@
     }
   },
   {
-    "index": 29,
+    "index": 30,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2466,7 +2551,7 @@
     }
   },
   {
-    "index": 30,
+    "index": 31,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2551,7 +2636,7 @@
     }
   },
   {
-    "index": 31,
+    "index": 32,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2636,7 +2721,7 @@
     }
   },
   {
-    "index": 32,
+    "index": 33,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2721,7 +2806,7 @@
     }
   },
   {
-    "index": 33,
+    "index": 34,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2806,7 +2891,7 @@
     }
   },
   {
-    "index": 34,
+    "index": 35,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2891,7 +2976,7 @@
     }
   },
   {
-    "index": 35,
+    "index": 36,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -2976,7 +3061,7 @@
     }
   },
   {
-    "index": 36,
+    "index": 37,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3061,7 +3146,7 @@
     }
   },
   {
-    "index": 37,
+    "index": 38,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3146,7 +3231,7 @@
     }
   },
   {
-    "index": 38,
+    "index": 39,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3231,7 +3316,7 @@
     }
   },
   {
-    "index": 39,
+    "index": 40,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3316,7 +3401,7 @@
     }
   },
   {
-    "index": 40,
+    "index": 41,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3401,7 +3486,7 @@
     }
   },
   {
-    "index": 41,
+    "index": 42,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3486,7 +3571,7 @@
     }
   },
   {
-    "index": 42,
+    "index": 43,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3571,7 +3656,7 @@
     }
   },
   {
-    "index": 43,
+    "index": 44,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3656,7 +3741,7 @@
     }
   },
   {
-    "index": 44,
+    "index": 45,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3741,7 +3826,7 @@
     }
   },
   {
-    "index": 45,
+    "index": 46,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3826,7 +3911,7 @@
     }
   },
   {
-    "index": 46,
+    "index": 47,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3911,7 +3996,7 @@
     }
   },
   {
-    "index": 47,
+    "index": 48,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -3996,7 +4081,7 @@
     }
   },
   {
-    "index": 48,
+    "index": 49,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4081,7 +4166,7 @@
     }
   },
   {
-    "index": 49,
+    "index": 50,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4166,7 +4251,7 @@
     }
   },
   {
-    "index": 50,
+    "index": 51,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4251,7 +4336,7 @@
     }
   },
   {
-    "index": 51,
+    "index": 52,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4336,7 +4421,7 @@
     }
   },
   {
-    "index": 52,
+    "index": 53,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4421,7 +4506,7 @@
     }
   },
   {
-    "index": 53,
+    "index": 54,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4506,7 +4591,7 @@
     }
   },
   {
-    "index": 54,
+    "index": 55,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4591,7 +4676,7 @@
     }
   },
   {
-    "index": 55,
+    "index": 56,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4676,7 +4761,7 @@
     }
   },
   {
-    "index": 56,
+    "index": 57,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4761,7 +4846,7 @@
     }
   },
   {
-    "index": 57,
+    "index": 58,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4846,7 +4931,7 @@
     }
   },
   {
-    "index": 58,
+    "index": 59,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -4931,7 +5016,7 @@
     }
   },
   {
-    "index": 59,
+    "index": 60,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5016,7 +5101,7 @@
     }
   },
   {
-    "index": 60,
+    "index": 61,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5101,7 +5186,7 @@
     }
   },
   {
-    "index": 61,
+    "index": 62,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5186,7 +5271,7 @@
     }
   },
   {
-    "index": 62,
+    "index": 63,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5271,7 +5356,7 @@
     }
   },
   {
-    "index": 63,
+    "index": 64,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5356,7 +5441,7 @@
     }
   },
   {
-    "index": 64,
+    "index": 65,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5441,7 +5526,7 @@
     }
   },
   {
-    "index": 65,
+    "index": 66,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5526,7 +5611,7 @@
     }
   },
   {
-    "index": 66,
+    "index": 67,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5611,7 +5696,7 @@
     }
   },
   {
-    "index": 67,
+    "index": 68,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5696,7 +5781,7 @@
     }
   },
   {
-    "index": 68,
+    "index": 69,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5781,7 +5866,7 @@
     }
   },
   {
-    "index": 69,
+    "index": 70,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5866,7 +5951,7 @@
     }
   },
   {
-    "index": 70,
+    "index": 71,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -5951,7 +6036,7 @@
     }
   },
   {
-    "index": 71,
+    "index": 72,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6036,7 +6121,7 @@
     }
   },
   {
-    "index": 72,
+    "index": 73,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6121,7 +6206,7 @@
     }
   },
   {
-    "index": 73,
+    "index": 74,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6208,7 +6293,7 @@
     }
   },
   {
-    "index": 74,
+    "index": 75,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6295,7 +6380,7 @@
     }
   },
   {
-    "index": 75,
+    "index": 76,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6380,7 +6465,7 @@
     }
   },
   {
-    "index": 76,
+    "index": 77,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6465,7 +6550,7 @@
     }
   },
   {
-    "index": 77,
+    "index": 78,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6552,7 +6637,7 @@
     }
   },
   {
-    "index": 78,
+    "index": 79,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6637,7 +6722,7 @@
     }
   },
   {
-    "index": 79,
+    "index": 80,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6722,7 +6807,7 @@
     }
   },
   {
-    "index": 80,
+    "index": 81,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6809,7 +6894,7 @@
     }
   },
   {
-    "index": 81,
+    "index": 82,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6894,7 +6979,7 @@
     }
   },
   {
-    "index": 82,
+    "index": 83,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -6979,7 +7064,7 @@
     }
   },
   {
-    "index": 83,
+    "index": 84,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7064,7 +7149,7 @@
     }
   },
   {
-    "index": 84,
+    "index": 85,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7149,7 +7234,7 @@
     }
   },
   {
-    "index": 85,
+    "index": 86,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7234,7 +7319,7 @@
     }
   },
   {
-    "index": 86,
+    "index": 87,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7319,7 +7404,7 @@
     }
   },
   {
-    "index": 87,
+    "index": 88,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7406,7 +7491,7 @@
     }
   },
   {
-    "index": 88,
+    "index": 89,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7491,7 +7576,7 @@
     }
   },
   {
-    "index": 89,
+    "index": 90,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7576,7 +7661,7 @@
     }
   },
   {
-    "index": 90,
+    "index": 91,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7661,7 +7746,7 @@
     }
   },
   {
-    "index": 91,
+    "index": 92,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7746,7 +7831,7 @@
     }
   },
   {
-    "index": 92,
+    "index": 93,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7831,7 +7916,7 @@
     }
   },
   {
-    "index": 93,
+    "index": 94,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -7916,7 +8001,7 @@
     }
   },
   {
-    "index": 94,
+    "index": 95,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -8001,7 +8086,7 @@
     }
   },
   {
-    "index": 95,
+    "index": 96,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -8086,7 +8171,7 @@
     }
   },
   {
-    "index": 96,
+    "index": 97,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -8171,7 +8256,7 @@
     }
   },
   {
-    "index": 97,
+    "index": 98,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
@@ -8256,7 +8341,7 @@
     }
   },
   {
-    "index": 98,
+    "index": 99,
     "publisher": "SEGA",
     "publisher_slug": "sega",
     "group_id": 32528477,
